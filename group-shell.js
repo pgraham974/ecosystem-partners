@@ -14,7 +14,7 @@
 
   function asset(name) {
     const url = new URL(name, location.href);
-    url.searchParams.set('v', 'board-20261201c');
+    url.searchParams.set('v', 'board-20261201d');
     return url.href;
   }
   async function loadJson(name) {
@@ -903,6 +903,100 @@
     if (panel) panel.focus();
     mountCharts(host, built, ['kpis', 'bubbles', 'gaps']);
   }
+
+  const AS_KEY = 'laurito-contract-properties-v1';
+  const AS_TYPES = ['Potential match','Existing service site','Supply requirement','Other'];
+  const AS_EVIDENCE = [["ocds-h6vhtk-06e6b2","Named facility","Emergency Accommodation and Assessment Unit, Shawe Road, Urmston","Existing service site. The notice is about operating the service, not buying or leasing the building.","https://www.find-tender.service.gov.uk/Notice/078609-2026"],["ocds-h6vhtk-0788b2","Named service location","Henrietta Street, Bath","The award names the service location. No property number, unit count or availability is stated.","https://www.find-tender.service.gov.uk/Notice/097561-2026"],["ocds-h6vhtk-07c4d9","Requirement only","About 250 self-contained family homes in Bristol","Buyer is seeking secured access for more than ten years. No property addresses or available stock identified.","https://www.find-tender.service.gov.uk/Notice/112212-2026"],["ocds-h6vhtk-07c594","Requirement only","Up to 60 two-, three- and four-bedroom homes","Indicative South Gloucestershire requirement. No properties named.","https://www.find-tender.service.gov.uk/Notice/112525-2026"]];
+  const asAll = () => (state.forecast && state.forecast.items) || [];
+  const asNorm = (t) => String(t || '').trim().toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  function asAliases(r) {
+    const key = (prefix,s) => s ? prefix + asNorm(s) : '';
+    const u = [...(r.sources || []).filter(s => ['BiP','Find a Tender','Public Contracts Scotland','Contracts Finder'].includes(s.name)).map(s => s.url),r.bip_url,...(r.bip_urls || [])].map(v => {try {const p = new URL(v); return 'n:' + p.hostname.toLowerCase() + p.pathname.toLowerCase().replace(/\/$/,'') + (p.searchParams.has('ID') ? '?id=' + p.searchParams.get('ID').toLowerCase() : '');} catch (_) {return '';}});
+    return [...new Set([key('o:',r.ocid),r.buyer_ref && key('b:',r.buyer+' '+r.buyer_ref),...u,key('t:',r.buyer+' '+r.title)].filter(Boolean))];
+  }
+  function asMatch(record, all = asAll()) {
+    const keys = record.keys || [];
+    const matches = all.map(r => {const current = asAliases(r); return {r, score: keys.reduce((acc,k) => Math.max(acc,current.includes(k) ? ({o:5,b:4,n:3,t:1}[k[0]] || 0) : 0),0)};}).filter(o=>o.score).sort((a,b)=>b.score-a.score);
+    return matches.length && (!matches[1] || matches[0].score > matches[1].score) ? matches[0].r : null;
+  }
+  function asRead() {
+    const data = JSON.parse(localStorage.getItem(AS_KEY) || '[]');
+    if (!Array.isArray(data)) throw new Error('The local register could not be read.');
+    return data;
+  }
+  function asTryRead() { try {return asRead();} catch (_) {return [];} }
+  function asPublic(r) {
+    return AS_EVIDENCE.filter(e => e[0] === r.ocid || asAliases(r).some(k => k.startsWith('n:www.find-tender.service.gov.uk/procurement/') && k.endsWith('/' + e[0])));
+  }
+  function asPublicHtml(item) {
+    const [,tag,name,summary,source] = item;
+    return '<article class="as-note"><b class="as-tag">' + esc(tag) + '</b><h3>' + esc(name) + '</h3><p>' + esc(summary) + '</p><a href="' + esc(source) + '" target="_blank" rel="noopener">Official notice ↗</a></article>';
+  }
+  function asLink(r) { return '<button type="button" class="as-open" data-as-row="' + esc(r.id) + '">Properties &amp; assets</button>'; }
+  function asRendered(r) {
+    const evidence = asPublic(r);
+    return '<div class="as-inline">' + (evidence.length ? '<span class="as-tag">' + esc(evidence[0][1]) + '</span>' : '') + asLink(r) + '</div>';
+  }
+  function asSafeURL(s) { try { const u = new URL(s); return /^https?:$/.test(u.protocol) && !u.username && !u.password ? u.href : ''; } catch (_) {return '';} }
+  function asEntry(a,showContract) {
+    const source = asSafeURL(a.source);
+    const match = asMatch(a);
+    return '<article class="as-note"><b class="as-tag">Manual · ' + esc(a.type) + '</b><h3>' + esc(a.name) + '</h3>' + (showContract ? '<p><b>Contract:</b> ' + esc(match ? match.title : a.contract) + (match ? '' : ' · not matched to the current forecast') + '</p>' : '') + (a.address ? '<p>' + esc(a.address) + '</p>' : '') + (a.units ? '<p>Units: ' + esc(a.units) + '</p>' : '') + (a.notes ? '<p class="as-notes">' + esc(a.notes) + '</p>' : '') + (source ? '<a href="' + esc(source) + '" target="_blank" rel="noopener">Saved source ↗</a> · ' : '') + '<button type="button" class="as-open" data-as-edit="' + esc(a.id) + '">Edit</button></article>';
+  }
+  function asForm(r,a) {
+    const text = (k) => esc(a && a[k] != null ? a[k] : '');
+    const options = AS_TYPES.map(s => '<option' + (a && a.type === s ? ' selected' : '') + '>' + esc(s) + '</option>').join('');
+    const choices = asAll().slice().sort((x,y)=>x.title.localeCompare(y.title)).map(x => '<option value="' + esc(x.id) + '"' + (r && x.id === r.id ? ' selected' : '') + '>' + esc(x.title + ' · ' + x.buyer) + '</option>').join('');
+    return '<form id="as-form"><h3>' + (a ? 'Edit property or asset' : 'Add a property or asset') + '</h3><div class="as-fields"><label class="as-wide">Linked contract<select name="contract" required><option value="">Choose a contract</option>' + choices + '</select></label><label>Name or label<input name="name" required maxlength="160" value="' + text('name') + '" placeholder="e.g. Candidate block"></label><label>Relationship<select name="type">' + options + '</select></label><label class="as-wide">Address or area (optional)<input name="address" maxlength="300" value="' + text('address') + '"></label><label>Units (optional)<input name="units" type="number" min="1" max="100000" step="1" value="' + text('units') + '"></label><label>Source URL (optional)<input name="source" type="url" maxlength="1000" value="' + text('source') + '"></label><label class="as-wide">Notes (optional)<textarea name="notes" maxlength="2000" rows="3">' + text('notes') + '</textarea></label></div><p class="as-actions"><button class="btn" type="submit">Save asset</button>' + (a ? '<button type="button" class="btn sec" data-as-remove>Remove asset</button><button type="button" class="btn sec" data-as-cancel>Cancel edit</button>' : '') + '</p></form>';
+  }
+  function asRenderAssets(host,r,editId) {
+    let error = ''; let data = [];
+    try {data = asRead();} catch (_) {error = 'This browser could not read the local register. Do not clear browser data if you need to recover previous entries.';}
+    const editing = data.find(a=>a.id===editId);
+    const evidence = r ? asPublic(r) : [];
+    const saved = r ? data.filter(a=>asMatch(a)?.id===r.id) : data;
+    const back = '<button class="as-open" type="button" data-as-reg>Open full asset register</button>';
+    host.innerHTML = (r ? '<h2 id="as-title">Properties &amp; assets</h2><p>' + esc(r.title) + ' · ' + esc(r.buyer) + '</p>' : '<h1 id="as-title">Contract asset register</h1><p>Record a candidate property, a named service site or a buyer specification against a contract.</p>')
+      + '<p class="as-privacy">Manual entries are saved in this browser across the Partners site. They are not published or synced to another device. Avoid saving sensitive details on a shared computer.</p>'
+      + (r ? '<h3>What the notice says</h3>' + (evidence.length ? evidence.map(asPublicHtml).join('') : '<p>No separately verified property details are on file for this row. Check the source notice before assuming an asset is available.</p>') : '')
+      + '<div class="as-status" role="status">' + esc(error) + '</div><h3>Saved manual entries</h3>' + (saved.length ? saved.map(a=>asEntry(a,!r)).join('') : '<p>No manual assets saved here yet.</p>') + (error ? '' : asForm(editing ? asMatch(editing) : r,editing)) + (r ? '<p>' + back + '</p>' : '');
+    const refresh = (id) => asRenderAssets(host,r,id);
+    host.querySelectorAll('[data-as-edit]').forEach(b=>b.onclick=()=>{refresh(b.dataset.asEdit);host.querySelector('[name="name"]')?.focus();});
+    const f = host.querySelector('#as-form');
+    const status = msg => {host.querySelector('.as-status').textContent = msg;};
+    if (f) f.onsubmit = e => {
+      e.preventDefault();
+      const form = new FormData(f), val = k => String(form.get(k) || '').trim();
+      const contract = asAll().find(x=>x.id===val('contract')), name=val('name'), address=val('address'), url=asSafeURL(val('source')), units=val('units');
+      if (!contract || !name || !AS_TYPES.includes(val('type')) || (val('source') && !url) || (units && (!Number.isInteger(Number(units)) || Number(units) < 1 || Number(units) > 100000))) {status('Check the contract, asset name, units and source URL.');return;}
+      try {
+        const current = asRead();
+        const keys = asAliases(contract);
+        if (current.some(a=>a.id!==editId && asMatch(a)?.id===contract.id && asNorm(a.name)===asNorm(name) && asNorm(a.address)===asNorm(address))) {status('That asset is already saved against this contract. Edit its existing entry instead.');return;}
+        if (editing && !current.some(a=>a.id===editing.id)) {status('This entry has changed in another tab. Reopen the register.');return;}
+        const next = {id:editing ? editing.id : crypto.randomUUID(),keys,contract:contract.title,buyer:contract.buyer,name,address,type:val('type'),units:units ? Number(units) : null,source:url,notes:val('notes'),updated:new Date().toISOString()};
+        localStorage.setItem(AS_KEY,JSON.stringify([next,...current.filter(a=>a.id!==next.id)])); refresh(); status('Asset saved in this browser.');
+      } catch (_) {status('Not saved. Browser storage is unavailable. Please keep a copy of your details.');}
+    };
+    const cancel = host.querySelector('[data-as-cancel]'); if (cancel) cancel.onclick = ()=>refresh();
+    const remove = host.querySelector('[data-as-remove]'); if (remove) remove.onclick = ()=>{if(!remove.dataset.confirm){remove.dataset.confirm='1';remove.textContent='Confirm removal';return;}try{localStorage.setItem(AS_KEY,JSON.stringify(asRead().filter(a=>a.id!==editId))); refresh();status('Asset removed.');}catch(_){status('Could not remove the asset.');}};
+    const register = host.querySelector('[data-as-reg]'); if(register)register.onclick=()=>{document.getElementById('as-dialog')?.close();openRecords('assets');};
+  }
+  function asDialog(row,from) {
+    const r = asAll().find(x=>x.id===row); if(!r)return;
+    document.getElementById('as-dialog')?.remove();
+    const dialog = document.createElement('dialog'); dialog.id='as-dialog'; dialog.className='as-dialog'; dialog.setAttribute('aria-labelledby','as-title');
+    dialog.innerHTML = '<button type="button" class="btn sec as-close">Close</button><div class="as-body"></div>';
+    document.body.appendChild(dialog); asRenderAssets(dialog.querySelector('.as-body'),r);
+    dialog.querySelector('.as-close').onclick=()=>dialog.close(); dialog.onclose=()=>{dialog.remove();from?.focus();}; dialog.showModal();
+  }
+  function asOpenRegister() {
+    leaveBoard();state.mode='records';state.section='assets';show('records_view');
+    const host=document.getElementById('records-body');host.innerHTML='<section class="card as-register"><p><button type="button" class="as-open" data-as-back>Back to Records</button> · <button type="button" class="as-open" data-as-triage>Contract forecast</button></p><div class="as-body"></div></section>';
+    host.querySelector('[data-as-back]').onclick=()=>openRecords();host.querySelector('[data-as-triage]').onclick=()=>{openTriage();document.getElementById('tr-forecast')?.scrollIntoView();};
+    asRenderAssets(host.querySelector('.as-body'));paint();setHash('records/assets');
+  }
+
   const FC_STYLE = "#tr-forecast{margin:16px 0 22px;padding:clamp(14px,2.5vw,25px);border:1px solid #d9e4e9;border-radius:18px;background:#f5f9fb;scroll-margin-top:95px;min-width:0;color:#152936}\n#tr-forecast .fc-header{background:#13343e;color:#fff;border-radius:13px;padding:clamp(14px,2.3vw,24px);display:flex;gap:12px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}\n#tr-forecast .fc-header h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.035em;line-height:1.12;margin:4px 0 8px;color:#fff}\n#tr-forecast .fc-header p{margin:0;color:#e3eef0}#tr-forecast .fc-header .fc-kicker{font-size:10px;font-weight:800;letter-spacing:.12em;color:#b2e7d9}\n.fc-stamp{display:grid;font-size:12px;font-weight:700;gap:3px;padding:7px 10px;background:#234853;border-radius:8px}.fc-stamp span{color:#dbebee;font-weight:400}\n.fc-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:13px 0 16px}.fc-live{--fc-ac:#176348;--fc-bg:#e9f7f0}.fc-early{--fc-ac:#78510e;--fc-bg:#fff3da}.fc-renew{--fc-ac:#244c89;--fc-bg:#eaf1fc}\n#tr-forecast .fc-tile{font:inherit;text-align:left;display:grid;align-content:start;gap:4px;background:var(--fc-bg);color:#152936;border:2px solid transparent;border-radius:11px;padding:11px 13px;cursor:pointer;min-width:0}#tr-forecast .fc-tile:hover,#tr-forecast .fc-tile[aria-pressed=true]{border-color:var(--fc-ac)}.fc-tile-head{display:flex;gap:6px;justify-content:space-between;align-items:center;color:var(--fc-ac);font-weight:800}.fc-tile-head b{font-size:25px;line-height:1.1}.fc-tile strong,.fc-tile small{font-size:12px}.fc-tile small{color:#425668}\n.fc-controls{display:flex;gap:10px;align-items:end;flex-wrap:wrap}.fc-controls label{display:grid;gap:4px;color:#394e5a;font-size:12px;font-weight:700;min-width:0}.fc-search{flex:1 1 210px}#tr-forecast .fc-controls input,#tr-forecast .fc-controls select,#tr-forecast .fc-reset,#tr-forecast .fc-more{box-sizing:border-box;min-height:40px;background:#fff;border:1px solid #b8c8d1;border-radius:8px;padding:7px 11px;color:#183943;font:inherit}#tr-forecast .fc-controls input,#tr-forecast .fc-controls select{font-size:14px;width:100%}#tr-forecast .fc-reset,#tr-forecast .fc-more{font-weight:700;font-size:12px;cursor:pointer}#tr-forecast .fc-reset[aria-pressed=true]{background:#e5eef3}#tr-forecast .fc-more{width:100%;margin-top:8px}#tr-forecast .fc-more[hidden]{display:none}\n.fc-result-line{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:10px 0;color:#455966;font-size:12px}.fc-row{padding:13px 15px 10px;background:white;border:1px solid #d9e4e9;border-left:4px solid var(--fc-ac,#51606d);border-radius:11px;margin-bottom:9px;overflow-wrap:anywhere}.fc-row-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(140px,24%);gap:12px}.fc-meta,.fc-links{display:flex;flex-wrap:wrap;align-items:center;gap:5px}.fc-type,.fc-relevance,.fc-link,.fc-date small{border-radius:5px;padding:3px 7px;font-size:11px;font-weight:700;background:#edf1f4;color:#435460}.fc-type,.fc-date small{background:var(--fc-bg,#edf1f4);color:var(--fc-ac,#435460)}#tr-forecast .fc-row h3{font-size:16px;line-height:1.3;color:#152936;margin:6px 0 2px}.fc-buyer,.fc-why{color:#485b67;margin:0;font-size:12px}.fc-why{font-size:13px;color:#263b46;margin-top:7px}.fc-date{background:#f2f6f8;border-radius:8px;padding:8px 10px;display:grid;gap:4px;align-self:start;justify-items:start}.fc-date span{font-size:11px;color:#485b67}.fc-date strong{font-size:13px}.fc-links{margin:8px 0 3px}#tr-forecast .fc-link{color:#174b62;text-decoration:none;padding:5px 8px}#tr-forecast a:hover{text-decoration:underline}.fc-evidence summary,.fc-method summary{cursor:pointer;font-size:12px;color:#244d61;font-weight:700;padding:6px 0}.fc-evidence dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:8px;margin:5px 0;font-size:12px}.fc-evidence dt{color:#465962;font-weight:700}.fc-evidence dd{margin:0}.fc-evidence ul{padding-left:18px;margin:8px 0}.fc-method{margin-top:9px;color:#465962;font-size:12px}.fc-method p{margin:4px 0}.fc-empty{background:white;border:1px dashed #afc0ca;border-radius:10px;padding:16px}.fc-empty p{margin:3px 0 0}#tr-forecast :is(button,a,input,select,summary):focus-visible{outline:2px solid #0b54bd;outline-offset:2px}\n@media(max-width:640px){.fc-tiles{gap:6px}#tr-forecast .fc-tile{padding:7px;gap:4px}.fc-tile-head{font-size:11px;align-items:start;flex-direction:column-reverse;gap:2px}.fc-tile-head b{font-size:21px}.fc-tile strong{display:none}.fc-tile small{font-size:10px}.fc-row-main{grid-template-columns:1fr;gap:7px}.fc-date{grid-template-columns:auto 1fr;align-items:center}.fc-date small{grid-column:2}.fc-controls{gap:6px}}\n";
   const FC_SIGNALS = [
     {key:'Live tender', label:'Open bids', action:'Review the tender', tone:'live', note:'Published tenders with a deadline still ahead.'},
@@ -932,7 +1026,7 @@
       ['Current contract ends',row.incumbent_end && ukWhen(row.incumbent_end)],['Contract value',value],['Value basis',row.value_basis],['Homes or units stated',row.homes_or_units],['Term',row.lease_or_term_text],
       ['Current suppliers',(row.incumbent_suppliers && row.incumbent_suppliers.length ? row.incumbent_suppliers : (row.suppliers || [])).join(', ') + (row.supplier_count > (row.suppliers || []).length && (row.suppliers || []).length ? ' and ' + (row.supplier_count - row.suppliers.length) + ' more' : '')],['Buyer reference',row.buyer_ref],['Last checked',row.checked && ukWhen(row.checked)]
     ].filter(([,v]) => v).map(([k,v]) => '<div><dt>' + esc(k) + '</dt><dd>' + shown(v) + '</dd></div>').join('');
-    return '<article class="fc-row fc-' + (sig ? sig.tone : 'other') + '" data-fc-id="' + esc(row.id) + '"><div class="fc-row-main"><div class="fc-row-copy"><div class="fc-meta"><span class="fc-type">' + esc(sig ? sig.label : row.signal) + '</span><span class="fc-relevance">' + esc(row.relevance || '') + '</span>' + (row.mack_named ? '<span class="fc-relevance">Mack named</span>' : '') + '</div><h3>' + shown(row.title) + '</h3><p class="fc-buyer">' + shown(row.buyer) + (row.region === 'National' ? ' · National' : '') + '</p><p class="fc-why">' + shown(row.reason || 'No reason recorded.') + '</p></div><div class="fc-date"><span>' + esc(row.keyLabel || 'Date') + '</span><strong>' + esc(date) + '</strong>' + (reminder ? '<small>' + esc(reminder) + '</small>' : '') + '</div></div><div class="fc-links">' + forecastChips(sources) + '</div><details class="fc-evidence"><summary>Evidence and terms</summary><dl>' + facts + '</dl>' + (sources.length ? '<ul aria-label="All source links">' + sources.map(s => '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + shown(s.name) + (s.ref ? ' · ' + shown(s.ref) : '') + ' ↗</a></li>').join('') + '</ul>' : '') + '</details></article>';
+    return '<article class="fc-row fc-' + (sig ? sig.tone : 'other') + '" data-fc-id="' + esc(row.id) + '"><div class="fc-row-main"><div class="fc-row-copy"><div class="fc-meta"><span class="fc-type">' + esc(sig ? sig.label : row.signal) + '</span><span class="fc-relevance">' + esc(row.relevance || '') + '</span>' + (row.mack_named ? '<span class="fc-relevance">Mack named</span>' : '') + '</div><h3>' + shown(row.title) + '</h3><p class="fc-buyer">' + shown(row.buyer) + (row.region === 'National' ? ' · National' : '') + '</p><p class="fc-why">' + shown(row.reason || 'No reason recorded.') + '</p></div><div class="fc-date"><span>' + esc(row.keyLabel || 'Date') + '</span><strong>' + esc(date) + '</strong>' + (reminder ? '<small>' + esc(reminder) + '</small>' : '') + '</div></div><div class="fc-links">' + forecastChips(sources) + '</div>' + asRendered(row) + '<details class="fc-evidence"><summary>Evidence and terms</summary><dl>' + facts + '</dl>' + (sources.length ? '<ul aria-label="All source links">' + sources.map(s => '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + shown(s.name) + (s.ref ? ' · ' + shown(s.ref) : '') + ' ↗</a></li>').join('') + '</ul>' : '') + '</details></article>';
   }
   function forecastResults(area, today, f) {
     const out = ForecastModel.build(state.forecast, area.id, today, f);
@@ -951,7 +1045,7 @@
     const tiles = FC_SIGNALS.map(s => '<button type="button" class="fc-tile fc-' + s.tone + '" data-fc-sig="' + s.key + '" aria-pressed="' + (f.signal === s.key) + '"><span class="fc-tile-head"><span>' + s.label + '</span><b>' + out.counts.signal[s.key] + '</b></span><strong>' + s.action + '</strong><small>' + (s.tone === 'live' && next ? 'Next deadline: ' + esc(ukWhen(next)) + '. ' : '') + s.note + '</small></button>').join('');
     const options = [['','All priorities'],['Pursue','Pursue'],['Monitor','Monitor'],['Ignore','Ignore']].map(([v,l]) => '<option value="' + v + '"' + (v === f.relevance ? ' selected' : '') + '>' + l + '</option>').join('');
     const style = '<style>' + FC_STYLE + '</style>';
-    return style + '<section class="card fc-wrap" id="tr-forecast" aria-labelledby="fc-heading"><div class="fc-header"><div><p class="fc-kicker">PROCUREMENT WATCH · NEXT 24 MONTHS</p><h2 id="fc-heading">Contract forecast</h2><p>What can you bid for now, prepare for next, or watch for renewal?</p></div><span class="fc-stamp">' + shown(area.label) + (area.id === 'National' ? ' · All regions' : ' + national') + ' <span>Updated ' + esc(out.updated ? ukWhen(out.updated) : 'date unknown') + '</span></span></div><div class="fc-tiles" role="group" aria-label="Filter by procurement signal">' + tiles + '</div><div class="fc-controls"><label class="fc-search">Search opportunities<input type="search" id="fc-search" placeholder="Try a council, contract or reference" value="' + esc(f.query || '') + '"></label><label>Priority<select id="fc-priority">' + options + '</select></label><button type="button" class="fc-reset" data-fc-reset>Reset filters</button></div><div class="fc-result-line"><span id="fc-count" role="status">' + forecastCount(results) + '</span><button type="button" class="fc-reset" data-fc-sig="" aria-pressed="' + !f.signal + '">All signals</button></div><div id="fc-results">' + results.html + '</div><button class="fc-more" data-fc-more type="button"' + (results.visible >= results.count ? ' hidden' : '') + '>Show more opportunities</button><details class="fc-method"><summary>How to read this forecast</summary><p><b>Open bids</b> have a published tender deadline. <b>Early notices</b> cover planning or market engagement, not confirmed tenders. <b>Expected renewals</b> are modelled 12 to 6 months before a framework ends or 9 to 3 months before a contract ends. Published extensions may move the window.</p><p>Priority is first-pass triage for Mack Living and Laurito. Contract values aren’t landlord rent. ' + shown(out.source) + '</p></details></section>';
+    return style + '<section class="card fc-wrap" id="tr-forecast" aria-labelledby="fc-heading"><div class="fc-header"><div><p class="fc-kicker">PROCUREMENT WATCH · NEXT 24 MONTHS</p><h2 id="fc-heading">Contract forecast</h2><p>What can you bid for now, prepare for next, or watch for renewal?</p></div><span class="fc-stamp">' + shown(area.label) + (area.id === 'National' ? ' · All regions' : ' + national') + ' <span>Updated ' + esc(out.updated ? ukWhen(out.updated) : 'date unknown') + '</span></span></div><div class="fc-tiles" role="group" aria-label="Filter by procurement signal">' + tiles + '</div><p><a href="#records/assets" class="as-open">Open contract asset register</a></p><div class="fc-controls"><label class="fc-search">Search opportunities<input type="search" id="fc-search" placeholder="Try a council, contract or reference" value="' + esc(f.query || '') + '"></label><label>Priority<select id="fc-priority">' + options + '</select></label><button type="button" class="fc-reset" data-fc-reset>Reset filters</button></div><div class="fc-result-line"><span id="fc-count" role="status">' + forecastCount(results) + '</span><button type="button" class="fc-reset" data-fc-sig="" aria-pressed="' + !f.signal + '">All signals</button></div><div id="fc-results">' + results.html + '</div><button class="fc-more" data-fc-more type="button"' + (results.visible >= results.count ? ' hidden' : '') + '>Show more opportunities</button><details class="fc-method"><summary>How to read this forecast</summary><p><b>Open bids</b> have a published tender deadline. <b>Early notices</b> cover planning or market engagement, not confirmed tenders. <b>Expected renewals</b> are modelled 12 to 6 months before a framework ends or 9 to 3 months before a contract ends. Published extensions may move the window.</p><p>Priority is first-pass triage for Mack Living and Laurito. Contract values aren’t landlord rent. ' + shown(out.source) + '</p></details></section>';
   }
   function forecastCount(data) {
     return data.count ? 'Showing ' + data.visible + ' of ' + data.count + ' opportunities' : '0 matching opportunities';
@@ -966,6 +1060,7 @@
     const priority = section.querySelector('#fc-priority');
     const resultBox = section.querySelector('#fc-results');
     const more = section.querySelector('[data-fc-more]');
+    resultBox.addEventListener('click', e => {const button = e.target.closest('[data-as-row]'); if (button) asDialog(button.dataset.asRow,button);});
     const update = (append = false) => {
       const countBefore = resultBox.children.length;
       const data = forecastResults(area,today,f);
@@ -1126,7 +1221,7 @@
     ];
     const newest = dated.slice().sort((a, b) => b.updated.localeCompare(a.updated))[0];
     const host = document.getElementById('records-body');
-    host.innerHTML = '<div id="rec-charts"></div><div class="an-start"><p class="bd-kicker">Records</p><h1>Data appendix for ' + esc(area.label) + '</h1><p>Catalogue dates and the position sheet. Raw framework, opportunity and workbook rows open from a chart or a button.</p></div>'
+    host.innerHTML = '<div id="rec-charts"></div><div class="an-start"><p class="bd-kicker">Records</p><h1>Data appendix for ' + esc(area.label) + '</h1><p>Catalogue dates and the position sheet. Raw framework, opportunity and workbook rows open from a chart or a button.</p><p><a href="#records/assets" class="as-open">Contract asset register</a></p></div>'
       + '<section class="card">' + kpiRow([
         {label: 'Deals executed', value: deals},
         {label: 'Properties held', value: held},
@@ -1177,6 +1272,7 @@
   }
   function openRecords(section) {
     const name = section || 'position';
+    if (name === 'assets') { asOpenRegister(); return; }
     if (name === 'position') { openPosition(); return; }
     leaveBoard();
     state.mode = 'records';
