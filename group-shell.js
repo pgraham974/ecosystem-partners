@@ -342,7 +342,7 @@
         {label: 'Framework records', value: String(frameworks.length)},
         {label: 'Competitors', value: String(comps.length)},
         {label: 'Competitors with a BiP award', value: String(withBip)},
-        {label: 'BiP file built', value: bip && bip.built ? ukWhen(bip.built) : 'Not yet recorded'}
+        {label: 'Last BiP check', value: bip && (bip.refreshChecked || bip.built) ? ukWhen([bip.built, bip.refreshChecked].filter(Boolean).sort().pop()) : 'Not yet recorded'}
       ])
       + takeList([
         topStatus ? topStatus.count + ' of ' + frameworks.length + ' framework records that list ' + area.label + ' are ' + topStatus.label + '.' : 'No framework record lists ' + area.label + '.',
