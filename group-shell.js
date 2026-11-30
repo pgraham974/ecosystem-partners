@@ -335,7 +335,7 @@
     const topStatus = statuses[0];
     const bip = state.evidence.bip;
     let benchLine = !benches.length ? 'No commercial benchmark is recorded for this area.' : (missing.length ? missing.map((row) => row.topic).join(' and ') + (missing.length > 1 ? ' are still to be supplied.' : ' is still to be supplied.') : 'Every recorded benchmark in this area has a cited figure.');
-    if (area.id === 'BRS' && state.ons && state.ons.areas && state.ons.areas['Bristol, City of']) benchLine += ' The council rent table and the ONS September 2026 Bristol rents are different series, and the figures do not match.';
+    if (area.id === 'BRS' && state.ons && state.ons.areas && state.ons.areas['Bristol, City of']) benchLine += ' The council rent table and the ONS ' + ((state.ons.areas['Bristol, City of'] || {}).month || 'latest') + ' Bristol rents are different series, and the figures do not match.';
     const host = $('#analysis-body');
     host.innerHTML = '<div class="ms-hero"><p class="lc-kicker">Analysis Dashboard</p><h1>Evidence for ' + esc(area.label) + '</h1><p class="lc-purpose">Framework status, competitors and the LHA spread for this area. Lease cards stay on Mack Living. Rent gap stays on the boardroom.</p></div>'
       + '<section class="card" id="ms-analytics">' + kpiRow([
