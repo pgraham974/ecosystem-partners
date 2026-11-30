@@ -1,10 +1,10 @@
 {
  "updated": "2026-11-30",
- "source": "BiP Intelligence (licensed), read 30 Nov 2026 through its opportunity search.",
+ "source": "BiP Intelligence (licensed), read 30 Nov 2026 through its opportunity search. Every row was re-opened on BiP to check its title and procurement stage.",
  "items": [
   {
    "id": "FC-001",
-   "title": "Emergency Accommodation",
+   "title": "Emergency Accommodation (4 short contracts)",
    "buyer": "Oldham Metropolitan Borough Council",
    "region": "GM",
    "kind": "expiry",
@@ -13,15 +13,16 @@
    "deadline": null,
    "start": "2025-12-24",
    "end": "2026-12-24",
-   "extension_text": "",
+   "extension_text": "4 separate contracts end 24 Dec 2026, 22 Jan 2027, 23 Feb 2027, 30 Apr 2027. The window shown uses the earliest",
    "extension_end": null,
-   "value_gbp": 414349.14,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "value_gbp": 790108.02,
+   "value_basis": "Combined value of 4 related contracts on BiP (not committed spend)",
    "framework": false,
    "suppliers": [
-    "Dacy Care Ltd"
+    "Dacy Care Ltd",
+    "Willow Tree Support Limited"
    ],
-   "supplier_count": 1,
+   "supplier_count": 2,
    "accom_type": "Temporary accommodation",
    "homes_or_units": null,
    "lease_or_term_text": "",
@@ -35,110 +36,19 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5470923878",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-002",
-   "title": "Emergency Accommodation",
-   "buyer": "Oldham Metropolitan Borough Council",
-   "region": "GM",
-   "kind": "expiry",
-   "notice_type": "Framework award",
-   "published": "2026-01-22",
-   "deadline": null,
-   "start": "2026-01-23",
-   "end": "2027-01-22",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 137737.6,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": true,
-   "suppliers": [
-    "Dacy Care Ltd"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5470923878",
+    "https://app.bipintelligence.com/ui/opportunities/award/5512274932",
+    "https://app.bipintelligence.com/ui/opportunities/award/5582482943",
+    "https://app.bipintelligence.com/ui/opportunities/award/5735228920"
    ],
-   "supplier_count": 1,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Pursue",
-   "reason": "Property-based contract in a priority area that ends by Nov 2028, so a re-tender is a chance for Mack to get on and for Laurito homes to be supplied into it.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5512274932",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-003",
-   "title": "Emergency Accommodation",
-   "buyer": "Oldham Metropolitan Borough Council",
-   "region": "GM",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2026-02-24",
-   "deadline": null,
-   "start": "2026-02-24",
-   "end": "2027-02-23",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 49852,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [
-    "Willow Tree Support Limited"
-   ],
-   "supplier_count": 1,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Pursue",
-   "reason": "Property-based contract in a priority area that ends by Nov 2028, so a re-tender is a chance for Mack to get on and for Laurito homes to be supplied into it.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5582482943",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-004",
-   "title": "Independent Living Scheme (ILS)",
-   "buyer": "Rochdale Borough Council",
-   "region": "GM",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2026-02-05",
-   "deadline": "2026-03-02",
-   "start": null,
-   "end": "2027-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 366667,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Independent living scheme with support; property route not clear from the summary.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5541504043",
-   "fts": "",
-   "checked": "2026-11-30"
+   "merged_ids": [
+    "FC-001",
+    "FC-002",
+    "FC-003",
+    "FC-007"
+   ]
   },
   {
    "id": "FC-005",
@@ -173,7 +83,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/6038027663",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/6038027663"
+   ]
   },
   {
    "id": "FC-006",
@@ -208,42 +121,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5692718208",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-007",
-   "title": "Emergency Accommodation",
-   "buyer": "Oldham Metropolitan Borough Council",
-   "region": "GM",
-   "kind": "expiry",
-   "notice_type": "Framework award",
-   "published": "2026-05-01",
-   "deadline": null,
-   "start": "2026-05-01",
-   "end": "2027-04-30",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 188169.28,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": true,
-   "suppliers": [
-    "Dacy Care Ltd"
-   ],
-   "supplier_count": 1,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Pursue",
-   "reason": "Property-based contract in a priority area that ends by Nov 2028, so a re-tender is a chance for Mack to get on and for Laurito homes to be supplied into it.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5735228920",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5692718208"
+   ]
   },
   {
    "id": "FC-008",
@@ -276,7 +157,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5998549128",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5998549128"
+   ]
   },
   {
    "id": "FC-009",
@@ -311,7 +195,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/6037484853",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/6037484853"
+   ]
   },
   {
    "id": "FC-010",
@@ -349,7 +236,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5557052607",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5557052607"
+   ]
   },
   {
    "id": "FC-011",
@@ -384,7 +274,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5484470071",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5484470071"
+   ]
   },
   {
    "id": "FC-012",
@@ -417,7 +310,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5880639985",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5880639985"
+   ]
   },
   {
    "id": "FC-013",
@@ -450,11 +346,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6037162523",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6037162523"
+   ]
   },
   {
    "id": "FC-014",
-   "title": "United Kingdom-Manchester: S1401-04 - Temporary and Supported Accommodation Provision",
+   "title": "S1401-04 - Temporary and Supported Accommodation Provision",
    "buyer": "Salford City Council",
    "region": "GM",
    "kind": "engagement",
@@ -483,7 +382,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5290981937",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5290981937"
+   ]
   },
   {
    "id": "FC-015",
@@ -516,7 +418,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5958059554",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5958059554"
+   ]
   },
   {
    "id": "FC-016",
@@ -549,73 +454,15 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6012756535",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-017",
-   "title": "Safety and Support Services for Temporary Accommodation, Emergency Response and Site Stabilisation",
-   "buyer": "Manchester City Council",
-   "region": "GM",
-   "kind": "pipeline",
-   "notice_type": "UK1 Pipeline",
-   "published": "2026-09-22",
-   "deadline": null,
-   "start": null,
-   "end": "2031-04-01",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 14880000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Pursue",
-   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes.",
-   "mack_named": false,
-   "links": {
-    "bip_record": "BE-12",
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6012944066",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-018",
-   "title": "Preliminary Market Engagement - Rochdale Council Empty Homes and Leasing Programme",
-   "buyer": "Rochdale Borough Council",
-   "region": "GM",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2026-05-20",
-   "deadline": null,
-   "start": null,
-   "end": "2031-07-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Pursue",
-   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5770751802",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6012756535",
+    "https://app.bipintelligence.com/ui/opportunities/notice/6012944066"
+   ],
+   "merged_ids": [
+    "FC-016",
+    "FC-017"
+   ]
   },
   {
    "id": "FC-019",
@@ -648,7 +495,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5412633511",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5412633511"
+   ]
   },
   {
    "id": "FC-020",
@@ -683,7 +533,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5072994079",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5072994079"
+   ]
   },
   {
    "id": "FC-021",
@@ -716,40 +569,15 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5983363476",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-022",
-   "title": "Community Accommodation Service Tier 3 (CAS3)",
-   "buyer": "Manchester City Council",
-   "region": "GM",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-11-28",
-   "deadline": null,
-   "start": null,
-   "end": "2027-12-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Justice",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": "BE-03",
-    "framework_item": "MoJ Community Accommodation Service (CAS) Open Framework, Lots 1-4"
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5425717621",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5983363476",
+    "https://app.bipintelligence.com/ui/opportunities/notice/5425717621"
+   ],
+   "merged_ids": [
+    "FC-021",
+    "FC-022"
+   ]
   },
   {
    "id": "FC-023",
@@ -784,205 +612,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5482438751",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-024",
-   "title": "Out-of-Hour Emergency Service for households who are at risk of homelessness outside of standard operating times. Out of Hours emergency housing options telephone service.",
-   "buyer": "Oldham Metropolitan Borough Council",
-   "region": "GM",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2026-09-28",
-   "deadline": "2026-11-20",
-   "start": null,
-   "end": "2028-11-30",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 130000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6022061110",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-025",
-   "title": "Mental Health and Homelessness Commission",
-   "buyer": "Manchester City Council",
-   "region": "GM",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2026-08-28",
-   "deadline": null,
-   "start": null,
-   "end": "2029-01-03",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 6800000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5974387375",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-026",
-   "title": "Mental Health and Homelessness",
-   "buyer": "Manchester City Council",
-   "region": "GM",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2026-08-14",
-   "deadline": "2026-10-13",
-   "start": null,
-   "end": "2029-01-03",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 6800000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5949959153",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-027",
-   "title": "GMCA 1982 - Safe Transitions - New Community Guidance",
-   "buyer": "Greater Manchester Combined Authority",
-   "region": "GM",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2026-05-24",
-   "deadline": null,
-   "start": null,
-   "end": "2029-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 307692,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5787452741",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-028",
-   "title": "Restricted Eligibility Support Service (RESS)",
-   "buyer": "Greater Manchester Combined Authority",
-   "region": "GM",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2026-05-24",
-   "deadline": null,
-   "start": null,
-   "end": "2029-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 1297461,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5787452783",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-029",
-   "title": "United Kingdom-Manchester: Housing Related Support Services",
-   "buyer": "Manchester City Council",
-   "region": "GM",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-06-18",
-   "deadline": null,
-   "start": null,
-   "end": "2029-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Young people",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5106909736",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5482438751"
+   ]
   },
   {
    "id": "FC-030",
@@ -1015,106 +648,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5880476208",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-031",
-   "title": "Supported Accommodation for Unaccompanied Asylum Seeking Children (Age 16 )",
-   "buyer": "Manchester City Council",
-   "region": "GM",
-   "kind": "pipeline",
-   "notice_type": "UK1 Pipeline",
-   "published": "2025-11-12",
-   "deadline": null,
-   "start": null,
-   "end": "2031-06-09",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 2200000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Asylum",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5400086518",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-032",
-   "title": "Supported Accommodation for Unaccompanied Asylum Seeking Children (Age 16 )",
-   "buyer": "Manchester City Council",
-   "region": "GM",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-11-12",
-   "deadline": null,
-   "start": null,
-   "end": "2031-06-09",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 6030000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Asylum",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5533023599",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-033",
-   "title": "Mental Health and Homelessness Market test",
-   "buyer": "Manchester City Council",
-   "region": "GM",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2026-06-18",
-   "deadline": null,
-   "start": null,
-   "end": "2031-09-30",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5839820205",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5880476208"
+   ]
   },
   {
    "id": "FC-034",
@@ -1147,7 +684,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5856707946",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5856707946"
+   ]
   },
   {
    "id": "FC-035",
@@ -1180,7 +720,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6046198141",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6046198141"
+   ]
   },
   {
    "id": "FC-036",
@@ -1213,73 +756,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6045702023",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-037",
-   "title": "GMCA 1769: RCC Supported Accommodation",
-   "buyer": "Greater Manchester Combined Authority",
-   "region": "GM",
-   "kind": "pipeline",
-   "notice_type": "UK1 Pipeline",
-   "published": "2026-03-24",
-   "deadline": null,
-   "start": null,
-   "end": "2034-09-30",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Young people",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5655689064",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-038",
-   "title": "Regional Care Cooperative - Supported Accommodation",
-   "buyer": "Greater Manchester Combined Authority",
-   "region": "GM",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2026-04-15",
-   "deadline": null,
-   "start": null,
-   "end": "2034-11-29",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 10200000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Young people",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5704150758",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6045702023"
+   ]
   },
   {
    "id": "FC-039",
@@ -1312,7 +792,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6045034102",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6045034102"
+   ]
   },
   {
    "id": "FC-040",
@@ -1356,7 +839,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/4167411050",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/4167411050"
+   ]
   },
   {
    "id": "FC-041",
@@ -1404,73 +890,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5673675770",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-042",
-   "title": "Domestic Violence and Abuse (DVA) safe accommodation and support services for individuals within the LGBTQ  community",
-   "buyer": "Manchester City Council",
-   "region": "GM",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2026-04-24",
-   "deadline": null,
-   "start": null,
-   "end": "2028-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 392000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Other",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Ignore",
-   "reason": "No property element found in the notice summary.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5732624130",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-043",
-   "title": "Independent Financial Advice advice",
-   "buyer": "Bristol City Council",
-   "region": "BRS",
-   "kind": "tender",
-   "notice_type": "UK4 Tender",
-   "published": "2026-03-02",
-   "deadline": null,
-   "start": null,
-   "end": null,
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Ignore",
-   "reason": "No property element: advice, volunteering, research or a support-only service.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5597648846",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5673675770"
+   ]
   },
   {
    "id": "FC-044",
@@ -1483,15 +906,16 @@
    "deadline": null,
    "start": "2025-02-01",
    "end": "2027-01-31",
-   "extension_text": "",
+   "extension_text": "2 separate contracts end 31 Jan 2027, 31 May 2027. The window shown uses the earliest",
    "extension_end": null,
-   "value_gbp": 262000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "value_gbp": 524000,
+   "value_basis": "Combined value of 2 related contracts on BiP (not committed spend)",
    "framework": false,
    "suppliers": [
-    "The Care Forum"
+    "The Care Forum",
+    "Bath Welcomes Refugees"
    ],
-   "supplier_count": 1,
+   "supplier_count": 2,
    "accom_type": "Refugee",
    "homes_or_units": null,
    "lease_or_term_text": "",
@@ -1505,95 +929,19 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/4915286942",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-045",
-   "title": "United Kingdom-Bath: Coordination of Volunteers to Support Refugees",
-   "buyer": "Bath & North East Somerset Council",
-   "region": "BRS",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2025-05-30",
-   "deadline": null,
-   "start": "2025-06-01",
-   "end": "2027-05-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 262000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [
-    "Bath Welcomes Refugees"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/4915286942",
+    "https://app.bipintelligence.com/ui/opportunities/award/5061661971"
    ],
-   "supplier_count": 1,
-   "accom_type": "Refugee",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Ignore",
-   "reason": "No property element: advice, volunteering, research or a support-only service.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5061661971",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-046",
-   "title": "G&R/HLN/Emergency Accommodation Framework",
-   "buyer": "Bristol City Council",
-   "region": "BRS",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2024-10-25",
-   "deadline": null,
-   "start": "2023-11-01",
-   "end": "2027-10-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 96000000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": true,
-   "suppliers": [
-    "A M E Fry",
-    "Access2homes Ltd",
-    "Ashley Community & Housing Limited T/A Ach",
-    "Ashley Guest Houses Ltd",
-    "Auvelle Limited",
-    "Bell Hill Housing Ltd",
-    "Caridon property",
-    "Designz Ltd",
-    "Elim Housing",
-    "GLR Care and Support Ltd",
-    "Homes4all",
-    "Housing Network Limited",
-    "Mack Residential",
-    "Millpond Housing Ltd",
-    "Mollitiam Housing Limited"
-   ],
-   "supplier_count": 19,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Pursue",
-   "reason": "Property-based contract in a priority area that ends by Nov 2028, so a re-tender is a chance for Mack to get on and for Laurito homes to be supplied into it.",
-   "mack_named": true,
-   "links": {
-    "bip_record": "BE-30",
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/4675245690",
-   "fts": "",
-   "checked": "2026-11-30"
+   "merged_ids": [
+    "FC-044",
+    "FC-045"
+   ]
   },
   {
    "id": "FC-047",
-   "title": "B&NES Homelessness Prevention: Young People Supported Accommodation: Complex Needs and Young Parents Dispersed",
+   "title": "B&NES Homelessness Prevention: Young People Supported Accommodation (2 contracts, Curo)",
    "buyer": "Bath & North East Somerset Council",
    "region": "BRS",
    "kind": "expiry",
@@ -1602,10 +950,10 @@
    "deadline": null,
    "start": "2026-04-01",
    "end": "2028-03-31",
-   "extension_text": "",
+   "extension_text": "2 separate contracts end 31 Mar 2028, 31 Mar 2028. The window shown uses the earliest",
    "extension_end": null,
-   "value_gbp": 101894,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "value_gbp": 338364,
+   "value_basis": "Combined value of 2 related contracts on BiP (not committed spend)",
    "framework": false,
    "suppliers": [
     "Curo choice"
@@ -1624,7 +972,15 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5675521374",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5675521374",
+    "https://app.bipintelligence.com/ui/opportunities/award/5675718748"
+   ],
+   "merged_ids": [
+    "FC-047",
+    "FC-064"
+   ]
   },
   {
    "id": "FC-048",
@@ -1659,7 +1015,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5692718054",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5692718054"
+   ]
   },
   {
    "id": "FC-049",
@@ -1692,77 +1051,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6047600929",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-050",
-   "title": "United Kingdom-Weston-super-Mare, North Somerset: Invitation to Participate in Market Engagement: Emergency Accommodation Framework 2026",
-   "buyer": "North Somerset Council",
-   "region": "BRS",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-09-12",
-   "deadline": null,
-   "start": null,
-   "end": "2030-04-13",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": true,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Pursue",
-   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5290981927",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-051",
-   "title": "United Kingdom-Weston-super-Mare, North Somerset: Emergency Accommodation Open Framework",
-   "buyer": "North Somerset Council",
-   "region": "BRS",
-   "kind": "pipeline",
-   "notice_type": "UK1 Pipeline",
-   "published": "2025-06-05",
-   "deadline": null,
-   "start": null,
-   "end": "2030-04-13",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 4000000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": true,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Pursue",
-   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5075253095",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6047600929"
+   ]
   },
   {
    "id": "FC-052",
-   "title": "Emergency Accommodation Framework",
+   "title": "Emergency Accommodation Framework (re-procurement of the G&R/HLN framework, Mack Residential is a current supplier)",
    "buyer": "Bristol City Council",
    "region": "BRS",
    "kind": "pipeline",
@@ -1776,55 +1072,47 @@
    "value_gbp": 80000000,
    "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
    "framework": true,
-   "suppliers": [],
-   "supplier_count": 0,
+   "suppliers": [
+    "A M E Fry",
+    "Access2homes Ltd",
+    "Ashley Community & Housing Limited T/A Ach",
+    "Ashley Guest Houses Ltd",
+    "Auvelle Limited",
+    "Bell Hill Housing Ltd",
+    "Caridon property",
+    "Designz Ltd",
+    "Elim Housing",
+    "GLR Care and Support Ltd",
+    "Homes4all",
+    "Housing Network Limited",
+    "Mack Residential",
+    "Millpond Housing Ltd",
+    "Mollitiam Housing Limited"
+   ],
+   "supplier_count": 19,
    "accom_type": "Temporary accommodation",
    "homes_or_units": null,
    "lease_or_term_text": "",
    "self_contained": null,
    "relevance": "Pursue",
-   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes.",
-   "mack_named": false,
+   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes. The current contract this replaces ends 31 Oct 2027.",
+   "mack_named": true,
    "links": {
     "bip_record": null,
     "framework_item": null
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5772376568",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-053",
-   "title": "United Kingdom-Bristol: Supported Accommodation",
-   "buyer": "Bristol City Council",
-   "region": "BRS",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-10-07",
-   "deadline": null,
-   "start": null,
-   "end": "2034-06-30",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Pursue",
-   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5333425752",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5772376568",
+    "https://app.bipintelligence.com/ui/opportunities/award/4675245690"
+   ],
+   "merged_ids": [
+    "FC-052",
+    "FC-046"
+   ],
+   "incumbent_end": "2027-10-31"
   },
   {
    "id": "FC-054",
@@ -1857,40 +1145,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6047504939",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-055",
-   "title": "Supported Accommodation Service in Swindon to Bath and North East Somerset, Swindon and Wiltshire Integrated Care Board",
-   "buyer": "Nhs Bath & North East Somerset, Swindon & Wiltshire Integrated Care Board",
-   "region": "BRS",
-   "kind": "tender",
-   "notice_type": "UK4 Tender",
-   "published": "2025-11-20",
-   "deadline": null,
-   "start": null,
-   "end": null,
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Supported",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5412841059",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6047504939"
+   ]
   },
   {
    "id": "FC-056",
@@ -1925,7 +1183,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5817160421",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5817160421"
+   ]
   },
   {
    "id": "FC-057",
@@ -1960,7 +1221,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/6038447306",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/6038447306"
+   ]
   },
   {
    "id": "FC-058",
@@ -1995,11 +1259,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5861386146",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5861386146"
+   ]
   },
   {
    "id": "FC-059",
-   "title": "United Kingdom-Bath: Bath and North East Somerset Homelessness Prevention Pathway Services - Manvers  Street",
+   "title": "Bath and North East Somerset Homelessness Prevention Pathway Services - Manvers  Street",
    "buyer": "Bath & North East Somerset Council",
    "region": "BRS",
    "kind": "expiry",
@@ -2030,77 +1297,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5305401918",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-060",
-   "title": "G&R/HLN/Young People's Supported Accommodation - 1625IP",
-   "buyer": "Bristol City Council",
-   "region": "BRS",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2025-08-18",
-   "deadline": null,
-   "start": "2024-04-01",
-   "end": "2027-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 2673315,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [
-    "1625 Independent People"
-   ],
-   "supplier_count": 1,
-   "accom_type": "Young people",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5249297069",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-061",
-   "title": "Young People's Supported Accommodation",
-   "buyer": "Bristol City Council",
-   "region": "BRS",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2025-06-25",
-   "deadline": null,
-   "start": "2024-04-01",
-   "end": "2027-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 1576518,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [
-    "Livewest Homes Limited"
-   ],
-   "supplier_count": 1,
-   "accom_type": "Young people",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5125285204",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5305401918"
+   ]
   },
   {
    "id": "FC-062",
@@ -2135,7 +1335,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/4692786394",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/4692786394"
+   ]
   },
   {
    "id": "FC-063",
@@ -2170,46 +1373,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/6038448724",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-064",
-   "title": "B&NES: Homelessness Prevention: Young People's Supported Accommodation: Transitional Accommodation for Young People (Bath Foyer)",
-   "buyer": "Bath & North East Somerset Council",
-   "region": "BRS",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2026-04-01",
-   "deadline": null,
-   "start": "2026-04-01",
-   "end": "2028-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 236470,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [
-    "Curo choice"
-   ],
-   "supplier_count": 1,
-   "accom_type": "Young people",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5675718748",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/6038448724"
+   ]
   },
   {
    "id": "FC-065",
-   "title": "Adult Supported Accommodation Pathways",
+   "title": "Adult Supported Accommodation Pathways (incl. Pathway 4)",
    "buyer": "Bristol City Council",
    "region": "BRS",
    "kind": "expiry",
@@ -2218,10 +1389,10 @@
    "deadline": null,
    "start": "2025-04-01",
    "end": "2028-03-31",
-   "extension_text": "",
+   "extension_text": "2 separate contracts end 31 Mar 2028, 31 Mar 2028. The window shown uses the earliest",
    "extension_end": null,
-   "value_gbp": 26909370,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "value_gbp": 30846870,
+   "value_basis": "Combined value of 2 related contracts on BiP (not committed spend)",
    "framework": false,
    "suppliers": [
     "Bristol Missing Link",
@@ -2232,9 +1403,10 @@
     "Second Step",
     "Self Help Community Housing Association Limited",
     "St Mungo&#039;S Community Housing Association",
-    "The Riverside Group Limited"
+    "The Riverside Group Limited",
+    "Addiction Recovery Agency Limited"
    ],
-   "supplier_count": 9,
+   "supplier_count": 10,
    "accom_type": "Temporary accommodation",
    "homes_or_units": null,
    "lease_or_term_text": "",
@@ -2248,42 +1420,15 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5011534956",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-066",
-   "title": "Adult Supported Accommodation - Pathway 4",
-   "buyer": "Bristol City Council",
-   "region": "BRS",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2025-05-09",
-   "deadline": null,
-   "start": "2025-04-01",
-   "end": "2028-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 3937500,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [
-    "Addiction Recovery Agency Limited"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5011534956",
+    "https://app.bipintelligence.com/ui/opportunities/award/5007095471"
    ],
-   "supplier_count": 1,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5007095471",
-   "fts": "",
-   "checked": "2026-11-30"
+   "merged_ids": [
+    "FC-065",
+    "FC-066"
+   ]
   },
   {
    "id": "FC-067",
@@ -2301,14 +1446,17 @@
    "value_gbp": 5902548,
    "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
    "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
+   "suppliers": [
+    "1625 Independent People",
+    "Livewest Homes Limited"
+   ],
+   "supplier_count": 2,
    "accom_type": "Young people",
    "homes_or_units": null,
    "lease_or_term_text": "",
    "self_contained": null,
    "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
+   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act. The current contracts this replaces end 31 Mar 2027 and 31 Mar 2027.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -2316,7 +1464,18 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5775641649",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5775641649",
+    "https://app.bipintelligence.com/ui/opportunities/award/5249297069",
+    "https://app.bipintelligence.com/ui/opportunities/award/5125285204"
+   ],
+   "merged_ids": [
+    "FC-067",
+    "FC-060",
+    "FC-061"
+   ],
+   "incumbent_end": "2027-03-31"
   },
   {
    "id": "FC-068",
@@ -2365,7 +1524,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/4763553072",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/4763553072"
+   ]
   },
   {
    "id": "FC-069",
@@ -2400,7 +1562,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5850205356",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5850205356"
+   ]
   },
   {
    "id": "FC-070",
@@ -2435,40 +1600,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5721656607",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-071",
-   "title": "GCC026 - Provision of Somewhere Safe to Stay Hubs in Cheltenham and Gloucester",
-   "buyer": "Gloucester City Council",
-   "region": "GLOS",
-   "kind": "tender",
-   "notice_type": "UK4 Tender",
-   "published": "2026-11-04",
-   "deadline": "2026-11-30",
-   "start": null,
-   "end": "2031-08-01",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 2266667,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Hub-based crisis service in Cheltenham and Gloucester; property element unclear and the deadline is today.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6038055365",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5721656607"
+   ]
   },
   {
    "id": "FC-072",
@@ -2503,11 +1638,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5637436203",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5637436203"
+   ]
   },
   {
    "id": "FC-073",
-   "title": "United Kingdom-Gloucester: Contract for the provision of CS0001 - Cheltenham & Gloucester Asylum Seeker  Support Services- Unique Identifier ocds-h6vhtk-055625",
+   "title": "Contract for the provision of CS0001 - Cheltenham & Gloucester Asylum Seeker  Support Services- Unique Identifier ocds-h6vhtk-055625",
    "buyer": "Gloucester City Council",
    "region": "GLOS",
    "kind": "expiry",
@@ -2538,106 +1676,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5363963780",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-074",
-   "title": "United Kingdom-Gloucester: Supported Accommodation Framework",
-   "buyer": "Gloucestershire County Council",
-   "region": "GLOS",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-11-04",
-   "deadline": "2026-01-06",
-   "start": null,
-   "end": "2029-05-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 48000000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": true,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Young people",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5385788275",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-075",
-   "title": "Gloucestershire County Council Supported Accommodation at Trevone House (Updated)",
-   "buyer": "Gloucestershire County Council",
-   "region": "GLOS",
-   "kind": "tender",
-   "notice_type": "UK4 Tender",
-   "published": "2026-11-20",
-   "deadline": "2026-11-30",
-   "start": null,
-   "end": "2030-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 7500000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Young people",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6044478233",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-076",
-   "title": "Gloucestershire County Council Supported Accommodation at Trevone House",
-   "buyer": "Gloucestershire County Council",
-   "region": "GLOS",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2026-08-17",
-   "deadline": null,
-   "start": null,
-   "end": "2030-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Supported",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5954832867",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5363963780"
+   ]
   },
   {
    "id": "FC-077",
@@ -2672,7 +1714,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3905065581",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3905065581"
+   ]
   },
   {
    "id": "FC-078",
@@ -2707,7 +1752,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3905065508",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3905065508"
+   ]
   },
   {
    "id": "FC-079",
@@ -2742,7 +1790,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3904401231",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3904401231"
+   ]
   },
   {
    "id": "FC-080",
@@ -2755,10 +1806,10 @@
    "deadline": null,
    "start": "2023-04-17",
    "end": "2028-04-17",
-   "extension_text": "",
+   "extension_text": "2 separate contracts end 17 Apr 2028, 18 Apr 2028. The window shown uses the earliest",
    "extension_end": null,
-   "value_gbp": 16706325,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "value_gbp": 27243525,
+   "value_basis": "Combined value of 2 related contracts on BiP (not committed spend)",
    "framework": false,
    "suppliers": [
     "Housing Action Management Ltd"
@@ -2777,7 +1828,15 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3857045851",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3857045851",
+    "https://app.bipintelligence.com/ui/opportunities/award/3905065608"
+   ],
+   "merged_ids": [
+    "FC-080",
+    "FC-082"
+   ]
   },
   {
    "id": "FC-081",
@@ -2790,10 +1849,10 @@
    "deadline": null,
    "start": "2023-04-17",
    "end": "2028-04-17",
-   "extension_text": "",
+   "extension_text": "2 separate contracts end 17 Apr 2028, 18 Apr 2028. The window shown uses the earliest",
    "extension_end": null,
-   "value_gbp": 1030533,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "value_gbp": 14830078,
+   "value_basis": "Combined value of 2 related contracts on BiP (not committed spend)",
    "framework": false,
    "suppliers": [
     "Housing Action Management Ltd"
@@ -2812,77 +1871,15 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3855493361",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-082",
-   "title": "CAS3 National Roll Out - London North Central",
-   "buyer": "Ministry Of Justice",
-   "region": "National",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2023-06-15",
-   "deadline": null,
-   "start": "2023-04-18",
-   "end": "2028-04-18",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 10537200,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [
-    "Housing Action Management Ltd"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3855493361",
+    "https://app.bipintelligence.com/ui/opportunities/award/3905065599"
    ],
-   "supplier_count": 1,
-   "accom_type": "Justice",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Regional CAS3 contract in London, outside the priority areas; useful as a re-tender date marker for the MoJ CAS framework.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": "CAS3 current regional contracts (Community Accommodation Service Tier 3)"
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3905065608",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-083",
-   "title": "CAS3 National Roll Out - London North East",
-   "buyer": "Ministry Of Justice",
-   "region": "National",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2023-06-15",
-   "deadline": null,
-   "start": "2023-04-18",
-   "end": "2028-04-18",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 13799545,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [
-    "Housing Action Management Ltd"
-   ],
-   "supplier_count": 1,
-   "accom_type": "Justice",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Regional CAS3 contract in London, outside the priority areas; useful as a re-tender date marker for the MoJ CAS framework.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": "CAS3 current regional contracts (Community Accommodation Service Tier 3)"
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3905065599",
-   "fts": "",
-   "checked": "2026-11-30"
+   "merged_ids": [
+    "FC-081",
+    "FC-083"
+   ]
   },
   {
    "id": "FC-084",
@@ -2917,7 +1914,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3905065554",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3905065554"
+   ]
   },
   {
    "id": "FC-085",
@@ -2952,7 +1952,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3905065545",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3905065545"
+   ]
   },
   {
    "id": "FC-086",
@@ -2987,7 +1990,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3904401322",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3904401322"
+   ]
   },
   {
    "id": "FC-087",
@@ -3022,7 +2028,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3904401249",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3904401249"
+   ]
   },
   {
    "id": "FC-088",
@@ -3057,139 +2066,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3905065572",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-089",
-   "title": "United Kingdom-London: St John's Approved Premises",
-   "buyer": "Ministry Of Justice",
-   "region": "National",
-   "kind": "tender",
-   "notice_type": "UK4 Tender",
-   "published": "2025-09-22",
-   "deadline": null,
-   "start": null,
-   "end": null,
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Justice",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5308276933",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-090",
-   "title": "United Kingdom-London: Adelaide House - Independent Approved Premises",
-   "buyer": "Ministry Of Justice",
-   "region": "National",
-   "kind": "tender",
-   "notice_type": "UK4 Tender",
-   "published": "2025-09-22",
-   "deadline": null,
-   "start": null,
-   "end": null,
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Justice",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5308276914",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-091",
-   "title": "United Kingdom-London: Langdon House- Independent Approved Premises",
-   "buyer": "Ministry Of Justice",
-   "region": "National",
-   "kind": "tender",
-   "notice_type": "UK4 Tender",
-   "published": "2025-09-22",
-   "deadline": null,
-   "start": null,
-   "end": null,
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Justice",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5308276951",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-092",
-   "title": "United Kingdom-London: Elizabeth Fry Charity - Independent Approved Premises",
-   "buyer": "Ministry Of Justice",
-   "region": "National",
-   "kind": "tender",
-   "notice_type": "UK4 Tender",
-   "published": "2025-09-22",
-   "deadline": null,
-   "start": null,
-   "end": null,
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Justice",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5308276942",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3905065572"
+   ]
   },
   {
    "id": "FC-093",
@@ -3222,7 +2102,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5464669365",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5464669365"
+   ]
   },
   {
    "id": "FC-094",
@@ -3257,7 +2140,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3215445142",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3215445142"
+   ]
   },
   {
    "id": "FC-095",
@@ -3292,7 +2178,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3210086389",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3210086389"
+   ]
   },
   {
    "id": "FC-096",
@@ -3327,11 +2216,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3202447823",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3202447823"
+   ]
   },
   {
    "id": "FC-097",
-   "title": "United Kingdom-London: Forensic analysis of seized items in HMPPS settings",
+   "title": "Forensic analysis of seized items in HMPPS settings",
    "buyer": "Ministry Of Justice",
    "region": "National",
    "kind": "engagement",
@@ -3360,11 +2252,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5290939323",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5290939323"
+   ]
   },
   {
    "id": "FC-098",
-   "title": "United Kingdom-London: The Provision of Alcohol Testing",
+   "title": "The Provision of Alcohol Testing",
    "buyer": "Ministry Of Justice",
    "region": "National",
    "kind": "engagement",
@@ -3393,7 +2288,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5275283583",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5275283583"
+   ]
   },
   {
    "id": "FC-099",
@@ -3426,106 +2324,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5573187991",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-100",
-   "title": "Provision of Community Accommodation Services",
-   "buyer": "Ministry Of Justice",
-   "region": "National",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-08-14",
-   "deadline": null,
-   "start": null,
-   "end": "2034-10-20",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 2000000000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Justice",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5725686125",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-101",
-   "title": "United Kingdom-London: Provision of Community Accommodation Services",
-   "buyer": "Ministry Of Justice",
-   "region": "National",
-   "kind": "pipeline",
-   "notice_type": "UK1 Pipeline",
-   "published": "2025-08-12",
-   "deadline": null,
-   "start": null,
-   "end": "2034-10-20",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 2000000000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Justice",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5238675082",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-102",
-   "title": "Provision of Community Accommodation Services",
-   "buyer": "Ministry Of Justice",
-   "region": "National",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2026-03-10",
-   "deadline": "2026-06-11",
-   "start": null,
-   "end": "2034-10-25",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 2000000000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": true,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Justice",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5725686105",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5573187991"
+   ]
   },
   {
    "id": "FC-103",
@@ -3558,7 +2360,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5659471199",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5659471199"
+   ]
   },
   {
    "id": "FC-104",
@@ -3591,11 +2396,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5659471271",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5659471271"
+   ]
   },
   {
    "id": "FC-105",
-   "title": "United Kingdom-London: Provision of Wellbeing and Safeguarding Services for Asylum Support and Accommodation Programme (ASAP)",
+   "title": "Provision of Wellbeing and Safeguarding Services for Asylum Support and Accommodation Programme (ASAP)",
    "buyer": "Home Office",
    "region": "National",
    "kind": "engagement",
@@ -3624,7 +2432,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5121607082",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5121607082"
+   ]
   },
   {
    "id": "FC-106",
@@ -3659,7 +2470,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5934881250",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5934881250"
+   ]
   },
   {
    "id": "FC-107",
@@ -3694,7 +2508,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5806913015",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5806913015"
+   ]
   },
   {
    "id": "FC-108",
@@ -3730,7 +2547,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5791002113",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5791002113"
+   ]
   },
   {
    "id": "FC-109",
@@ -3765,7 +2585,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5880476078",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5880476078"
+   ]
   },
   {
    "id": "FC-110",
@@ -3800,7 +2623,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5814303074",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5814303074"
+   ]
   },
   {
    "id": "FC-111",
@@ -3835,7 +2661,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5673122270",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5673122270"
+   ]
   },
   {
    "id": "FC-112",
@@ -3870,11 +2699,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5907814786",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5907814786"
+   ]
   },
   {
    "id": "FC-113",
-   "title": "United Kingdom-Wallasey: Accommodation-based service for Women fleeing, or at risk of Domestic Abuse, who present with complex needs",
+   "title": "Accommodation-based service for Women fleeing, or at risk of Domestic Abuse, who present with complex needs",
    "buyer": "Wirral Council",
    "region": "LIV",
    "kind": "expiry",
@@ -3905,7 +2737,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5312714950",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5312714950"
+   ]
   },
   {
    "id": "FC-114",
@@ -3940,46 +2775,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5533023141",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-115",
-   "title": "United Kingdom-Widnes: Refugee Resettlement Support Contract - VEAT",
-   "buyer": "Halton Borough Council",
-   "region": "LIV",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2025-01-27",
-   "deadline": null,
-   "start": "2025-04-01",
-   "end": "2028-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 593880,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [
-    "Plus Dane Group"
-   ],
-   "supplier_count": 1,
-   "accom_type": "Refugee",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Property route, but outside the three priority areas.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/4811729664",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5533023141"
+   ]
   },
   {
    "id": "FC-116",
-   "title": "United Kingdom-WIDNES: Refugee Resettlement Support Contract",
+   "title": "Refugee Resettlement Support Contract",
    "buyer": "Halton Borough Council",
    "region": "LIV",
    "kind": "expiry",
@@ -4010,7 +2813,15 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/4792073450",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/4792073450",
+    "https://app.bipintelligence.com/ui/opportunities/award/4811729664"
+   ],
+   "merged_ids": [
+    "FC-116",
+    "FC-115"
+   ]
   },
   {
    "id": "FC-117",
@@ -4046,7 +2857,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5950298832",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5950298832"
+   ]
   },
   {
    "id": "FC-118",
@@ -4081,7 +2895,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5879849478",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5879849478"
+   ]
   },
   {
    "id": "FC-119",
@@ -4114,40 +2931,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5767342816",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-120",
-   "title": "Pre-habilitation Service for Drugs and Alcohol (Market Engagement Event)",
-   "buyer": "Liverpool City Council",
-   "region": "LIV",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2026-05-01",
-   "deadline": null,
-   "start": null,
-   "end": "2029-03-30",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 750000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Supported",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5735378519",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5767342816"
+   ]
   },
   {
    "id": "FC-121",
@@ -4180,40 +2967,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5972469344",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-122",
-   "title": "Homelessness Resettlement Fund",
-   "buyer": "Cheshire East Council",
-   "region": "CHS",
-   "kind": "tender",
-   "notice_type": "UK4 Tender",
-   "published": "2026-03-11",
-   "deadline": null,
-   "start": null,
-   "end": "2026-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 773500,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Refugee",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5620954255",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5972469344"
+   ]
   },
   {
    "id": "FC-123",
@@ -4248,7 +3005,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5794940289",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5794940289"
+   ]
   },
   {
    "id": "FC-124",
@@ -4283,7 +3043,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5891663163",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5891663163"
+   ]
   },
   {
    "id": "FC-125",
@@ -4318,44 +3081,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/4733834843",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-126",
-   "title": "United Kingdom-Crewe: Registered Social Landlord Supported Housing Development: Post ME Questionnaire",
-   "buyer": "Cheshire East Council",
-   "region": "CHS",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-09-17",
-   "deadline": null,
-   "start": null,
-   "end": "2030-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 400,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Supported",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5299800062",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/4733834843"
+   ]
   },
   {
    "id": "FC-127",
-   "title": "United Kingdom-Crewe: Registered Social Landlord Supported Housing Development: Engagement Event",
+   "title": "Registered Social Landlord Supported Housing Development: Engagement Event",
    "buyer": "Cheshire East Council",
    "region": "CHS",
    "kind": "engagement",
@@ -4384,40 +3117,17 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5256693500",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-128",
-   "title": "United Kingdom-Crewe: Registered Social Landlord Supported Housing Development: Engagement Event",
-   "buyer": "Cheshire East Borough Council",
-   "region": "CHS",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-08-21",
-   "deadline": null,
-   "start": null,
-   "end": "2030-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 400,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Supported",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5254256359",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5256693500",
+    "https://app.bipintelligence.com/ui/opportunities/notice/5299800062",
+    "https://app.bipintelligence.com/ui/opportunities/notice/5254256359"
+   ],
+   "merged_ids": [
+    "FC-127",
+    "FC-126",
+    "FC-128"
+   ]
   },
   {
    "id": "FC-129",
@@ -4450,40 +3160,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5770750321",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-130",
-   "title": "United Kingdom-Crewe: Supported Accommodation for 16-25 year olds",
-   "buyer": "Cheshire East Council",
-   "region": "CHS",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-06-11",
-   "deadline": null,
-   "start": null,
-   "end": "2031-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 24700000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Asylum",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5090997342",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5770750321"
+   ]
   },
   {
    "id": "FC-131",
@@ -4516,7 +3196,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6015262670",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6015262670"
+   ]
   },
   {
    "id": "FC-132",
@@ -4549,73 +3232,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5756483623",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-133",
-   "title": "United Kingdom-Birmingham: Crisis Housing",
-   "buyer": "University Hospitals Birmingham Nhs Foundation Trust",
-   "region": "BIR",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-05-30",
-   "deadline": null,
-   "start": null,
-   "end": null,
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 650000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Property route, but outside the three priority areas.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5061985713",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-134",
-   "title": "Crisis Housing PROC.90.0023 - Early Engagement",
-   "buyer": "University Hospitals Birmingham Nhs Foundation Trust",
-   "region": "BIR",
-   "kind": "tender",
-   "notice_type": "UK4 Tender",
-   "published": "2025-06-04",
-   "deadline": null,
-   "start": null,
-   "end": null,
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 520000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Property route, but outside the three priority areas.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5072885872",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5756483623"
+   ]
   },
   {
    "id": "FC-135",
@@ -4650,11 +3270,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5941405221",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5941405221"
+   ]
   },
   {
    "id": "FC-136",
-   "title": "United Kingdom-Coventry: COV - Supporting Families from Temporary Accommodation into Private Rented Sector Accommodation",
+   "title": "COV - Supporting Families from Temporary Accommodation into Private Rented Sector Accommodation",
    "buyer": "Coventry City Council",
    "region": "BIR",
    "kind": "expiry",
@@ -4663,10 +3286,10 @@
    "deadline": null,
    "start": "2025-05-19",
    "end": "2027-04-30",
-   "extension_text": "",
+   "extension_text": "2 separate contracts end 30 Apr 2027, 8 May 2027. The window shown uses the earliest",
    "extension_end": null,
-   "value_gbp": 1159200,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "value_gbp": 2125200,
+   "value_basis": "Combined value of 2 related contracts on BiP (not committed spend)",
    "framework": false,
    "suppliers": [
     "Beam Up Ltd"
@@ -4685,42 +3308,15 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5119694136",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-137",
-   "title": "United Kingdom-Coventry: COV - Supporting Families from Temporary Accommodation into Private Rented Sector Accommodation",
-   "buyer": "Coventry City Council",
-   "region": "BIR",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2025-04-25",
-   "deadline": null,
-   "start": "2025-05-09",
-   "end": "2027-05-08",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 966000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [
-    "Beam Up Ltd"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5119694136",
+    "https://app.bipintelligence.com/ui/opportunities/award/4978768669"
    ],
-   "supplier_count": 1,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Property route, but outside the three priority areas.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/4978768669",
-   "fts": "",
-   "checked": "2026-11-30"
+   "merged_ids": [
+    "FC-136",
+    "FC-137"
+   ]
   },
   {
    "id": "FC-138",
@@ -4755,11 +3351,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/4019129484",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/4019129484"
+   ]
   },
   {
    "id": "FC-139",
-   "title": "United Kingdom-Oldbury: Emergency Accommodation 2023 - 2025",
+   "title": "Emergency Accommodation 2023 - 2025",
    "buyer": "Sandwell Metropolitan Borough Council",
    "region": "BIR",
    "kind": "expiry",
@@ -4797,111 +3396,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/4284454552",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-140",
-   "title": "Temporary Accommodation - Landlords",
-   "buyer": "Coventry City Council",
-   "region": "BIR",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2022-09-07",
-   "deadline": null,
-   "start": "2022-09-01",
-   "end": "2027-08-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 2195500,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [
-    "Centennial Property Limited T/A The Housing Network",
-    "Exclusive Housing Solutions Ltd"
-   ],
-   "supplier_count": 2,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": true,
-   "relevance": "Monitor",
-   "reason": "Property route, but outside the three priority areas.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3460378562",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-141",
-   "title": "COV - Temporary Accommodation - Landlords - disability / wheelchair accessible - AWARD",
-   "buyer": "Coventry City Council",
-   "region": "BIR",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2024-10-21",
-   "deadline": null,
-   "start": "2024-10-14",
-   "end": "2027-10-13",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [
-    "3 WIN INVESTOR LIMITED"
-   ],
-   "supplier_count": 1,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Property route, but outside the three priority areas.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/4666829648",
-   "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-142",
-   "title": "United Kingdom-Coventry: Housing Related Support Services (2026)",
-   "buyer": "Coventry City Council",
-   "region": "BIR",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-06-03",
-   "deadline": null,
-   "start": null,
-   "end": "2028-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 14814000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Property route, but outside the three priority areas.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5070429540",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/4284454552"
+   ]
   },
   {
    "id": "FC-143",
@@ -4939,11 +3437,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5659259910",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5659259910"
+   ]
   },
   {
    "id": "FC-144",
-   "title": "COV - Temporary Accommodation - Landlords (5 lots) - AWARD",
+   "title": "COV - Temporary Accommodation - Landlords (3 contracts incl. accessible homes)",
    "buyer": "Coventry City Council",
    "region": "BIR",
    "kind": "expiry",
@@ -4951,18 +3452,20 @@
    "published": "2023-05-19",
    "deadline": null,
    "start": "2023-05-15",
-   "end": "2028-05-14",
-   "extension_text": "",
+   "end": "2027-08-31",
+   "extension_text": "3 separate contracts end 31 Aug 2027, 13 Oct 2027, 14 May 2028. The window shown uses the earliest",
    "extension_end": null,
-   "value_gbp": 5232901,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "value_gbp": 7428401,
+   "value_basis": "Combined value of 3 related contracts on BiP (not committed spend)",
    "framework": false,
    "suppliers": [
     "Diverse Housing Group Ltd",
     "Exclusive Housing Solutions Ltd",
-    "Housing Network Limited"
+    "Housing Network Limited",
+    "Centennial Property Limited T/A The Housing Network",
+    "3 WIN INVESTOR LIMITED"
    ],
-   "supplier_count": 3,
+   "supplier_count": 5,
    "accom_type": "Temporary accommodation",
    "homes_or_units": null,
    "lease_or_term_text": "",
@@ -4976,7 +3479,17 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/3860545916",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/3860545916",
+    "https://app.bipintelligence.com/ui/opportunities/award/3460378562",
+    "https://app.bipintelligence.com/ui/opportunities/award/4666829648"
+   ],
+   "merged_ids": [
+    "FC-144",
+    "FC-140",
+    "FC-141"
+   ]
   },
   {
    "id": "FC-145",
@@ -5011,7 +3524,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5828452676",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5828452676"
+   ]
   },
   {
    "id": "FC-146",
@@ -5024,10 +3540,10 @@
    "deadline": null,
    "start": "2026-07-01",
    "end": "2028-06-30",
-   "extension_text": "",
+   "extension_text": "2 separate contracts end 30 Jun 2028, 31 Jul 2028. The window shown uses the earliest",
    "extension_end": null,
-   "value_gbp": 960000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "value_gbp": 1760000,
+   "value_basis": "Combined value of 2 related contracts on BiP (not committed spend)",
    "framework": false,
    "suppliers": [
     "People Potential Possibilities"
@@ -5046,42 +3562,15 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/6000645325",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-147",
-   "title": "Young People's Supported Accommodation",
-   "buyer": "Wolverhampton City Council",
-   "region": "BIR",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2026-07-01",
-   "deadline": null,
-   "start": "2026-08-01",
-   "end": "2028-07-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 800000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [
-    "People Potential Possibilities"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/6000645325",
+    "https://app.bipintelligence.com/ui/opportunities/award/5858257843"
    ],
-   "supplier_count": 1,
-   "accom_type": "Young people",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5858257843",
-   "fts": "",
-   "checked": "2026-11-30"
+   "merged_ids": [
+    "FC-146",
+    "FC-147"
+   ]
   },
   {
    "id": "FC-148",
@@ -5118,40 +3607,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5388412753",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-149",
-   "title": "United Kingdom-Coventry: Provision of Supported Accommodation and Floating Support for Young People (Aged 16-24) - 2026",
-   "buyer": "Coventry City Council",
-   "region": "BIR",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-06-16",
-   "deadline": null,
-   "start": null,
-   "end": "2028-11-05",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 21900000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Asylum",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Property route, but outside the three priority areas.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5101618094",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5388412753"
+   ]
   },
   {
    "id": "FC-150",
@@ -5184,44 +3643,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5643675945",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-151",
-   "title": "United Kingdom-Solihull: SOL Homes for Ukraine (Ukrainian Host & Guest Support)",
-   "buyer": "Solihull Mbc",
-   "region": "BIR",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-09-02",
-   "deadline": null,
-   "start": null,
-   "end": "2029-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 1500000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Refugee",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Property route, but outside the three priority areas.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5273506621",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5643675945"
+   ]
   },
   {
    "id": "FC-152",
-   "title": "United Kingdom-Solihull: SOL Homes for Ukraine (Ukrainian Host & Guest Support)",
+   "title": "SOL Homes for Ukraine (Ukrainian Host & Guest Support)",
    "buyer": "Solihull Metropolitan Borough Council",
    "region": "BIR",
    "kind": "engagement",
@@ -5250,40 +3679,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5273506582",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-153",
-   "title": "United Kingdom-Solihull: SOL - Youth Homelessness Accommodation 2026",
-   "buyer": "Solihull Metropolitan Borough Council",
-   "region": "BIR",
-   "kind": "pipeline",
-   "notice_type": "UK1 Pipeline",
-   "published": "2025-05-25",
-   "deadline": null,
-   "start": null,
-   "end": "2029-03-31",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 4400000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Young people",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5108131377",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5273506582"
+   ]
   },
   {
    "id": "FC-154",
@@ -5316,7 +3715,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5433893497",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5433893497"
+   ]
   },
   {
    "id": "FC-155",
@@ -5349,7 +3751,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6044604669",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6044604669"
+   ]
   },
   {
    "id": "FC-156",
@@ -5382,40 +3787,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6041472725",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-157",
-   "title": "Separated Migrant children supported accommodation",
-   "buyer": "Birmingham Children'S Trust Community Interest Company",
-   "region": "BIR",
-   "kind": "pipeline",
-   "notice_type": "UK1 Pipeline",
-   "published": "2026-08-07",
-   "deadline": null,
-   "start": null,
-   "end": "2030-11-30",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Young people",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5937258696",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6041472725"
+   ]
   },
   {
    "id": "FC-158",
@@ -5448,7 +3823,15 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6028137644",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6028137644",
+    "https://app.bipintelligence.com/ui/opportunities/notice/5937258696"
+   ],
+   "merged_ids": [
+    "FC-158",
+    "FC-157"
+   ]
   },
   {
    "id": "FC-159",
@@ -5481,40 +3864,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5721656098",
    "fts": "",
-   "checked": "2026-11-30"
-  },
-  {
-   "id": "FC-160",
-   "title": "United Kingdom-Wolverhampton: Young People's Supported Accommodation",
-   "buyer": "Wolverhampton City Council",
-   "region": "BIR",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-07-16",
-   "deadline": null,
-   "start": null,
-   "end": "2031-06-30",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": null,
-   "value_basis": "No value published",
-   "framework": false,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Young people",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Property route, but outside the three priority areas.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5175394665",
-   "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5721656098"
+   ]
   },
   {
    "id": "FC-161",
@@ -5547,7 +3900,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5775104688",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5775104688"
+   ]
   },
   {
    "id": "FC-162",
@@ -5580,7 +3936,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5452373797",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5452373797"
+   ]
   },
   {
    "id": "FC-163",
@@ -5613,11 +3972,14 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5712991800",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5712991800"
+   ]
   },
   {
    "id": "FC-164",
-   "title": "United Kingdom-Edinburgh: Furniture Removal, Storage, Design and Move Management",
+   "title": "Furniture Removal, Storage, Design and Move Management",
    "buyer": "City Of Edinburgh Council",
    "region": "EDI",
    "kind": "engagement",
@@ -5646,7 +4008,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5269250278",
    "fts": "",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5269250278"
+   ]
   },
   {
    "id": "FC-BE-29",
@@ -5679,7 +4044,10 @@
    },
    "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6043568457",
    "fts": "109233-2026",
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6043568457"
+   ]
   }
  ]
 }
