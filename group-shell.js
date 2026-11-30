@@ -414,9 +414,9 @@
   }
   function shownText(value) { return shown(value || COPY.blank); }
   function bipBlock(bip) {
-    const built = new Date(bip.built + 'T00:00:00');
-    const age = Math.floor((Date.now() - built.getTime()) / 86400000);
-    const stale = age > 2 ? '<p class="gh-proposed">Last BiP build ' + esc(bip.built) + ' is ' + age + ' days old. Treat the awards and spend as dated.</p>' : '<p class="foot">Last BiP build ' + esc(bip.built) + '.</p>';
+    const last = [bip.built, bip.refreshChecked].filter(Boolean).sort().pop() || bip.built;
+    const age = Math.floor((Date.now() - new Date(last + 'T00:00:00').getTime()) / 86400000);
+    const stale = age > 7 ? '<p class="gh-proposed">Last BiP check ' + esc(last) + ' is ' + age + ' days old. Treat the awards and spend as dated.</p>' : '<p class="foot">Last BiP check ' + esc(last) + '. Spend samples can be older; see each record.</p>';
     return '<section class="card" id="gh-bip"><h2>' + esc(COPY.bipTitle) + '</h2><p>' + esc(bip.source) + '</p><p>' + esc(bip.where) + '</p><p class="foot">Refresh overlay checked ' + esc(bip.refreshChecked) + '.</p>' + stale + '<button type="button" class="btn sec" data-gh-go="' + esc(bip.view) + '">' + esc(COPY.bipOpen) + '</button></section>';
   }
   function decorateMarket() {
