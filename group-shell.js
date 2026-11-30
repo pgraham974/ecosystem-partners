@@ -14,7 +14,7 @@
 
   function asset(name) {
     const url = new URL(name, location.href);
-    url.searchParams.set('v', 'board-20261201b');
+    url.searchParams.set('v', 'board-20261201c');
     return url.href;
   }
   async function loadJson(name) {
@@ -890,7 +890,7 @@
       + '<article class="tr-verdict tr-' + tone + '"><h2>' + esc(screen.verdict) + '</h2><p>' + esc(screen.rule) + '</p>' + (screen.missing.length ? '<ul class="an-takes">' + screen.missing.map((line) => '<li>' + esc(line) + '</li>').join('') + '</ul>' : '') + '</article>'
       + '<div class="an-grid"><article class="tr-step" id="tr-watch"><h2>Upcoming frameworks watch</h2><p class="foot">' + esc(watchNote) + '</p>' + watchList(screen) + '</article>'
       + '<article class="tr-step"><h2>Mack Living data feed</h2><p>' + (screen.feed.awaiting ? 'Awaiting Mack Living feed.' : screen.feed.supplied + ' of ' + screen.feed.required + ' items supplied.') + '</p><p class="foot">' + (screen.feed.updated ? 'Last updated ' + esc(screen.feed.updated) + '.' : 'Last updated not yet recorded.') + '</p><ul>' + screen.feed.items.map((item) => '<li>' + esc(item.label) + ' <span class="' + (item.supplied ? '' : 'is-blank') + '">' + (item.supplied ? 'Supplied' : 'Awaiting Mack Living feed') + '</span></li>').join('') + '</ul><p class="foot">' + esc(screen.feed.weeklyTarget) + '</p></article></div>';
-    try { host.insertAdjacentHTML('beforeend', forecastBlock(area, today)); bindForecast(host); } catch (error) { console.warn('forecast', error); }
+    try { host.querySelector('.tr-steps').insertAdjacentHTML('beforebegin', forecastBlock(area, today)); bindForecast(host); } catch (error) { console.warn('forecast', error); }
     const button = document.getElementById('tr-example');
     if (button) button.onclick = () => { state.triageExample = !state.triageExample; renderTriage(); };
     host.querySelectorAll('[data-watch]').forEach((row) => row.onclick = () => {
@@ -903,63 +903,87 @@
     if (panel) panel.focus();
     mountCharts(host, built, ['kpis', 'bubbles', 'gaps']);
   }
-  function forecastChips(row) {
-    const short = {'BiP': 'BiP', 'Find a Tender': 'FTS', 'Contracts Finder': 'CF', 'Public Contracts Scotland': 'PCS', 'Council register': 'Council', 'Council pipeline': 'Council', 'Cabinet forward plan': 'Council'};
-    const list = (row.sources && row.sources.length) ? row.sources : (row.bip_url ? [{name: 'BiP', url: row.bip_url}] : []);
+  const FC_STYLE = "#tr-forecast{margin:16px 0 22px;padding:clamp(14px,2.5vw,25px);border:1px solid #d9e4e9;border-radius:18px;background:#f5f9fb;scroll-margin-top:95px;min-width:0;color:#152936}\n#tr-forecast .fc-header{background:#13343e;color:#fff;border-radius:13px;padding:clamp(14px,2.3vw,24px);display:flex;gap:12px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}\n#tr-forecast .fc-header h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.035em;line-height:1.12;margin:4px 0 8px;color:#fff}\n#tr-forecast .fc-header p{margin:0;color:#e3eef0}#tr-forecast .fc-header .fc-kicker{font-size:10px;font-weight:800;letter-spacing:.12em;color:#b2e7d9}\n.fc-stamp{display:grid;font-size:12px;font-weight:700;gap:3px;padding:7px 10px;background:#234853;border-radius:8px}.fc-stamp span{color:#dbebee;font-weight:400}\n.fc-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:13px 0 16px}.fc-live{--fc-ac:#176348;--fc-bg:#e9f7f0}.fc-early{--fc-ac:#78510e;--fc-bg:#fff3da}.fc-renew{--fc-ac:#244c89;--fc-bg:#eaf1fc}\n#tr-forecast .fc-tile{font:inherit;text-align:left;display:grid;align-content:start;gap:4px;background:var(--fc-bg);color:#152936;border:2px solid transparent;border-radius:11px;padding:11px 13px;cursor:pointer;min-width:0}#tr-forecast .fc-tile:hover,#tr-forecast .fc-tile[aria-pressed=true]{border-color:var(--fc-ac)}.fc-tile-head{display:flex;gap:6px;justify-content:space-between;align-items:center;color:var(--fc-ac);font-weight:800}.fc-tile-head b{font-size:25px;line-height:1.1}.fc-tile strong,.fc-tile small{font-size:12px}.fc-tile small{color:#425668}\n.fc-controls{display:flex;gap:10px;align-items:end;flex-wrap:wrap}.fc-controls label{display:grid;gap:4px;color:#394e5a;font-size:12px;font-weight:700;min-width:0}.fc-search{flex:1 1 210px}#tr-forecast .fc-controls input,#tr-forecast .fc-controls select,#tr-forecast .fc-reset,#tr-forecast .fc-more{box-sizing:border-box;min-height:40px;background:#fff;border:1px solid #b8c8d1;border-radius:8px;padding:7px 11px;color:#183943;font:inherit}#tr-forecast .fc-controls input,#tr-forecast .fc-controls select{font-size:14px;width:100%}#tr-forecast .fc-reset,#tr-forecast .fc-more{font-weight:700;font-size:12px;cursor:pointer}#tr-forecast .fc-reset[aria-pressed=true]{background:#e5eef3}#tr-forecast .fc-more{width:100%;margin-top:8px}#tr-forecast .fc-more[hidden]{display:none}\n.fc-result-line{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:10px 0;color:#455966;font-size:12px}.fc-row{padding:13px 15px 10px;background:white;border:1px solid #d9e4e9;border-left:4px solid var(--fc-ac,#51606d);border-radius:11px;margin-bottom:9px;overflow-wrap:anywhere}.fc-row-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(140px,24%);gap:12px}.fc-meta,.fc-links{display:flex;flex-wrap:wrap;align-items:center;gap:5px}.fc-type,.fc-relevance,.fc-link,.fc-date small{border-radius:5px;padding:3px 7px;font-size:11px;font-weight:700;background:#edf1f4;color:#435460}.fc-type,.fc-date small{background:var(--fc-bg,#edf1f4);color:var(--fc-ac,#435460)}#tr-forecast .fc-row h3{font-size:16px;line-height:1.3;color:#152936;margin:6px 0 2px}.fc-buyer,.fc-why{color:#485b67;margin:0;font-size:12px}.fc-why{font-size:13px;color:#263b46;margin-top:7px}.fc-date{background:#f2f6f8;border-radius:8px;padding:8px 10px;display:grid;gap:4px;align-self:start;justify-items:start}.fc-date span{font-size:11px;color:#485b67}.fc-date strong{font-size:13px}.fc-links{margin:8px 0 3px}#tr-forecast .fc-link{color:#174b62;text-decoration:none;padding:5px 8px}#tr-forecast a:hover{text-decoration:underline}.fc-evidence summary,.fc-method summary{cursor:pointer;font-size:12px;color:#244d61;font-weight:700;padding:6px 0}.fc-evidence dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:8px;margin:5px 0;font-size:12px}.fc-evidence dt{color:#465962;font-weight:700}.fc-evidence dd{margin:0}.fc-evidence ul{padding-left:18px;margin:8px 0}.fc-method{margin-top:9px;color:#465962;font-size:12px}.fc-method p{margin:4px 0}.fc-empty{background:white;border:1px dashed #afc0ca;border-radius:10px;padding:16px}.fc-empty p{margin:3px 0 0}#tr-forecast :is(button,a,input,select,summary):focus-visible{outline:2px solid #0b54bd;outline-offset:2px}\n@media(max-width:640px){.fc-tiles{gap:6px}#tr-forecast .fc-tile{padding:7px;gap:4px}.fc-tile-head{font-size:11px;align-items:start;flex-direction:column-reverse;gap:2px}.fc-tile-head b{font-size:21px}.fc-tile strong{display:none}.fc-tile small{font-size:10px}.fc-row-main{grid-template-columns:1fr;gap:7px}.fc-date{grid-template-columns:auto 1fr;align-items:center}.fc-date small{grid-column:2}.fc-controls{gap:6px}}\n";
+  const FC_SIGNALS = [
+    {key:'Live tender', label:'Open bids', action:'Review the tender', tone:'live', note:'Published tenders with a deadline still ahead.'},
+    {key:'Likely', label:'Early notices', action:'Prepare before bidding opens', tone:'early', note:'Pipeline or engagement notices. Not yet open for bids.'},
+    {key:'Predicted', label:'Expected renewals', action:'Watch for a new notice', tone:'renew', note:'Estimated from contract end dates. Not confirmed.'}
+  ];
+  function forecastSources(row) {
+    const list = [...(row.sources || []), ...[...new Set([row.bip_url, ...(row.bip_urls || [])].filter(Boolean))].map(url => ({name:'BiP',url})), ...(row.fts ? [{name:'Find a Tender', url:'https://www.find-tender.service.gov.uk/Notice/' + encodeURIComponent(row.fts), ref:row.fts}] : [])];
     const seen = new Set();
-    return list.filter((s) => s.url && !seen.has(short[s.name] || s.name) && seen.add(short[s.name] || s.name)).map((s) => ' <a class="fc-tag fc-bip" href="' + esc(s.url) + '" target="_blank" rel="noopener" title="' + esc(s.name) + '">' + esc(short[s.name] || s.name) + ' ↗</a>').join('');
+    return list.filter(s => /^https?:\/\//i.test(s.url || '') && !seen.has(s.url) && seen.add(s.url));
   }
-  function forecastWhen(row) {
-    if (row.signal === 'Predicted' && row.predicted) { const now = new Date().toISOString().slice(0, 10); const tag = row.predicted.to < now ? ' (window passed, notice overdue)' : (row.predicted.from <= now ? ' (window open now)' : ''); return ukWhen(row.predicted.from) + ' to ' + ukWhen(row.predicted.to) + tag; }
-    return row.keyDate ? ukWhen(row.keyDate) : 'Date not firm';
+  function forecastChips(sources) {
+    const short = {'Find a Tender':'FTS','Contracts Finder':'CF','Public Contracts Scotland':'PCS','Council register':'Council','Council pipeline':'Council','Cabinet forward plan':'Council'};
+    const seen = new Set();
+    return sources.filter(s => !seen.has(short[s.name] || s.name) && seen.add(short[s.name] || s.name)).map(s => '<a class="fc-link" href="' + esc(s.url) + '" target="_blank" rel="noopener" aria-label="Open ' + esc(s.name) + ' source in a new tab">' + esc(short[s.name] || s.name) + ' ↗</a>').join('');
+  }
+  function forecastRow(row, today) {
+    const sig = FC_SIGNALS.find(s => s.key === row.signal);
+    const date = row.predicted ? ukWhen(row.predicted.from) + ' to ' + ukWhen(row.predicted.to) : (row.keyDate ? ukWhen(row.keyDate) : 'Date not firm');
+    const days = row.deadline ? Math.round((Date.parse(row.deadline) - Date.parse(today)) / 86400000) : null;
+    const reminder = row.signal === 'Live tender' && days >= 0 && days <= 30 && days !== null ? (days === 0 ? 'Closes today' : 'Closes in ' + days + (days === 1 ? ' day' : ' days')) : (row.predicted && row.predicted.from <= today ? (row.predicted.to < today ? 'Estimate passed' : 'Estimated window open') : '');
+    const sources = forecastSources(row);
+    const value = typeof row.value_gbp === 'number' ? moneyPlain(row.value_gbp) : 'Not published';
+    const facts = [
+      ['Notice type',row.notice_type],['Published',row.published && ukWhen(row.published)],['Start',row.start && ukWhen(row.start)],['End',row.end && ukWhen(row.end)],['Extensions',row.extension_text],
+      ['If extended, estimated window',row.predictedIfExtended && (ukWhen(row.predictedIfExtended.from) + ' to ' + ukWhen(row.predictedIfExtended.to))],
+      ['Current contract ends',row.incumbent_end && ukWhen(row.incumbent_end)],['Contract value',value],['Value basis',row.value_basis],['Homes or units stated',row.homes_or_units],['Term',row.lease_or_term_text],
+      ['Current suppliers',(row.incumbent_suppliers && row.incumbent_suppliers.length ? row.incumbent_suppliers : (row.suppliers || [])).join(', ') + (row.supplier_count > (row.suppliers || []).length && (row.suppliers || []).length ? ' and ' + (row.supplier_count - row.suppliers.length) + ' more' : '')],['Buyer reference',row.buyer_ref],['Last checked',row.checked && ukWhen(row.checked)]
+    ].filter(([,v]) => v).map(([k,v]) => '<div><dt>' + esc(k) + '</dt><dd>' + shown(v) + '</dd></div>').join('');
+    return '<article class="fc-row fc-' + (sig ? sig.tone : 'other') + '" data-fc-id="' + esc(row.id) + '"><div class="fc-row-main"><div class="fc-row-copy"><div class="fc-meta"><span class="fc-type">' + esc(sig ? sig.label : row.signal) + '</span><span class="fc-relevance">' + esc(row.relevance || '') + '</span>' + (row.mack_named ? '<span class="fc-relevance">Mack named</span>' : '') + '</div><h3>' + shown(row.title) + '</h3><p class="fc-buyer">' + shown(row.buyer) + (row.region === 'National' ? ' · National' : '') + '</p><p class="fc-why">' + shown(row.reason || 'No reason recorded.') + '</p></div><div class="fc-date"><span>' + esc(row.keyLabel || 'Date') + '</span><strong>' + esc(date) + '</strong>' + (reminder ? '<small>' + esc(reminder) + '</small>' : '') + '</div></div><div class="fc-links">' + forecastChips(sources) + '</div><details class="fc-evidence"><summary>Evidence and terms</summary><dl>' + facts + '</dl>' + (sources.length ? '<ul aria-label="All source links">' + sources.map(s => '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + shown(s.name) + (s.ref ? ' · ' + shown(s.ref) : '') + ' ↗</a></li>').join('') + '</ul>' : '') + '</details></article>';
+  }
+  function forecastResults(area, today, f) {
+    const out = ForecastModel.build(state.forecast, area.id, today, f);
+    const norm = s => String(s || '').normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+    const q = norm(f.query).split(' ').filter(Boolean);
+    const rows = out.rows.filter(r => { const hay = norm([r.title,r.buyer,r.reason,r.accom_type,r.buyer_ref,r.ocid,r.fts,...(r.suppliers || []),...(r.sources || []).map(s => s.ref)].join(' ')); return q.every(t => hay.includes(t)); });
+    const visible = rows.slice(0, f.limit);
+    return {count: rows.length, visible: visible.length, html: visible.length ? visible.map(r => forecastRow(r,today)).join('') : '<div class="fc-empty"><strong>No matching opportunities</strong><p>Try another search or reset the filters to see the whole forecast.</p></div>'};
   }
   function forecastBlock(area, today) {
-    if (!window.ForecastModel) return '';
-    if (!state.forecast) return '<section class="card fc-wrap" id="tr-forecast"><h2>Contract forecast, next 24 months</h2><p class="is-blank">The forecast file is not loaded.</p></section>';
-    const f = state.forecastFilter || {relevance: 'Pursue', signal: ''};
-    const out = ForecastModel.build(state.forecast, area.id, today, f);
-    const chip = (attr, value, label, count, on) => '<button type="button" class="bd-chip' + (on ? ' on' : '') + '" data-fc-' + attr + '="' + esc(value) + '"><b>' + count + '</b> ' + esc(label) + '</button>';
-    const rc = out.counts.relevance;
-    const sc = out.counts.signal;
-    const chips = '<div class="bd-chips">'
-      + chip('rel', 'Pursue', 'Pursue', rc.Pursue, f.relevance === 'Pursue')
-      + chip('rel', 'Monitor', 'Monitor', rc.Monitor, f.relevance === 'Monitor')
-      + chip('rel', '', 'All', out.counts.total, !f.relevance)
-      + '</div><div class="bd-chips">'
-      + chip('sig', 'Live tender', 'Live tender', sc['Live tender'], f.signal === 'Live tender')
-      + chip('sig', 'Likely', 'Likely (notice on file)', sc['Likely'], f.signal === 'Likely')
-      + chip('sig', 'Predicted', 'Predicted (contract end)', sc['Predicted'], f.signal === 'Predicted')
-      + chip('sig', '', 'Any signal', out.counts.total, !f.signal)
-      + '</div>';
-    const tone = {'Live tender': 'fc-live', 'Likely': 'fc-likely', 'Predicted': 'fc-pred'};
-    const rows = out.rows.map((row) => {
-      const open = state.forecastOpen === row.id;
-      const value = typeof row.value_gbp === 'number' ? moneyPlain(row.value_gbp) : '<span class="is-blank">Not published</span>';
-      const bipList = (row.bip_urls && row.bip_urls.length ? row.bip_urls : (row.bip_url ? [row.bip_url] : []));
-      const otherLinks = (row.sources || []).filter((s) => s.name !== 'BiP' && s.url).map((s) => '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + (s.ref ? ' ' + esc(s.ref) : '') + '</a>');
-      const links = [otherLinks.join(' · '), bipList.map((u, n) => '<a href="' + esc(u) + '" target="_blank" rel="noopener">BiP record' + (bipList.length > 1 ? ' ' + (n + 1) : '') + '</a>').join(' · '), row.fts ? '<a href="https://www.find-tender.service.gov.uk/Notice/' + esc(row.fts) + '" target="_blank" rel="noopener">Find a Tender ' + esc(row.fts) + '</a>' : ''].filter(Boolean).join(' · ');
-      const detail = open ? '<tr class="fc-detail"><td colspan="5"><p>' + shown(row.reason || 'No reason recorded.') + '</p>'
-        + '<p class="foot">' + esc(row.notice_type || '') + (row.published ? '. Published ' + esc(ukWhen(row.published)) : '') + (row.start ? '. Start ' + esc(ukWhen(row.start)) : '') + (row.end ? '. End ' + esc(ukWhen(row.end)) : '') + (row.extension_text ? '. Extension: ' + shown(row.extension_text) : '') + (row.predictedIfExtended ? '. If extended, window ' + esc(ukWhen(row.predictedIfExtended.from)) + ' to ' + esc(ukWhen(row.predictedIfExtended.to)) : '') + '.</p>'
-        + (row.suppliers && row.suppliers.length ? '<p class="foot">' + 'Current suppliers' + ': ' + shown(row.suppliers.join(', ')) + (row.supplier_count > row.suppliers.length ? ' and ' + (row.supplier_count - row.suppliers.length) + ' more' : '') + '</p>' : '')
-        + (row.incumbent_suppliers && row.incumbent_suppliers.length ? '<p class="foot">Current suppliers: ' + shown(row.incumbent_suppliers.join(', ')) + '</p>' : '') + (row.incumbent_end ? '<p class="foot">The current contract it replaces ends ' + esc(ukWhen(row.incumbent_end)) + '.</p>' : '') + (row.merged_ids && row.merged_ids.length > 1 ? '<p class="foot">Combines ' + row.merged_ids.length + ' BiP records so it is listed once.</p>' : '') + (row.homes_or_units ? '<p class="foot">Homes or units stated: ' + esc(row.homes_or_units) + '</p>' : '')
-        + (row.lease_or_term_text ? '<p class="foot">Term: ' + shown(row.lease_or_term_text) + '</p>' : '')
-        + (links ? '<p>' + links + '</p>' : '') + '</td></tr>' : '';
-      return '<tr class="fc-row' + (open ? ' on' : '') + '" data-fc-row="' + esc(row.id) + '"><td><b>' + shown(row.title) + '</b>' + forecastChips(row) + (row.mack_named ? ' <span class="fc-tag fc-mack">Mack named</span>' : '') + '<div class="foot">' + shown(row.buyer) + (row.region === 'National' ? ' · National' : '') + '</div></td>'
-        + '<td><span class="fc-tag ' + (tone[row.signal] || '') + '">' + esc(row.signal) + '</span></td>'
-        + '<td>' + esc(row.keyLabel || '') + '<div><b>' + esc(forecastWhen(row)) + '</b></div></td>'
-        + '<td>' + value + '</td><td>' + esc(row.relevance || '') + '</td></tr>' + detail;
-    }).join('');
-    const style = '<style>.fc-wrap{margin-top:16px}.fc-table{width:100%;border-collapse:collapse;margin-top:8px}.fc-table th{text-align:left;font-weight:500;font-size:12px;opacity:.7;padding:6px 8px;border-bottom:1px solid rgba(0,0,0,.12)}.fc-table td{padding:8px;border-bottom:1px solid rgba(0,0,0,.08);vertical-align:top}.fc-row{cursor:pointer}.fc-row:hover,.fc-row.on{background:rgba(0,0,0,.03)}.fc-tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:10px;background:rgba(0,0,0,.06);white-space:nowrap}.fc-live{background:#e3f4ea;color:#14663f}.fc-likely{background:#fff2d6;color:#7a5200}.fc-pred{background:#e8eef7;color:#284d7a}.fc-mack{background:#efe6fb;color:#5b2d91}.fc-bip{background:#eef0f3;color:#1d3b6e;text-decoration:none;margin-left:4px}.fc-bip:hover{text-decoration:underline}.fc-detail td{background:rgba(0,0,0,.02)}</style>';
-    return style + '<section class="card fc-wrap" id="tr-forecast"><h2>Contract forecast, next 24 months</h2>'
-      + '<p class="foot">Live tender means a tender is open now. Likely means a pipeline or market engagement notice is on file. Predicted means only an end date is known, so the re-tender notice window is estimated at 12 to 6 months before a framework ends and 9 to 3 months before a contract ends. A prediction is not a notice. Relevance is a first-pass triage for Mack Living and Laurito (keyword rule plus manual checks), not a bid decision. Source: ' + shown(out.source) + ' Updated ' + esc(out.updated ? ukWhen(out.updated) : 'not yet recorded') + '.</p>'
-      + chips
-      + (out.rows.length ? '<table class="fc-table"><thead><tr><th>Contract</th><th>Signal</th><th>Key date</th><th>Value</th><th>Relevance</th></tr></thead><tbody>' + rows + '</tbody></table>' : '<p class="is-blank">Nothing on file for this filter.</p>')
-      + '</section>';
+    if (!window.ForecastModel || !state.forecast) return '<section class="card fc-wrap" id="tr-forecast"><h2>Contract forecast</h2><p class="is-blank">The forecast file is not loaded.</p></section>';
+    const f = state.forecastFilter || {relevance:'', signal:'', query:'', limit:8};
+    const out = ForecastModel.build(state.forecast, area.id, today);
+    const results = forecastResults(area,today,f);
+    const next = out.rows.filter(r => r.signal === 'Live tender' && r.deadline).map(r => r.deadline).sort()[0];
+    const tiles = FC_SIGNALS.map(s => '<button type="button" class="fc-tile fc-' + s.tone + '" data-fc-sig="' + s.key + '" aria-pressed="' + (f.signal === s.key) + '"><span class="fc-tile-head"><span>' + s.label + '</span><b>' + out.counts.signal[s.key] + '</b></span><strong>' + s.action + '</strong><small>' + (s.tone === 'live' && next ? 'Next deadline: ' + esc(ukWhen(next)) + '. ' : '') + s.note + '</small></button>').join('');
+    const options = [['','All priorities'],['Pursue','Pursue'],['Monitor','Monitor'],['Ignore','Ignore']].map(([v,l]) => '<option value="' + v + '"' + (v === f.relevance ? ' selected' : '') + '>' + l + '</option>').join('');
+    const style = '<style>' + FC_STYLE + '</style>';
+    return style + '<section class="card fc-wrap" id="tr-forecast" aria-labelledby="fc-heading"><div class="fc-header"><div><p class="fc-kicker">PROCUREMENT WATCH · NEXT 24 MONTHS</p><h2 id="fc-heading">Contract forecast</h2><p>What can you bid for now, prepare for next, or watch for renewal?</p></div><span class="fc-stamp">' + shown(area.label) + (area.id === 'National' ? ' · All regions' : ' + national') + ' <span>Updated ' + esc(out.updated ? ukWhen(out.updated) : 'date unknown') + '</span></span></div><div class="fc-tiles" role="group" aria-label="Filter by procurement signal">' + tiles + '</div><div class="fc-controls"><label class="fc-search">Search opportunities<input type="search" id="fc-search" placeholder="Try a council, contract or reference" value="' + esc(f.query || '') + '"></label><label>Priority<select id="fc-priority">' + options + '</select></label><button type="button" class="fc-reset" data-fc-reset>Reset filters</button></div><div class="fc-result-line"><span id="fc-count" role="status">' + forecastCount(results) + '</span><button type="button" class="fc-reset" data-fc-sig="" aria-pressed="' + !f.signal + '">All signals</button></div><div id="fc-results">' + results.html + '</div><button class="fc-more" data-fc-more type="button"' + (results.visible >= results.count ? ' hidden' : '') + '>Show more opportunities</button><details class="fc-method"><summary>How to read this forecast</summary><p><b>Open bids</b> have a published tender deadline. <b>Early notices</b> cover planning or market engagement, not confirmed tenders. <b>Expected renewals</b> are modelled 12 to 6 months before a framework ends or 9 to 3 months before a contract ends. Published extensions may move the window.</p><p>Priority is first-pass triage for Mack Living and Laurito. Contract values aren’t landlord rent. ' + shown(out.source) + '</p></details></section>';
+  }
+  function forecastCount(data) {
+    return data.count ? 'Showing ' + data.visible + ' of ' + data.count + ' opportunities' : '0 matching opportunities';
   }
   function bindForecast(host) {
-    host.querySelectorAll('[data-fc-rel]').forEach((b) => b.onclick = () => { state.forecastFilter = Object.assign({relevance: 'Pursue', signal: ''}, state.forecastFilter, {relevance: b.dataset.fcRel}); renderTriage(); });
-    host.querySelectorAll('[data-fc-sig]').forEach((b) => b.onclick = () => { state.forecastFilter = Object.assign({relevance: 'Pursue', signal: ''}, state.forecastFilter, {signal: b.dataset.fcSig}); renderTriage(); });
-    host.querySelectorAll('[data-fc-row]').forEach((r) => r.onclick = (event) => { if (event.target.closest('a')) return; state.forecastOpen = state.forecastOpen === r.dataset.fcRow ? '' : r.dataset.fcRow; renderTriage(); });
+    const section = host.querySelector('#tr-forecast');
+    if (!section || !section.querySelector('#fc-search')) return;
+    const f = state.forecastFilter || (state.forecastFilter = {relevance:'', signal:'', query:'', limit:8});
+    const area = regionNow();
+    const today = new Date().toISOString().slice(0,10);
+    const search = section.querySelector('#fc-search');
+    const priority = section.querySelector('#fc-priority');
+    const resultBox = section.querySelector('#fc-results');
+    const more = section.querySelector('[data-fc-more]');
+    const update = (append = false) => {
+      const countBefore = resultBox.children.length;
+      const data = forecastResults(area,today,f);
+      if (append) {
+        const tmp = document.createElement('template');
+        tmp.innerHTML = data.html;
+        [...tmp.content.children].slice(countBefore).forEach(node => resultBox.append(node));
+      } else resultBox.innerHTML = data.html;
+      section.querySelector('#fc-count').textContent = forecastCount(data);
+      more.hidden = data.visible >= data.count;
+      section.querySelectorAll('[data-fc-sig]').forEach(b => b.setAttribute('aria-pressed',String(b.dataset.fcSig === f.signal)));
+      if (append) resultBox.children[countBefore]?.querySelector('summary')?.focus({preventScroll:true});
+    };
+    search.oninput = () => {f.query = search.value; f.limit = 8; update();};
+    priority.onchange = () => {f.relevance = priority.value; f.limit = 8; update();};
+    section.querySelectorAll('[data-fc-sig]').forEach(b => b.onclick = () => {f.signal = f.signal === b.dataset.fcSig ? '' : b.dataset.fcSig; f.limit = 8; update();});
+    section.querySelector('[data-fc-reset]').onclick = () => {Object.assign(f,{relevance:'',signal:'',query:'',limit:8}); search.value = ''; priority.value = ''; update();};
+    more.onclick = () => {f.limit += 8; update(true);};
   }
   function watchBlank(value) {
     return value ? esc(value) : '<span class="is-blank">Not yet recorded</span>';
