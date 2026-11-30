@@ -14,7 +14,7 @@
 
   function asset(name) {
     const url = new URL(name, location.href);
-    url.searchParams.set('v', 'board-20261130f');
+    url.searchParams.set('v', 'board-20261130g');
     return url.href;
   }
   async function loadJson(name) {
@@ -904,7 +904,7 @@
     mountCharts(host, built, ['kpis', 'bubbles', 'gaps']);
   }
   function forecastWhen(row) {
-    if (row.signal === 'Predicted' && row.predicted) return ukWhen(row.predicted.from) + ' to ' + ukWhen(row.predicted.to);
+    if (row.signal === 'Predicted' && row.predicted) { const now = new Date().toISOString().slice(0, 10); const tag = row.predicted.to < now ? ' (window passed, notice overdue)' : (row.predicted.from <= now ? ' (window open now)' : ''); return ukWhen(row.predicted.from) + ' to ' + ukWhen(row.predicted.to) + tag; }
     return row.keyDate ? ukWhen(row.keyDate) : 'Date not firm';
   }
   function forecastBlock(area, today) {
