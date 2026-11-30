@@ -14,7 +14,7 @@
 
   function asset(name) {
     const url = new URL(name, location.href);
-    url.searchParams.set('v', 'board-20261130h');
+    url.searchParams.set('v', 'board-20261201a');
     return url.href;
   }
   async function loadJson(name) {
@@ -903,6 +903,12 @@
     if (panel) panel.focus();
     mountCharts(host, built, ['kpis', 'bubbles', 'gaps']);
   }
+  function forecastChips(row) {
+    const short = {'BiP': 'BiP', 'Find a Tender': 'FTS', 'Contracts Finder': 'CF', 'Public Contracts Scotland': 'PCS', 'Council register': 'Council', 'Council pipeline': 'Council', 'Cabinet forward plan': 'Council'};
+    const list = (row.sources && row.sources.length) ? row.sources : (row.bip_url ? [{name: 'BiP', url: row.bip_url}] : []);
+    const seen = new Set();
+    return list.filter((s) => s.url && !seen.has(short[s.name] || s.name) && seen.add(short[s.name] || s.name)).map((s) => ' <a class="fc-tag fc-bip" href="' + esc(s.url) + '" target="_blank" rel="noopener" title="' + esc(s.name) + '">' + esc(short[s.name] || s.name) + ' ↗</a>').join('');
+  }
   function forecastWhen(row) {
     if (row.signal === 'Predicted' && row.predicted) { const now = new Date().toISOString().slice(0, 10); const tag = row.predicted.to < now ? ' (window passed, notice overdue)' : (row.predicted.from <= now ? ' (window open now)' : ''); return ukWhen(row.predicted.from) + ' to ' + ukWhen(row.predicted.to) + tag; }
     return row.keyDate ? ukWhen(row.keyDate) : 'Date not firm';
@@ -930,14 +936,15 @@
       const open = state.forecastOpen === row.id;
       const value = typeof row.value_gbp === 'number' ? moneyPlain(row.value_gbp) : '<span class="is-blank">Not published</span>';
       const bipList = (row.bip_urls && row.bip_urls.length ? row.bip_urls : (row.bip_url ? [row.bip_url] : []));
-      const links = [bipList.map((u, n) => '<a href="' + esc(u) + '" target="_blank" rel="noopener">BiP record' + (bipList.length > 1 ? ' ' + (n + 1) : '') + '</a>').join(' · '), row.fts ? '<a href="https://www.find-tender.service.gov.uk/Notice/' + esc(row.fts) + '" target="_blank" rel="noopener">Find a Tender ' + esc(row.fts) + '</a>' : ''].filter(Boolean).join(' · ');
+      const otherLinks = (row.sources || []).filter((s) => s.name !== 'BiP' && s.url).map((s) => '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + (s.ref ? ' ' + esc(s.ref) : '') + '</a>');
+      const links = [otherLinks.join(' · '), bipList.map((u, n) => '<a href="' + esc(u) + '" target="_blank" rel="noopener">BiP record' + (bipList.length > 1 ? ' ' + (n + 1) : '') + '</a>').join(' · '), row.fts ? '<a href="https://www.find-tender.service.gov.uk/Notice/' + esc(row.fts) + '" target="_blank" rel="noopener">Find a Tender ' + esc(row.fts) + '</a>' : ''].filter(Boolean).join(' · ');
       const detail = open ? '<tr class="fc-detail"><td colspan="5"><p>' + shown(row.reason || 'No reason recorded.') + '</p>'
         + '<p class="foot">' + esc(row.notice_type || '') + (row.published ? '. Published ' + esc(ukWhen(row.published)) : '') + (row.start ? '. Start ' + esc(ukWhen(row.start)) : '') + (row.end ? '. End ' + esc(ukWhen(row.end)) : '') + (row.extension_text ? '. Extension: ' + shown(row.extension_text) : '') + (row.predictedIfExtended ? '. If extended, window ' + esc(ukWhen(row.predictedIfExtended.from)) + ' to ' + esc(ukWhen(row.predictedIfExtended.to)) : '') + '.</p>'
-        + (row.suppliers && row.suppliers.length ? '<p class="foot">' + (row.signal === 'Predicted' ? 'Incumbents' : 'Suppliers') + ': ' + shown(row.suppliers.join(', ')) + (row.supplier_count > row.suppliers.length ? ' and ' + (row.supplier_count - row.suppliers.length) + ' more' : '') + '</p>' : '')
-        + (row.incumbent_end ? '<p class="foot">The current contract it replaces ends ' + esc(ukWhen(row.incumbent_end)) + '.</p>' : '') + (row.merged_ids && row.merged_ids.length > 1 ? '<p class="foot">Combines ' + row.merged_ids.length + ' BiP records so it is listed once.</p>' : '') + (row.homes_or_units ? '<p class="foot">Homes or units stated: ' + esc(row.homes_or_units) + '</p>' : '')
+        + (row.suppliers && row.suppliers.length ? '<p class="foot">' + 'Current suppliers' + ': ' + shown(row.suppliers.join(', ')) + (row.supplier_count > row.suppliers.length ? ' and ' + (row.supplier_count - row.suppliers.length) + ' more' : '') + '</p>' : '')
+        + (row.incumbent_suppliers && row.incumbent_suppliers.length ? '<p class="foot">Current suppliers: ' + shown(row.incumbent_suppliers.join(', ')) + '</p>' : '') + (row.incumbent_end ? '<p class="foot">The current contract it replaces ends ' + esc(ukWhen(row.incumbent_end)) + '.</p>' : '') + (row.merged_ids && row.merged_ids.length > 1 ? '<p class="foot">Combines ' + row.merged_ids.length + ' BiP records so it is listed once.</p>' : '') + (row.homes_or_units ? '<p class="foot">Homes or units stated: ' + esc(row.homes_or_units) + '</p>' : '')
         + (row.lease_or_term_text ? '<p class="foot">Term: ' + shown(row.lease_or_term_text) + '</p>' : '')
         + (links ? '<p>' + links + '</p>' : '') + '</td></tr>' : '';
-      return '<tr class="fc-row' + (open ? ' on' : '') + '" data-fc-row="' + esc(row.id) + '"><td><b>' + shown(row.title) + '</b>' + (row.bip_url ? ' <a class="fc-tag fc-bip" href="' + esc(row.bip_url) + '" target="_blank" rel="noopener">BiP ↗</a>' : '') + (row.mack_named ? ' <span class="fc-tag fc-mack">Mack named</span>' : '') + '<div class="foot">' + shown(row.buyer) + (row.region === 'National' ? ' · National' : '') + '</div></td>'
+      return '<tr class="fc-row' + (open ? ' on' : '') + '" data-fc-row="' + esc(row.id) + '"><td><b>' + shown(row.title) + '</b>' + forecastChips(row) + (row.mack_named ? ' <span class="fc-tag fc-mack">Mack named</span>' : '') + '<div class="foot">' + shown(row.buyer) + (row.region === 'National' ? ' · National' : '') + '</div></td>'
         + '<td><span class="fc-tag ' + (tone[row.signal] || '') + '">' + esc(row.signal) + '</span></td>'
         + '<td>' + esc(row.keyLabel || '') + '<div><b>' + esc(forecastWhen(row)) + '</b></div></td>'
         + '<td>' + value + '</td><td>' + esc(row.relevance || '') + '</td></tr>' + detail;

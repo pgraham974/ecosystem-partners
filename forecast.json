@@ -1,7 +1,1279 @@
 {
  "updated": "2026-11-30",
- "source": "BiP Intelligence (licensed), read 30 Nov 2026 through its opportunity search. Every row was re-opened on BiP to check its title and procurement stage.",
+ "source": "BiP Intelligence (licensed), Find a Tender, Contracts Finder and council contracts registers (public), read 30 Nov 2026. Rows found in more than one source are merged and list every link.",
  "items": [
+  {
+   "id": "CF-001",
+   "title": "P0871 - Accommodation and support to address homelessness at point of discharge service - AWARD",
+   "buyer": "Birmingham City Council",
+   "region": "BIR",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2022-04-11",
+   "deadline": null,
+   "start": "2022-04-01",
+   "end": "2027-03-31",
+   "extension_text": "st for 5 years (unless terminated under the terms and conditions of contract) with the provision to extend for up to an additional 2 years subject to requirements, funding and satisfactory performance",
+   "extension_end": null,
+   "value_gbp": 1400000,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Claremont living"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Supported",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Birmingham accommodation and support for homeless people leaving hospital, a small service-led contract.",
+   "mack_named": false,
+   "cf_id": "bb86dea5-fc02-4cb9-a0c3-884cbdb33bae",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/bb86dea5-fc02-4cb9-a0c3-884cbdb33bae",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/bb86dea5-fc02-4cb9-a0c3-884cbdb33bae",
+     "ref": "bb86dea5-fc02-4cb9-a0c3-884cbdb33bae"
+    }
+   ],
+   "merged_ids": [
+    "CF-001"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-002",
+   "title": "Private Rented Sector Leased Accommodation - AWARD",
+   "buyer": "Sandwell Metropolitan Borough Council",
+   "region": "BIR",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2025-05-01",
+   "deadline": null,
+   "start": "2025-05-01",
+   "end": "2027-04-30",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "No value published",
+   "framework": false,
+   "suppliers": [
+    "Ezzi",
+    "rneyz housing",
+    "Yellow Door Services Ltd"
+   ],
+   "supplier_count": 3,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "Two-year block contracts for specific properties, with mini competitions to extend",
+   "self_contained": null,
+   "relevance": "Pursue",
+   "reason": "Sandwell leases private rented homes from landlords for homeless families on two-year block contracts: a direct leasing route for Mack or Laurito homes when it is re-let.",
+   "mack_named": false,
+   "cf_id": "50c5c8fe-0bd6-41fb-9ac5-bbdf9316bcb6",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/50c5c8fe-0bd6-41fb-9ac5-bbdf9316bcb6",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/50c5c8fe-0bd6-41fb-9ac5-bbdf9316bcb6",
+     "ref": "50c5c8fe-0bd6-41fb-9ac5-bbdf9316bcb6"
+    }
+   ],
+   "merged_ids": [
+    "CF-002"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-003",
+   "title": "Tender for Resettlement, Asylum and Refugee Support - AWARD",
+   "buyer": "Sandwell Metropolitan Borough Council",
+   "region": "BIR",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2024-09-25",
+   "deadline": null,
+   "start": "2024-06-01",
+   "end": "2027-05-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 415410.99,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Afghanistan and Central Asian Association"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Supported",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "A domestic abuse refuge contract, service-led and tied to existing refuge buildings.",
+   "mack_named": false,
+   "cf_id": "2d6aa481-b227-4320-9541-99e1fdbaa48a",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/2d6aa481-b227-4320-9541-99e1fdbaa48a",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/2d6aa481-b227-4320-9541-99e1fdbaa48a",
+     "ref": "2d6aa481-b227-4320-9541-99e1fdbaa48a"
+    }
+   ],
+   "merged_ids": [
+    "CF-003"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-006",
+   "title": "Provision of Accommodation Based Support Services for Victims of Domestic Abuse - AWARD",
+   "buyer": "Sandwell Metropolitan Borough Council",
+   "region": "BIR",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2023-02-20",
+   "deadline": null,
+   "start": "2023-02-01",
+   "end": "2028-01-31",
+   "extension_text": "ll commence on 1 February 2023 and run for a period of 5 years (end date: 31 January 2028), with an option to extend",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "No value published",
+   "framework": false,
+   "suppliers": [
+    "Black Country Women's Aid"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Supported",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Domestic abuse safe accommodation, service-led and usually run from provider-held refuges or dispersed homes.",
+   "mack_named": false,
+   "cf_id": "fb5d11a3-91bf-47af-87a9-76be5296f9bf",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/fb5d11a3-91bf-47af-87a9-76be5296f9bf",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/fb5d11a3-91bf-47af-87a9-76be5296f9bf",
+     "ref": "fb5d11a3-91bf-47af-87a9-76be5296f9bf"
+    }
+   ],
+   "merged_ids": [
+    "CF-006"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-013",
+   "title": "Youth Hub - Young People's Homelessness",
+   "buyer": "Bristol City Council",
+   "region": "BRS",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2025-04-30",
+   "deadline": null,
+   "start": "2024-11-01",
+   "end": "2027-10-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 1569780,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "1625 Independent People"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Bristol young people supported accommodation or youth homelessness hub, service-led; a re-procurement pipeline notice exists for the supported accommodation.",
+   "mack_named": false,
+   "cf_id": "8876aa44-e8cc-40ad-ae33-e49730b6a1a4",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/8876aa44-e8cc-40ad-ae33-e49730b6a1a4",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/8876aa44-e8cc-40ad-ae33-e49730b6a1a4",
+     "ref": "8876aa44-e8cc-40ad-ae33-e49730b6a1a4"
+    }
+   ],
+   "merged_ids": [
+    "CF-013"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-016",
+   "title": "Housing Related Support, Curzon House",
+   "buyer": "Cheshire west and Chester Borough Council",
+   "region": "CHS",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2024-06-05",
+   "deadline": null,
+   "start": "2024-09-15",
+   "end": "2027-09-30",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 1500000,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Birkenhead Forum Housing Association Ltd"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Supported",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Cheshire West supported housing or care leaver accommodation, service-led and outside the priority areas.",
+   "mack_named": false,
+   "cf_id": "fe5a74ea-ef83-47a7-8d15-3239e82ac8a4",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/fe5a74ea-ef83-47a7-8d15-3239e82ac8a4",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/fe5a74ea-ef83-47a7-8d15-3239e82ac8a4",
+     "ref": "fe5a74ea-ef83-47a7-8d15-3239e82ac8a4"
+    }
+   ],
+   "merged_ids": [
+    "CF-016"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-019",
+   "title": "Care Leavers Support in Group Accommodation Settings",
+   "buyer": "Cheshire west and Chester Borough Council",
+   "region": "CHS",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2025-04-02",
+   "deadline": null,
+   "start": "2025-04-01",
+   "end": "2028-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 1350000,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Depaul UK"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Supported",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Cheshire West supported housing or care leaver accommodation, service-led and outside the priority areas.",
+   "mack_named": false,
+   "cf_id": "d4edade0-e306-4747-80aa-3a769078f0e0",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/d4edade0-e306-4747-80aa-3a769078f0e0",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/d4edade0-e306-4747-80aa-3a769078f0e0",
+     "ref": "d4edade0-e306-4747-80aa-3a769078f0e0"
+    }
+   ],
+   "merged_ids": [
+    "CF-019"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-020",
+   "title": "Trevone House - Semi Independent Accommodation for Young People 2020-2027",
+   "buyer": "Gloucestershire County Council",
+   "region": "GLOS",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2020-07-21",
+   "deadline": null,
+   "start": "2020-04-07",
+   "end": "2027-04-30",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 12900000,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Homes 2 Inspire Ltd"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Semi-independent accommodation for young people in one named building in Gloucestershire; the replacement tender closed 30 Nov 2026.",
+   "mack_named": false,
+   "cf_id": "319a43fe-17e4-4642-a9c2-5afcdf5dafe7",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/319a43fe-17e4-4642-a9c2-5afcdf5dafe7",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/319a43fe-17e4-4642-a9c2-5afcdf5dafe7",
+     "ref": "319a43fe-17e4-4642-a9c2-5afcdf5dafe7"
+    }
+   ],
+   "merged_ids": [
+    "CF-020"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-021",
+   "title": "Domestic Abuse Support in Stroud Women's Refuge 2025/26 - 2027/28",
+   "buyer": "Gloucestershire County Council",
+   "region": "GLOS",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2025-03-27",
+   "deadline": null,
+   "start": "2025-04-01",
+   "end": "2028-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 366000,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Stroud Beresford Limited"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Supported",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "A domestic abuse refuge contract, service-led and tied to existing refuge buildings.",
+   "mack_named": false,
+   "cf_id": "8274156e-e6f8-4486-ae54-835420365222",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/8274156e-e6f8-4486-ae54-835420365222",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/8274156e-e6f8-4486-ae54-835420365222",
+     "ref": "8274156e-e6f8-4486-ae54-835420365222"
+    }
+   ],
+   "merged_ids": [
+    "CF-021"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-022",
+   "title": "Temporary Accommodation Framework",
+   "buyer": "Oldham Council",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2024-04-02",
+   "deadline": null,
+   "start": "2023-03-01",
+   "end": "2027-02-28",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 8653333,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": true,
+   "suppliers": [
+    "CarePoint Housing",
+    "cromwood",
+    "Sire Capital Group Limited",
+    "support services consultancy",
+    "The Stepping Stone Project",
+    "District Homes CIC",
+    "Helping Hands Housing",
+    "KL Properties",
+    "PHI Capital Investments"
+   ],
+   "supplier_count": 9,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Pursue",
+   "reason": "Oldham statutory temporary accommodation framework of property providers (CarePoint, Cromwood and others): a direct route for Mack to get on when it is re-procured.",
+   "mack_named": false,
+   "cf_id": "f63306ec-bdae-4df7-a56c-afcd87be1bd3",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/f63306ec-bdae-4df7-a56c-afcd87be1bd3",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/f63306ec-bdae-4df7-a56c-afcd87be1bd3",
+     "ref": "f63306ec-bdae-4df7-a56c-afcd87be1bd3"
+    }
+   ],
+   "merged_ids": [
+    "CF-022"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-023",
+   "title": "Semi Independent Living Services (16-25 year olds) In Salford",
+   "buyer": "Salford City Council",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2022-02-09",
+   "deadline": null,
+   "start": "2022-04-01",
+   "end": "2027-03-31",
+   "extension_text": "An option to continue the contract for up to a further 2 years will be decided following a review of performance before the initial 5-year contract period e",
+   "extension_end": null,
+   "value_gbp": 12496561,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Adullam Homes Housing Association Limited",
+    "Places for People Living Plus Ltd."
+   ],
+   "supplier_count": 2,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Pursue",
+   "reason": "Salford semi-independent living for 16 to 25 year olds (£12.5m, Adullam and Places for People), a property-based service that providers deliver from houses and flats.",
+   "mack_named": false,
+   "cf_id": "a0afc27e-b35d-4b26-958c-af5502a5de94",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/a0afc27e-b35d-4b26-958c-af5502a5de94",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/a0afc27e-b35d-4b26-958c-af5502a5de94",
+     "ref": "a0afc27e-b35d-4b26-958c-af5502a5de94"
+    }
+   ],
+   "merged_ids": [
+    "CF-023"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-027",
+   "title": "Mental Health Support Living Service (Adults) - Topping Mill",
+   "buyer": "Bury Council",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2025-05-08",
+   "deadline": null,
+   "start": "2025-07-01",
+   "end": "2028-06-30",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 714843,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Rethink Mental Illness"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Supported",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": true,
+   "relevance": "Monitor",
+   "reason": "A supported living or supported accommodation contract that is care or support led.",
+   "mack_named": false,
+   "cf_id": "6cf5fa15-1b07-4840-8acc-5f335c38b70c",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/6cf5fa15-1b07-4840-8acc-5f335c38b70c",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/6cf5fa15-1b07-4840-8acc-5f335c38b70c",
+     "ref": "6cf5fa15-1b07-4840-8acc-5f335c38b70c"
+    }
+   ],
+   "merged_ids": [
+    "CF-027"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-030",
+   "title": "442 - Provision of Domestic Abuse Safe Accommodation",
+   "buyer": "Wigan Council",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2023-08-11",
+   "deadline": null,
+   "start": "2023-10-02",
+   "end": "2028-10-01",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 1118816,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "WHAG"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Supported",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Domestic abuse safe accommodation, service-led and usually run from provider-held refuges or dispersed homes.",
+   "mack_named": false,
+   "cf_id": "20443eab-5c25-4abf-b35f-1563a134b3ca",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/20443eab-5c25-4abf-b35f-1563a134b3ca",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/20443eab-5c25-4abf-b35f-1563a134b3ca",
+     "ref": "20443eab-5c25-4abf-b35f-1563a134b3ca"
+    }
+   ],
+   "merged_ids": [
+    "CF-030"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-031",
+   "title": "TC1168 - Block Contract for New Arrivals Hub for Unaccompanied Asylum-Seeking Children (Age 16+)",
+   "buyer": "Manchester City Council",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2023-12-04",
+   "deadline": null,
+   "start": "2023-10-09",
+   "end": "2028-11-08",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 1652473,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "The Stepping Stone Project"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Refugee",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "A hub or block contract for new arrivals in Manchester, tied to one site and service-led.",
+   "mack_named": false,
+   "cf_id": "03263b70-90ee-465e-abc1-0829d1dfcfc2",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/03263b70-90ee-465e-abc1-0829d1dfcfc2",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/03263b70-90ee-465e-abc1-0829d1dfcfc2",
+     "ref": "03263b70-90ee-465e-abc1-0829d1dfcfc2"
+    }
+   ],
+   "merged_ids": [
+    "CF-031"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-032",
+   "title": "265.1 - Supported Accommodation",
+   "buyer": "Wigan Council",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2021-09-09",
+   "deadline": null,
+   "start": "2021-11-29",
+   "end": "2028-11-28",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 13300000,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": true,
+   "suppliers": [
+    "Bolton Cares Limited",
+    "Care Choice NW",
+    "CareTech Community Services Ltd",
+    "Cherish UK",
+    "Community Integrated Care",
+    "Creative Support",
+    "Imagine Act and Succeed",
+    "Mediline Supported Living Limited",
+    "PossAbilities CIC"
+   ],
+   "supplier_count": 9,
+   "accom_type": "Supported",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "A supported living or supported accommodation contract that is care or support led.",
+   "mack_named": false,
+   "cf_id": "e7fbb017-d7ea-45b0-b972-5d2412b43265",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/e7fbb017-d7ea-45b0-b972-5d2412b43265",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/e7fbb017-d7ea-45b0-b972-5d2412b43265",
+     "ref": "e7fbb017-d7ea-45b0-b972-5d2412b43265"
+    }
+   ],
+   "merged_ids": [
+    "CF-032"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-035",
+   "title": "The Provision on an Integrated Homeless Service- Sefton Council",
+   "buyer": "Sefton Council",
+   "region": "LIV",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2022-02-01",
+   "deadline": null,
+   "start": "2022-07-01",
+   "end": "2027-06-30",
+   "extension_text": "Key features of the new contracts include: • 5yr contracts with the option to extend a further 5 x 12-month periods (this can be 12 months at a time or any number over combinations up to the total",
+   "extension_end": null,
+   "value_gbp": 4875000,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Bosco Society Ltd"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Sefton integrated homeless service, mainly support with some accommodation, outside the priority areas.",
+   "mack_named": false,
+   "cf_id": "e797d683-0408-47b7-a38a-22fd30cdb4a4",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/e797d683-0408-47b7-a38a-22fd30cdb4a4",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/e797d683-0408-47b7-a38a-22fd30cdb4a4",
+     "ref": "e797d683-0408-47b7-a38a-22fd30cdb4a4"
+    }
+   ],
+   "merged_ids": [
+    "CF-035"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-036",
+   "title": "First Stage Emergency Accommodation including a Travel Managed Service",
+   "buyer": "Liverpool City Council",
+   "region": "LIV",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2024-12-17",
+   "deadline": null,
+   "start": "2024-10-01",
+   "end": "2028-02-02",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 80000000,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Corporate Travel Management (North) Ltd",
+    "TravelPerk UK IRL Ltd"
+   ],
+   "supplier_count": 2,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Liverpool buys hotel-style emergency and interim accommodation through a travel management company, so the route is hotel supply rather than leasing homes.",
+   "mack_named": false,
+   "cf_id": "45e249fe-372f-478d-bb5f-8492d6dbbf1b",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/45e249fe-372f-478d-bb5f-8492d6dbbf1b",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/45e249fe-372f-478d-bb5f-8492d6dbbf1b",
+     "ref": "45e249fe-372f-478d-bb5f-8492d6dbbf1b"
+    }
+   ],
+   "merged_ids": [
+    "CF-036"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-037",
+   "title": "Interim and Temporary Accommodation",
+   "buyer": "Liverpool City Council",
+   "region": "LIV",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2026-05-13",
+   "deadline": null,
+   "start": "2026-04-01",
+   "end": "2028-03-31",
+   "extension_text": "ol City Council for an initial period of 24 months (1 April 2026 to 31 March 2028) with a potential extension of period(s) up to 24 months",
+   "extension_end": null,
+   "value_gbp": 90000000,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": true,
+   "suppliers": [
+    "Perk UK Ltd"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Liverpool buys hotel-style emergency and interim accommodation through a travel management company, so the route is hotel supply rather than leasing homes.",
+   "mack_named": false,
+   "cf_id": "bf43b534-f24f-4894-a6f7-77674c88c569",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/bf43b534-f24f-4894-a6f7-77674c88c569",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/bf43b534-f24f-4894-a6f7-77674c88c569",
+     "ref": "bf43b534-f24f-4894-a6f7-77674c88c569"
+    }
+   ],
+   "merged_ids": [
+    "CF-037"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-038",
+   "title": "Move On Accommodation Service",
+   "buyer": "Liverpool City Council",
+   "region": "LIV",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2023-11-08",
+   "deadline": null,
+   "start": "2023-11-01",
+   "end": "2028-10-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 1246715,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "The Whitechapel Centre"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Liverpool second-stage move-on accommodation run by The Whitechapel Centre, service-led but uses homes.",
+   "mack_named": false,
+   "cf_id": "40f454be-501d-42f6-9f2d-f888fd9d0eb2",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/40f454be-501d-42f6-9f2d-f888fd9d0eb2",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/40f454be-501d-42f6-9f2d-f888fd9d0eb2",
+     "ref": "40f454be-501d-42f6-9f2d-f888fd9d0eb2"
+    }
+   ],
+   "merged_ids": [
+    "CF-038"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CF-040",
+   "title": "Independent Approved Premises-Box Tree Cottage",
+   "buyer": "Ministry of Justice",
+   "region": "National",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2022-02-03",
+   "deadline": null,
+   "start": "2022-04-01",
+   "end": "2027-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 5260000,
+   "value_basis": "Awarded value on Contracts Finder (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Langley house Trust"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Justice",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "An independently run approved premises (a single staffed hostel) for MoJ, a service contract tied to one building.",
+   "mack_named": false,
+   "cf_id": "78e7ef53-aa6f-4368-b64f-907a7721e8c9",
+   "ocid": null,
+   "source": "Contracts Finder",
+   "source_url": "https://www.contractsfinder.service.gov.uk/Notice/78e7ef53-aa6f-4368-b64f-907a7721e8c9",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/78e7ef53-aa6f-4368-b64f-907a7721e8c9",
+     "ref": "78e7ef53-aa6f-4368-b64f-907a7721e8c9"
+    }
+   ],
+   "merged_ids": [
+    "CF-040"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CR-2",
+   "title": "Residential Placement 16+",
+   "buyer": "Bristol City Council",
+   "region": "BRS",
+   "kind": "expiry",
+   "notice_type": "Council contracts register",
+   "published": null,
+   "deadline": null,
+   "start": "2026-04-01",
+   "end": "2027-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "Contract value on the council register (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "16 Plus Care Support Solutions"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Residential placements for 16+ young people ending Mar 2027; care-led, so a supply route only through the provider.",
+   "mack_named": false,
+   "source": "Council register",
+   "source_url": "https://www.bristol.gov.uk/C/828/2026-2027/q1",
+   "register_period": "Q1 2026/27",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Council register",
+     "url": "https://www.bristol.gov.uk/C/828/2026-2027/q1",
+     "ref": "Q1 2026/27"
+    }
+   ],
+   "merged_ids": [
+    "CR-2"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CR-3",
+   "title": "Resettlement Connect",
+   "buyer": "Bristol City Council",
+   "region": "BRS",
+   "kind": "expiry",
+   "notice_type": "Council contracts register",
+   "published": null,
+   "deadline": null,
+   "start": "2026-06-01",
+   "end": "2027-12-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "Contract value on the council register (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "London Borough of Islington"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Refugee",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Shared refugee resettlement service ending Dec 2027; possible demand for resettlement homes, not a direct leasing contract.",
+   "mack_named": false,
+   "source": "Council register",
+   "source_url": "https://www.bristol.gov.uk/C/828/2026-2027/q1",
+   "register_period": "Q1 2026/27",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Council register",
+     "url": "https://www.bristol.gov.uk/C/828/2026-2027/q1",
+     "ref": "Q1 2026/27"
+    }
+   ],
+   "merged_ids": [
+    "CR-3"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CR-5",
+   "title": "Refugee support service",
+   "buyer": "Bristol City Council",
+   "region": "BRS",
+   "kind": "expiry",
+   "notice_type": "Council contracts register",
+   "published": null,
+   "deadline": null,
+   "start": "2026-02-01",
+   "end": "2027-01-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "Contract value on the council register (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Refugee Host Support"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Refugee",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Refugee host support ending Jan 2027; service-led with possible housing demand.",
+   "mack_named": false,
+   "source": "Council register",
+   "source_url": "https://www.bristol.gov.uk/C/828/2025-2026/q4",
+   "register_period": "Q4 2025/26",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Council register",
+     "url": "https://www.bristol.gov.uk/C/828/2025-2026/q4",
+     "ref": "Q4 2025/26"
+    }
+   ],
+   "merged_ids": [
+    "CR-5"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CR-7",
+   "title": "Trafford Safe Accommodation - Refuge and Floating Support",
+   "buyer": "Trafford Council",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Council contracts register",
+   "published": null,
+   "deadline": null,
+   "start": "2022-01-04",
+   "end": "2027-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 1714950,
+   "value_basis": "Contract value on the council register (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Trafford Domestic Abuse Services"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Other",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Domestic abuse refuge and floating support ending Mar 2027; refuge homes are specialist, so Monitor.",
+   "mack_named": false,
+   "source": "Council register",
+   "source_url": "https://www.trafford.gov.uk/sites/default/files/2026-11/2026-27-Q2-Contracts-Register-Trafford.csv",
+   "register_period": "Q2 2026/27 (effective 30 Sep 2026)",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Council register",
+     "url": "https://www.trafford.gov.uk/sites/default/files/2026-11/2026-27-Q2-Contracts-Register-Trafford.csv",
+     "ref": "Q2 2026/27 (effective 30 Sep 2026)"
+    }
+   ],
+   "merged_ids": [
+    "CR-7"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CR-8",
+   "title": "The Provision of Supported Accommodation",
+   "buyer": "Trafford Council",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Council contracts register",
+   "published": null,
+   "deadline": null,
+   "start": "2024-01-04",
+   "end": "2027-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 915447,
+   "value_basis": "Contract value on the council register (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Inicio Group Ltd,"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Supported",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Supported accommodation contract with Inicio ending Mar 2027; check the property model before pursuing.",
+   "mack_named": false,
+   "source": "Council register",
+   "source_url": "https://www.trafford.gov.uk/sites/default/files/2026-11/2026-27-Q2-Contracts-Register-Trafford.csv",
+   "register_period": "Q2 2026/27 (effective 30 Sep 2026)",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Council register",
+     "url": "https://www.trafford.gov.uk/sites/default/files/2026-11/2026-27-Q2-Contracts-Register-Trafford.csv",
+     "ref": "Q2 2026/27 (effective 30 Sep 2026)"
+    }
+   ],
+   "merged_ids": [
+    "CR-8"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CR-9",
+   "title": "Provision of 5 Self Contained Flats in a Supported Accommodations  Service in  F",
+   "buyer": "Trafford Council",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Council contracts register",
+   "published": null,
+   "deadline": null,
+   "start": "2019-12-16",
+   "end": "2026-12-16",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 965912,
+   "value_basis": "Contract value on the council register (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Mosscare St Vincent's Housing Group (MSV)"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Supported",
+   "homes_or_units": 5,
+   "lease_or_term_text": "",
+   "self_contained": true,
+   "relevance": "Pursue",
+   "reason": "Five self-contained flats in a supported scheme with the contract ending 16 Dec 2026, so a re-let or re-tender is imminent and fits a small Laurito block.",
+   "mack_named": false,
+   "source": "Council register",
+   "source_url": "https://www.trafford.gov.uk/sites/default/files/2026-11/2026-27-Q2-Contracts-Register-Trafford.csv",
+   "register_period": "Q2 2026/27 (effective 30 Sep 2026)",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Council register",
+     "url": "https://www.trafford.gov.uk/sites/default/files/2026-11/2026-27-Q2-Contracts-Register-Trafford.csv",
+     "ref": "Q2 2026/27 (effective 30 Sep 2026)"
+    }
+   ],
+   "merged_ids": [
+    "CR-9"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CR-13",
+   "title": "Private Rented Access Scheme (PRAS)",
+   "buyer": "Rochdale Borough Council",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Council contracts register",
+   "published": null,
+   "deadline": null,
+   "start": "2026-08-15",
+   "end": "2027-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 90500,
+   "value_basis": "Contract value on the council register (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "The Bond Board"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Pursue",
+   "reason": "Rochdale private rented access scheme run by The Bond Board ending Mar 2027; a direct way for landlords to supply homes, and its renewal is a route in.",
+   "mack_named": false,
+   "source": "Council register",
+   "source_url": "https://data.rochdale.gov.uk/files/Sep2026_ContractRegister.csv",
+   "register_period": "Sep 2026",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Council register",
+     "url": "https://data.rochdale.gov.uk/files/Sep2026_ContractRegister.csv",
+     "ref": "Sep 2026"
+    }
+   ],
+   "merged_ids": [
+    "CR-13"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "CR-14",
+   "title": "Plus 18 Supported Accommodation 2025",
+   "buyer": "Stockport Metropolitan Borough Council",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Council contracts register",
+   "published": null,
+   "deadline": null,
+   "start": "2025-10-01",
+   "end": "2028-09-29",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 923806.3,
+   "value_basis": "Contract value on the council register (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Depaul UK"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Supported",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Stockport 18+ supported accommodation with Depaul UK ending Sep 2028; supply homes through the provider.",
+   "mack_named": false,
+   "source": "Council register",
+   "source_url": "https://live-iag-static-assets.s3.eu-west-1.amazonaws.com/pdf/Transparency/ContractsRegister/Contracts+Register+-+July+to+September+2026.csv",
+   "register_period": "Q2 2026/27 (Jul to Sep 2026)",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Council register",
+     "url": "https://live-iag-static-assets.s3.eu-west-1.amazonaws.com/pdf/Transparency/ContractsRegister/Contracts+Register+-+July+to+September+2026.csv",
+     "ref": "Q2 2026/27 (Jul to Sep 2026)"
+    }
+   ],
+   "merged_ids": [
+    "CR-14"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
   {
    "id": "FC-001",
    "title": "Emergency Accommodation (4 short contracts)",
@@ -48,6 +1320,28 @@
     "FC-002",
     "FC-003",
     "FC-007"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5470923878",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5512274932",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5582482943",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5735228920",
+     "ref": ""
+    }
    ]
   },
   {
@@ -61,7 +1355,7 @@
    "deadline": null,
    "start": "2026-07-01",
    "end": "2027-03-31",
-   "extension_text": "",
+   "extension_text": "6 contracts or lots end 2027-03-31, 2027-03-31, 2027-03-31, 2027-03-31, 2027-03-31, 2027-03-31",
    "extension_end": null,
    "value_gbp": 77933,
    "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
@@ -86,7 +1380,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/6038027663"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/6038027663",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07b297",
+     "ref": "ocds-h6vhtk-07b297"
+    }
+   ],
+   "merged_ids": [
+    "FC-005",
+    "FTS-070"
+   ],
+   "ocid": "ocds-h6vhtk-07b297"
   },
   {
    "id": "FC-006",
@@ -124,6 +1435,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5692718208"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5692718208",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-006"
    ]
   },
   {
@@ -135,7 +1456,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-08-26",
    "deadline": null,
-   "start": null,
+   "start": "2027-04-01",
    "end": "2028-03-31",
    "extension_text": "",
    "extension_end": null,
@@ -148,8 +1469,8 @@
    "homes_or_units": null,
    "lease_or_term_text": "",
    "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Domestic abuse safe accommodation is usually provider-run with specialist support; Mack would supply homes to the provider rather than bid directly.",
+   "relevance": "Pursue",
+   "reason": "Property-based accommodation route in a priority area, so Mack could bid for it or supply homes into it and Laurito homes could be leased to it.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -160,7 +1481,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5998549128"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5998549128",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06ec06",
+     "ref": "ocds-h6vhtk-06ec06"
+    }
+   ],
+   "merged_ids": [
+    "FC-008",
+    "FTS-028"
+   ],
+   "ocid": "ocds-h6vhtk-06ec06"
   },
   {
    "id": "FC-009",
@@ -173,7 +1511,7 @@
    "deadline": null,
    "start": "2026-07-15",
    "end": "2028-03-31",
-   "extension_text": "",
+   "extension_text": "4 contracts or lots end 2028-03-31, 2028-03-31, 2028-03-31, 2028-03-31",
    "extension_end": null,
    "value_gbp": 370352,
    "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
@@ -198,7 +1536,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/6037484853"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/6037484853",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0795fb",
+     "ref": "ocds-h6vhtk-0795fb"
+    }
+   ],
+   "merged_ids": [
+    "FC-009",
+    "FTS-071"
+   ],
+   "ocid": "ocds-h6vhtk-0795fb"
   },
   {
    "id": "FC-010",
@@ -239,6 +1594,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5557052607"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5557052607",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-010"
    ]
   },
   {
@@ -277,6 +1642,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5484470071"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5484470071",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/bccdbdb5-6627-4478-8c77-288e4f8e6b6b",
+     "ref": "bccdbdb5-6627-4478-8c77-288e4f8e6b6b"
+    }
+   ],
+   "merged_ids": [
+    "FC-011",
+    "CF-028"
    ]
   },
   {
@@ -288,7 +1669,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-07-10",
    "deadline": null,
-   "start": null,
+   "start": "2027-04-01",
    "end": "2030-03-31",
    "extension_text": "",
    "extension_end": null,
@@ -302,7 +1683,7 @@
    "lease_or_term_text": "",
    "self_contained": null,
    "relevance": "Pursue",
-   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes.",
+   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes. The current contract this replaces ends 2027-03-31.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -313,6 +1694,33 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5880639985"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5880639985",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06c868",
+     "ref": "ocds-h6vhtk-06c868"
+    },
+    {
+     "name": "Council register",
+     "url": "https://www.trafford.gov.uk/sites/default/files/2026-11/2026-27-Q2-Contracts-Register-Trafford.csv",
+     "ref": "Q2 2026/27 (effective 30 Sep 2026)"
+    }
+   ],
+   "merged_ids": [
+    "FC-012",
+    "FTS-017",
+    "CR-10"
+   ],
+   "ocid": "ocds-h6vhtk-06c868",
+   "incumbent_end": "2027-03-31",
+   "incumbent_suppliers": [
+    "Great Places Housing Association"
    ]
   },
   {
@@ -324,7 +1732,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-11-02",
    "deadline": null,
-   "start": null,
+   "start": "2027-04-01",
    "end": "2030-04-01",
    "extension_text": "",
    "extension_end": null,
@@ -349,7 +1757,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/6037162523"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6037162523",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0795c2",
+     "ref": "ocds-h6vhtk-0795c2"
+    }
+   ],
+   "merged_ids": [
+    "FC-013",
+    "FTS-002"
+   ],
+   "ocid": "ocds-h6vhtk-0795c2"
   },
   {
    "id": "FC-014",
@@ -385,6 +1810,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5290981937"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5290981937",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-014"
    ]
   },
   {
@@ -396,7 +1831,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-08-19",
    "deadline": null,
-   "start": null,
+   "start": "2027-04-01",
    "end": "2031-03-31",
    "extension_text": "",
    "extension_end": null,
@@ -410,7 +1845,7 @@
    "lease_or_term_text": "",
    "self_contained": null,
    "relevance": "Pursue",
-   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes.",
+   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes. The current contract this replaces ends 2027-03-31.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -421,6 +1856,33 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5958059554"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5958059554",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06e6b2",
+     "ref": "ocds-h6vhtk-06e6b2"
+    },
+    {
+     "name": "Council register",
+     "url": "https://www.trafford.gov.uk/sites/default/files/2026-11/2026-27-Q2-Contracts-Register-Trafford.csv",
+     "ref": "Q2 2026/27 (effective 30 Sep 2026)"
+    }
+   ],
+   "merged_ids": [
+    "FC-015",
+    "FTS-043",
+    "CR-12"
+   ],
+   "ocid": "ocds-h6vhtk-06e6b2",
+   "incumbent_end": "2027-03-31",
+   "incumbent_suppliers": [
+    "St Anne's Community Services"
    ]
   },
   {
@@ -432,7 +1894,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-09-22",
    "deadline": null,
-   "start": null,
+   "start": "2027-04-01",
    "end": "2031-04-01",
    "extension_text": "",
    "extension_end": null,
@@ -461,8 +1923,27 @@
    ],
    "merged_ids": [
     "FC-016",
-    "FC-017"
-   ]
+    "FC-017",
+    "FTS-003"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6012756535",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6012944066",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07768a",
+     "ref": "ocds-h6vhtk-07768a"
+    }
+   ],
+   "ocid": "ocds-h6vhtk-07768a"
   },
   {
    "id": "FC-019",
@@ -498,6 +1979,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5412633511"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5412633511",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-019"
    ]
   },
   {
@@ -536,6 +2027,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5072994079"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5072994079",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/fb0c840e-7886-499b-8699-06ac576f4caa",
+     "ref": "fb0c840e-7886-499b-8699-06ac576f4caa"
+    }
+   ],
+   "merged_ids": [
+    "FC-020",
+    "CF-025"
    ]
   },
   {
@@ -547,7 +2054,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-09-03",
    "deadline": null,
-   "start": null,
+   "start": "2027-04-01",
    "end": "2027-12-23",
    "extension_text": "",
    "extension_end": null,
@@ -576,8 +2083,27 @@
    ],
    "merged_ids": [
     "FC-021",
-    "FC-022"
-   ]
+    "FC-022",
+    "FTS-021"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5983363476",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5425717621",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05ea96",
+     "ref": "ocds-h6vhtk-05ea96"
+    }
+   ],
+   "ocid": "ocds-h6vhtk-05ea96"
   },
   {
    "id": "FC-023",
@@ -615,6 +2141,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5482438751"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5482438751",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/30e46fe3-d486-456e-b86e-5c0bda6c0cef",
+     "ref": "30e46fe3-d486-456e-b86e-5c0bda6c0cef"
+    }
+   ],
+   "merged_ids": [
+    "FC-023",
+    "CF-029"
    ]
   },
   {
@@ -626,7 +2168,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-07-10",
    "deadline": null,
-   "start": null,
+   "start": "2027-04-01",
    "end": "2030-03-31",
    "extension_text": "",
    "extension_end": null,
@@ -640,7 +2182,7 @@
    "lease_or_term_text": "",
    "self_contained": null,
    "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
+   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act. The current contract this replaces ends 2027-03-31.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -651,6 +2193,33 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5880476208"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5880476208",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06c83f",
+     "ref": "ocds-h6vhtk-06c83f"
+    },
+    {
+     "name": "Council register",
+     "url": "https://www.trafford.gov.uk/sites/default/files/2026-11/2026-27-Q2-Contracts-Register-Trafford.csv",
+     "ref": "Q2 2026/27 (effective 30 Sep 2026)"
+    }
+   ],
+   "merged_ids": [
+    "FC-030",
+    "FTS-011",
+    "CR-11"
+   ],
+   "ocid": "ocds-h6vhtk-06c83f",
+   "incumbent_end": "2027-03-31",
+   "incumbent_suppliers": [
+    "Irwell Valley Housing Association Ltd"
    ]
   },
   {
@@ -687,6 +2256,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5856707946"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5856707946",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-034"
    ]
   },
   {
@@ -723,6 +2302,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/6046198141"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6046198141",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-035"
    ]
   },
   {
@@ -734,7 +2323,7 @@
    "notice_type": "UK4 Tender",
    "published": "2026-11-23",
    "deadline": "2027-01-05",
-   "start": null,
+   "start": "2027-04-01",
    "end": "2033-03-31",
    "extension_text": "",
    "extension_end": null,
@@ -759,7 +2348,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/6045702023"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6045702023",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c16c",
+     "ref": "ocds-h6vhtk-07c16c"
+    }
+   ],
+   "merged_ids": [
+    "FC-036",
+    "FTS-019"
+   ],
+   "ocid": "ocds-h6vhtk-07c16c"
   },
   {
    "id": "FC-039",
@@ -770,7 +2376,7 @@
    "notice_type": "UK4 Tender",
    "published": "2026-11-22",
    "deadline": "2026-12-21",
-   "start": null,
+   "start": "2027-03-01",
    "end": "2037-03-01",
    "extension_text": "",
    "extension_end": null,
@@ -783,8 +2389,8 @@
    "homes_or_units": null,
    "lease_or_term_text": "",
    "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
+   "relevance": "Pursue",
+   "reason": "Property-based accommodation route in a priority area, so Mack could bid for it or supply homes into it and Laurito homes could be leased to it.",
    "mack_named": false,
    "links": {
     "bip_record": "BE-25",
@@ -795,7 +2401,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/6045034102"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6045034102",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c0c6",
+     "ref": "ocds-h6vhtk-07c0c6"
+    }
+   ],
+   "merged_ids": [
+    "FC-039",
+    "FTS-015"
+   ],
+   "ocid": "ocds-h6vhtk-07c0c6"
   },
   {
    "id": "FC-040",
@@ -830,8 +2453,8 @@
    "homes_or_units": null,
    "lease_or_term_text": "",
    "self_contained": null,
-   "relevance": "Ignore",
-   "reason": "No property element found in the notice summary.",
+   "relevance": "Monitor",
+   "reason": "A supported living or supported accommodation contract that is care or support led.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -842,6 +2465,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/4167411050"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/4167411050",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/4542c34b-c6ba-4a7a-aa9b-595277eea8bf",
+     "ref": "4542c34b-c6ba-4a7a-aa9b-595277eea8bf"
+    }
+   ],
+   "merged_ids": [
+    "FC-040",
+    "CF-026"
    ]
   },
   {
@@ -893,6 +2532,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5673675770"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5673675770",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-041"
    ]
   },
   {
@@ -937,6 +2586,18 @@
    "merged_ids": [
     "FC-044",
     "FC-045"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/4915286942",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5061661971",
+     "ref": ""
+    }
    ]
   },
   {
@@ -979,8 +2640,33 @@
    ],
    "merged_ids": [
     "FC-047",
-    "FC-064"
-   ]
+    "FC-064",
+    "FTS-074",
+    "FTS-075"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5675521374",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5675718748",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067984",
+     "ref": "ocds-h6vhtk-067984"
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067977",
+     "ref": "ocds-h6vhtk-067977"
+    }
+   ],
+   "ocid": "ocds-h6vhtk-067984"
   },
   {
    "id": "FC-048",
@@ -993,7 +2679,7 @@
    "deadline": null,
    "start": "2026-04-01",
    "end": "2028-04-01",
-   "extension_text": "",
+   "extension_text": "Period: 12 months | Estimated start date: 01/04/2028 | Estimated end date: 31/03/2029 | Comment: Optional extension, Per",
    "extension_end": null,
    "value_gbp": 2653962,
    "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
@@ -1018,6 +2704,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5692718054"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5692718054",
+     "ref": ""
+    },
+    {
+     "name": "Council register",
+     "url": "https://www.bristol.gov.uk/C/828/2026-2027/q1",
+     "ref": "Q1 2026/27"
+    }
+   ],
+   "merged_ids": [
+    "FC-048",
+    "CR-1"
    ]
   },
   {
@@ -1029,7 +2731,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-11-27",
    "deadline": null,
-   "start": null,
+   "start": "2027-04-01",
    "end": "2030-03-31",
    "extension_text": "",
    "extension_end": null,
@@ -1054,7 +2756,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/6047600929"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6047600929",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c594",
+     "ref": "ocds-h6vhtk-07c594"
+    }
+   ],
+   "merged_ids": [
+    "FC-049",
+    "FTS-004"
+   ],
+   "ocid": "ocds-h6vhtk-07c594"
   },
   {
    "id": "FC-052",
@@ -1065,7 +2784,7 @@
    "notice_type": "UK1 Pipeline",
    "published": "2026-05-21",
    "deadline": null,
-   "start": null,
+   "start": "2027-12-04",
    "end": "2031-12-03",
    "extension_text": "",
    "extension_end": null,
@@ -1095,7 +2814,7 @@
    "lease_or_term_text": "",
    "self_contained": null,
    "relevance": "Pursue",
-   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes. The current contract this replaces ends 31 Oct 2027.",
+   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes. The current contract this replaces ends 31 Oct 2027. BiP lists Mack Residential as a supplier on the current framework; Contracts Finder lists 13 suppliers without Mack, so confirm.",
    "mack_named": true,
    "links": {
     "bip_record": null,
@@ -1110,9 +2829,34 @@
    ],
    "merged_ids": [
     "FC-052",
-    "FC-046"
+    "FC-046",
+    "FTS-042",
+    "CF-012"
    ],
-   "incumbent_end": "2027-10-31"
+   "incumbent_end": "2027-10-31",
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5772376568",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/4675245690",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-069dc0",
+     "ref": "ocds-h6vhtk-069dc0"
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/d0a0df17-9153-4300-b5a9-f427115ceff0",
+     "ref": "d0a0df17-9153-4300-b5a9-f427115ceff0"
+    }
+   ],
+   "ocid": "ocds-h6vhtk-069dc0"
   },
   {
    "id": "FC-054",
@@ -1123,7 +2867,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-11-26",
    "deadline": null,
-   "start": null,
+   "start": "2027-04-30",
    "end": "2037-05-01",
    "extension_text": "",
    "extension_end": null,
@@ -1148,7 +2892,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/6047504939"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6047504939",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c4d9",
+     "ref": "ocds-h6vhtk-07c4d9"
+    }
+   ],
+   "merged_ids": [
+    "FC-054",
+    "FTS-001"
+   ],
+   "ocid": "ocds-h6vhtk-07c4d9"
   },
   {
    "id": "FC-056",
@@ -1186,6 +2947,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5817160421"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5817160421",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-056"
    ]
   },
   {
@@ -1224,6 +2995,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/6038447306"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/6038447306",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-057"
    ]
   },
   {
@@ -1262,6 +3043,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5861386146"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5861386146",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-058"
    ]
   },
   {
@@ -1300,6 +3091,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5305401918"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5305401918",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-059"
    ]
   },
   {
@@ -1338,6 +3139,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/4692786394"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/4692786394",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-062"
    ]
   },
   {
@@ -1351,7 +3162,7 @@
    "deadline": null,
    "start": "2026-11-05",
    "end": "2027-11-04",
-   "extension_text": "",
+   "extension_text": "3 contracts or lots end 2027-11-04, 2027-11-04, 2027-11-04",
    "extension_end": null,
    "value_gbp": 289536,
    "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
@@ -1376,7 +3187,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/6038448724"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/6038448724",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07b57e",
+     "ref": "ocds-h6vhtk-07b57e"
+    }
+   ],
+   "merged_ids": [
+    "FC-063",
+    "FTS-077"
+   ],
+   "ocid": "ocds-h6vhtk-07b57e"
   },
   {
    "id": "FC-065",
@@ -1427,7 +3255,37 @@
    ],
    "merged_ids": [
     "FC-065",
-    "FC-066"
+    "FC-066",
+    "CF-014",
+    "CF-015",
+    "CR-6"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5011534956",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5007095471",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/32c5c349-e54c-481c-94d5-5ff0e45be6e0",
+     "ref": "32c5c349-e54c-481c-94d5-5ff0e45be6e0"
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/c72fe65f-b49f-4654-af20-c91ed47d8e4a",
+     "ref": "c72fe65f-b49f-4654-af20-c91ed47d8e4a"
+    },
+    {
+     "name": "Council register",
+     "url": "https://www.bristol.gov.uk/C/828/2025-2026/q1/",
+     "ref": "Q1 2025/26"
+    }
    ]
   },
   {
@@ -1439,7 +3297,7 @@
    "notice_type": "UK1 Pipeline",
    "published": "2026-05-22",
    "deadline": null,
-   "start": null,
+   "start": "2027-04-01",
    "end": "2030-03-31",
    "extension_text": "",
    "extension_end": null,
@@ -1473,9 +3331,45 @@
    "merged_ids": [
     "FC-067",
     "FC-060",
-    "FC-061"
+    "FC-061",
+    "FTS-009",
+    "CF-009",
+    "CF-010"
    ],
-   "incumbent_end": "2027-03-31"
+   "incumbent_end": "2027-03-31",
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5775641649",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5249297069",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5125285204",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06a03d",
+     "ref": "ocds-h6vhtk-06a03d"
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/76d64026-0813-4625-92e2-3d7e8250c04c",
+     "ref": "76d64026-0813-4625-92e2-3d7e8250c04c"
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/9d990fbc-0b56-4e28-963e-36d2146d6e98",
+     "ref": "9d990fbc-0b56-4e28-963e-36d2146d6e98"
+    }
+   ],
+   "ocid": "ocds-h6vhtk-06a03d"
   },
   {
    "id": "FC-068",
@@ -1488,7 +3382,7 @@
    "deadline": null,
    "start": "2024-08-21",
    "end": "2027-03-31",
-   "extension_text": "",
+   "extension_text": "To approve a 3 year DPS High Support Contract for Young people aged 16-25, with the option to extend a further 2 years",
    "extension_end": null,
    "value_gbp": 13000000,
    "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
@@ -1515,8 +3409,8 @@
    "homes_or_units": null,
    "lease_or_term_text": "",
    "self_contained": null,
-   "relevance": "Ignore",
-   "reason": "No property element found in the notice summary.",
+   "relevance": "Monitor",
+   "reason": "Bristol purchasing system for high-support 16+ accommodation, care-led and placement based.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -1527,6 +3421,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/4763553072"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/4763553072",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/a186d1cf-f40d-45bd-80a9-b0fdc1042f2d",
+     "ref": "a186d1cf-f40d-45bd-80a9-b0fdc1042f2d"
+    }
+   ],
+   "merged_ids": [
+    "FC-068",
+    "CF-011"
    ]
   },
   {
@@ -1540,7 +3450,7 @@
    "deadline": null,
    "start": "2026-09-07",
    "end": "2027-09-06",
-   "extension_text": "",
+   "extension_text": "3 contracts or lots end 2027-09-06, 2027-09-06, 2027-09-06",
    "extension_end": null,
    "value_gbp": 42583.16,
    "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
@@ -1553,8 +3463,8 @@
    "homes_or_units": null,
    "lease_or_term_text": "",
    "self_contained": null,
-   "relevance": "Ignore",
-   "reason": "No property element found in the notice summary.",
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -1565,7 +3475,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5850205356"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5850205356",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06bc88",
+     "ref": "ocds-h6vhtk-06bc88"
+    }
+   ],
+   "merged_ids": [
+    "FC-069",
+    "FTS-089"
+   ],
+   "ocid": "ocds-h6vhtk-06bc88"
   },
   {
    "id": "FC-070",
@@ -1603,6 +3530,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5721656607"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5721656607",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-070"
    ]
   },
   {
@@ -1641,6 +3578,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5637436203"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5637436203",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-072"
    ]
   },
   {
@@ -1679,6 +3626,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5363963780"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5363963780",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-073"
    ]
   },
   {
@@ -1717,6 +3674,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/3905065581"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3905065581",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/c4a24bf9-01a9-469e-9e82-a54c8894ae2a",
+     "ref": "c4a24bf9-01a9-469e-9e82-a54c8894ae2a"
+    }
+   ],
+   "merged_ids": [
+    "FC-077",
+    "CF-043"
    ]
   },
   {
@@ -1755,6 +3728,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/3905065508"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3905065508",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/b5268e8d-9104-40cd-9fd0-017813abf53f",
+     "ref": "b5268e8d-9104-40cd-9fd0-017813abf53f"
+    }
+   ],
+   "merged_ids": [
+    "FC-078",
+    "CF-044"
    ]
   },
   {
@@ -1793,6 +3782,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/3904401231"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3904401231",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/336fb00a-7591-4139-a56d-e14af4883e68",
+     "ref": "336fb00a-7591-4139-a56d-e14af4883e68"
+    }
+   ],
+   "merged_ids": [
+    "FC-079",
+    "CF-045"
    ]
   },
   {
@@ -1835,7 +3840,25 @@
    ],
    "merged_ids": [
     "FC-080",
-    "FC-082"
+    "FC-082",
+    "CF-047"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3857045851",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3905065608",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/25a849b9-a6c7-4c23-9558-e69c4496a1a2",
+     "ref": "25a849b9-a6c7-4c23-9558-e69c4496a1a2"
+    }
    ]
   },
   {
@@ -1878,7 +3901,25 @@
    ],
    "merged_ids": [
     "FC-081",
-    "FC-083"
+    "FC-083",
+    "CF-046"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3855493361",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3905065599",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/4753c16f-78ad-4b80-a6fe-c035e62a770d",
+     "ref": "4753c16f-78ad-4b80-a6fe-c035e62a770d"
+    }
    ]
   },
   {
@@ -1905,8 +3946,8 @@
    "homes_or_units": null,
    "lease_or_term_text": "",
    "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Regional CAS3 contract outside the priority areas; useful as a re-tender date marker for the MoJ CAS framework.",
+   "relevance": "Pursue",
+   "reason": "CAS3 probation housing for a region that covers Mack target areas; Mack Opco is on Lot 3 of the new MoJ framework, so the replacement call-off is a direct route.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -1917,6 +3958,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/3905065554"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3905065554",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/1dad0c15-326e-40ae-9a8e-ba349155ba5f",
+     "ref": "1dad0c15-326e-40ae-9a8e-ba349155ba5f"
+    }
+   ],
+   "merged_ids": [
+    "FC-084",
+    "CF-049"
    ]
   },
   {
@@ -1955,6 +4012,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/3905065545"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3905065545",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/19b1ca5e-6710-417d-8566-68f27a83ce35",
+     "ref": "19b1ca5e-6710-417d-8566-68f27a83ce35"
+    }
+   ],
+   "merged_ids": [
+    "FC-085",
+    "CF-048"
    ]
   },
   {
@@ -1993,6 +4066,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/3904401322"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3904401322",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/c20f6b40-6523-4c48-9ad6-f61e680b3839",
+     "ref": "c20f6b40-6523-4c48-9ad6-f61e680b3839"
+    }
+   ],
+   "merged_ids": [
+    "FC-086",
+    "CF-051"
    ]
   },
   {
@@ -2031,6 +4120,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/3904401249"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3904401249",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/0f0683c5-e184-4290-8835-f47e50156289",
+     "ref": "0f0683c5-e184-4290-8835-f47e50156289"
+    }
+   ],
+   "merged_ids": [
+    "FC-087",
+    "CF-050"
    ]
   },
   {
@@ -2069,6 +4174,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/3905065572"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3905065572",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/467b111d-968c-44ed-b362-6141e67eda42",
+     "ref": "467b111d-968c-44ed-b362-6141e67eda42"
+    }
+   ],
+   "merged_ids": [
+    "FC-088",
+    "CF-052"
    ]
   },
   {
@@ -2105,6 +4226,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5464669365"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5464669365",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-093"
    ]
   },
   {
@@ -2143,6 +4274,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/3215445142"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3215445142",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/7c1b9ecc-1ccf-446d-94b0-6375ed204b7e",
+     "ref": "7c1b9ecc-1ccf-446d-94b0-6375ed204b7e"
+    }
+   ],
+   "merged_ids": [
+    "FC-094",
+    "CF-039"
    ]
   },
   {
@@ -2181,6 +4328,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/3210086389"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3210086389",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/8e592288-8389-4a47-b615-bb1369766743",
+     "ref": "8e592288-8389-4a47-b615-bb1369766743"
+    }
+   ],
+   "merged_ids": [
+    "FC-095",
+    "CF-041"
    ]
   },
   {
@@ -2207,8 +4370,8 @@
    "homes_or_units": null,
    "lease_or_term_text": "",
    "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
+   "relevance": "Pursue",
+   "reason": "The national CAS2 bail and licence accommodation contract (Nacro) ends Sep 2027; Mack Opco is now on Lot 2 (CAS2) of the new MoJ framework, so replacement call-offs are a direct route.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -2219,6 +4382,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/3202447823"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3202447823",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/ec389044-e0b5-48b8-ba19-d4e83849bc4c",
+     "ref": "ec389044-e0b5-48b8-ba19-d4e83849bc4c"
+    }
+   ],
+   "merged_ids": [
+    "FC-096",
+    "CF-042"
    ]
   },
   {
@@ -2255,6 +4434,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5290939323"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5290939323",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-097"
    ]
   },
   {
@@ -2291,6 +4480,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5275283583"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5275283583",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-098"
    ]
   },
   {
@@ -2327,6 +4526,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5573187991"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5573187991",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-099"
    ]
   },
   {
@@ -2363,6 +4572,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5659471199"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5659471199",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-103"
    ]
   },
   {
@@ -2374,7 +4593,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2025-06-24",
    "deadline": null,
-   "start": null,
+   "start": "2029-09-01",
    "end": "2036-08-31",
    "extension_text": "",
    "extension_end": null,
@@ -2399,7 +4618,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5659471271"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5659471271",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-052777",
+     "ref": "ocds-h6vhtk-052777"
+    }
+   ],
+   "merged_ids": [
+    "FC-104",
+    "FTS-035"
+   ],
+   "ocid": "ocds-h6vhtk-052777"
   },
   {
    "id": "FC-105",
@@ -2435,6 +4671,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5121607082"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5121607082",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-105"
    ]
   },
   {
@@ -2448,7 +4694,7 @@
    "deadline": null,
    "start": "2026-08-01",
    "end": "2027-01-10",
-   "extension_text": "",
+   "extension_text": "2 contracts or lots end 2027-01-10, 2027-01-10",
    "extension_end": null,
    "value_gbp": 80000,
    "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
@@ -2473,7 +4719,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5934881250"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5934881250",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06ddac",
+     "ref": "ocds-h6vhtk-06ddac"
+    }
+   ],
+   "merged_ids": [
+    "FC-106",
+    "FTS-076"
+   ],
+   "ocid": "ocds-h6vhtk-06ddac"
   },
   {
    "id": "FC-107",
@@ -2511,6 +4774,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5806913015"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5806913015",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-107"
    ]
   },
   {
@@ -2550,7 +4823,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5791002113"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5791002113",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06a92b",
+     "ref": "ocds-h6vhtk-06a92b"
+    }
+   ],
+   "merged_ids": [
+    "FC-108",
+    "FTS-093"
+   ],
+   "ocid": "ocds-h6vhtk-06a92b"
   },
   {
    "id": "FC-109",
@@ -2588,6 +4878,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5880476078"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5880476078",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-109"
    ]
   },
   {
@@ -2626,6 +4926,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5814303074"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5814303074",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-110"
    ]
   },
   {
@@ -2664,7 +4974,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5673122270"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5673122270",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067825",
+     "ref": "ocds-h6vhtk-067825"
+    }
+   ],
+   "merged_ids": [
+    "FC-111",
+    "FTS-072"
+   ],
+   "ocid": "ocds-h6vhtk-067825"
   },
   {
    "id": "FC-112",
@@ -2702,7 +5029,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5907814786"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5907814786",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06d257",
+     "ref": "ocds-h6vhtk-06d257"
+    }
+   ],
+   "merged_ids": [
+    "FC-112",
+    "FTS-069"
+   ],
+   "ocid": "ocds-h6vhtk-06d257"
   },
   {
    "id": "FC-113",
@@ -2740,6 +5084,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5312714950"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5312714950",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-113"
    ]
   },
   {
@@ -2778,6 +5132,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5533023141"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5533023141",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-114"
    ]
   },
   {
@@ -2791,7 +5155,7 @@
    "deadline": null,
    "start": "2025-04-01",
    "end": "2028-03-31",
-   "extension_text": "",
+   "extension_text": "VEAT notice for the award of an additional contract of 24 months to the incumbent provider, with an option to extend for a further 1 x 12 month period",
    "extension_end": null,
    "value_gbp": 593880,
    "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
@@ -2820,7 +5184,25 @@
    ],
    "merged_ids": [
     "FC-116",
-    "FC-115"
+    "FC-115",
+    "CF-034"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/4792073450",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/4811729664",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/f6936d97-95ab-4802-b59d-43bc09bd2301",
+     "ref": "f6936d97-95ab-4802-b59d-43bc09bd2301"
+    }
    ]
   },
   {
@@ -2860,6 +5242,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5950298832"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5950298832",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-117"
    ]
   },
   {
@@ -2898,6 +5290,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5879849478"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5879849478",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-118"
    ]
   },
   {
@@ -2934,6 +5336,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5767342816"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5767342816",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-119"
    ]
   },
   {
@@ -2945,7 +5357,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-08-27",
    "deadline": null,
-   "start": null,
+   "start": "2027-06-01",
    "end": "2032-05-31",
    "extension_text": "",
    "extension_end": null,
@@ -2970,45 +5382,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5972469344"
-   ]
-  },
-  {
-   "id": "FC-123",
-   "title": "Supported Housing Needs Assessment",
-   "buyer": "Cheshire West And Chester Council",
-   "region": "CHS",
-   "kind": "expiry",
-   "notice_type": "Contract award",
-   "published": "2026-06-01",
-   "deadline": null,
-   "start": "2026-05-26",
-   "end": "2026-11-30",
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 36667,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": false,
-   "suppliers": [
-    "Campbell Tickell Limited"
    ],
-   "supplier_count": 1,
-   "accom_type": "Supported",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5794940289",
-   "fts": "",
-   "checked": "2026-11-30",
-   "bip_urls": [
-    "https://app.bipintelligence.com/ui/opportunities/award/5794940289"
-   ]
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5972469344",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06ecc8",
+     "ref": "ocds-h6vhtk-06ecc8"
+    }
+   ],
+   "merged_ids": [
+    "FC-121",
+    "FTS-044"
+   ],
+   "ocid": "ocds-h6vhtk-06ecc8"
   },
   {
    "id": "FC-124",
@@ -3046,6 +5437,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5891663163"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5891663163",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-124"
    ]
   },
   {
@@ -3084,6 +5485,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/4733834843"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/4733834843",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-125"
    ]
   },
   {
@@ -3127,6 +5538,23 @@
     "FC-127",
     "FC-126",
     "FC-128"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5256693500",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5299800062",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5254256359",
+     "ref": ""
+    }
    ]
   },
   {
@@ -3138,7 +5566,7 @@
    "notice_type": "UK1 Pipeline",
    "published": "2026-05-20",
    "deadline": null,
-   "start": null,
+   "start": "2027-09-07",
    "end": "2030-09-06",
    "extension_text": "",
    "extension_end": null,
@@ -3163,7 +5591,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5770750321"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5770750321",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-069c53",
+     "ref": "ocds-h6vhtk-069c53"
+    }
+   ],
+   "merged_ids": [
+    "FC-129",
+    "FTS-045"
+   ],
+   "ocid": "ocds-h6vhtk-069c53"
   },
   {
    "id": "FC-131",
@@ -3174,7 +5619,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-09-23",
    "deadline": null,
-   "start": null,
+   "start": "2027-07-01",
    "end": "2031-07-01",
    "extension_text": "",
    "extension_end": null,
@@ -3199,7 +5644,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/6015262670"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6015262670",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0777cd",
+     "ref": "ocds-h6vhtk-0777cd"
+    }
+   ],
+   "merged_ids": [
+    "FC-131",
+    "FTS-013"
+   ],
+   "ocid": "ocds-h6vhtk-0777cd"
   },
   {
    "id": "FC-132",
@@ -3210,7 +5672,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-05-13",
    "deadline": null,
-   "start": null,
+   "start": "2027-07-28",
    "end": "2031-07-27",
    "extension_text": "",
    "extension_end": null,
@@ -3235,7 +5697,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5756483623"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5756483623",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-069720",
+     "ref": "ocds-h6vhtk-069720"
+    }
+   ],
+   "merged_ids": [
+    "FC-132",
+    "FTS-027"
+   ],
+   "ocid": "ocds-h6vhtk-069720"
   },
   {
    "id": "FC-135",
@@ -3273,6 +5752,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5941405221"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5941405221",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-135"
    ]
   },
   {
@@ -3316,6 +5805,18 @@
    "merged_ids": [
     "FC-136",
     "FC-137"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5119694136",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/4978768669",
+     "ref": ""
+    }
    ]
   },
   {
@@ -3354,6 +5855,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/4019129484"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/4019129484",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-138"
    ]
   },
   {
@@ -3399,6 +5910,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/4284454552"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/4284454552",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-139"
    ]
   },
   {
@@ -3440,6 +5961,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5659259910"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5659259910",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-143"
    ]
   },
   {
@@ -3454,7 +5985,7 @@
    "start": "2023-05-15",
    "end": "2027-08-31",
    "extension_text": "3 separate contracts end 31 Aug 2027, 13 Oct 2027, 14 May 2028. The window shown uses the earliest",
-   "extension_end": null,
+   "extension_end": "2029-10-13",
    "value_gbp": 7428401,
    "value_basis": "Combined value of 3 related contracts on BiP (not committed spend)",
    "framework": false,
@@ -3467,11 +5998,11 @@
    ],
    "supplier_count": 5,
    "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
+   "homes_or_units": 10,
+   "lease_or_term_text": "3 years plus a 2 year extension option",
    "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Property route, but outside the three priority areas.",
+   "relevance": "Pursue",
+   "reason": "Coventry contracts landlords to supply self-contained temporary accommodation units (current suppliers include The Housing Network): a direct property supply route when it is re-let.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -3488,7 +6019,42 @@
    "merged_ids": [
     "FC-144",
     "FC-140",
-    "FC-141"
+    "FC-141",
+    "CF-004",
+    "CF-005",
+    "CF-007"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3860545916",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/3460378562",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/4666829648",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/3705e5a0-c54b-456d-b1ec-3f3caa9352d8",
+     "ref": "3705e5a0-c54b-456d-b1ec-3f3caa9352d8"
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/7de50254-9abb-4d24-bf13-266c5c20eaa2",
+     "ref": "7de50254-9abb-4d24-bf13-266c5c20eaa2"
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/6ef54c2e-047f-487a-8b42-2f23d253d3d6",
+     "ref": "6ef54c2e-047f-487a-8b42-2f23d253d3d6"
+    }
    ]
   },
   {
@@ -3527,6 +6093,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5828452676"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5828452676",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-145"
    ]
   },
   {
@@ -3570,6 +6146,18 @@
    "merged_ids": [
     "FC-146",
     "FC-147"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/6000645325",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5858257843",
+     "ref": ""
+    }
    ]
   },
   {
@@ -3583,7 +6171,7 @@
    "deadline": null,
    "start": "2024-10-01",
    "end": "2028-09-30",
-   "extension_text": "",
+   "extension_text": "s anticipated that contracts will commence on 1 August 2024 and run for a period of 2 years with an option to extend for a further two 1-year periods, (subject to the Council's needs for the services)",
    "extension_end": null,
    "value_gbp": null,
    "value_basis": "No value published",
@@ -3610,6 +6198,22 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/award/5388412753"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5388412753",
+     "ref": ""
+    },
+    {
+     "name": "Contracts Finder",
+     "url": "https://www.contractsfinder.service.gov.uk/Notice/5537bc7c-ded3-452d-86fb-7f3867cffaf3",
+     "ref": "5537bc7c-ded3-452d-86fb-7f3867cffaf3"
+    }
+   ],
+   "merged_ids": [
+    "FC-148",
+    "CF-008"
    ]
   },
   {
@@ -3646,6 +6250,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5643675945"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5643675945",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-150"
    ]
   },
   {
@@ -3682,6 +6296,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5273506582"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5273506582",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-152"
    ]
   },
   {
@@ -3693,7 +6317,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2025-12-03",
    "deadline": null,
-   "start": null,
+   "start": "2026-08-01",
    "end": "2029-07-31",
    "extension_text": "",
    "extension_end": null,
@@ -3718,7 +6342,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5433893497"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5433893497",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05ed6c",
+     "ref": "ocds-h6vhtk-05ed6c"
+    }
+   ],
+   "merged_ids": [
+    "FC-154",
+    "FTS-040"
+   ],
+   "ocid": "ocds-h6vhtk-05ed6c"
   },
   {
    "id": "FC-155",
@@ -3729,7 +6370,7 @@
    "notice_type": "UK4 Tender",
    "published": "2026-11-20",
    "deadline": "2026-12-16",
-   "start": null,
+   "start": "2027-04-01",
    "end": "2030-03-31",
    "extension_text": "",
    "extension_end": null,
@@ -3754,7 +6395,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/6044604669"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6044604669",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c04f",
+     "ref": "ocds-h6vhtk-07c04f"
+    }
+   ],
+   "merged_ids": [
+    "FC-155",
+    "FTS-005"
+   ],
+   "ocid": "ocds-h6vhtk-07c04f"
   },
   {
    "id": "FC-156",
@@ -3790,6 +6448,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/6041472725"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6041472725",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-156"
    ]
   },
   {
@@ -3801,7 +6469,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-10-12",
    "deadline": null,
-   "start": null,
+   "start": "2027-03-01",
    "end": "2031-02-28",
    "extension_text": "",
    "extension_end": null,
@@ -3830,8 +6498,27 @@
    ],
    "merged_ids": [
     "FC-158",
-    "FC-157"
-   ]
+    "FC-157",
+    "FTS-010"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6028137644",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5937258696",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06dec3",
+     "ref": "ocds-h6vhtk-06dec3"
+    }
+   ],
+   "ocid": "ocds-h6vhtk-06dec3"
   },
   {
    "id": "FC-159",
@@ -3842,7 +6529,7 @@
    "notice_type": "UK2 Preliminary market engagement",
    "published": "2026-04-24",
    "deadline": null,
-   "start": null,
+   "start": "2027-05-01",
    "end": "2031-04-30",
    "extension_text": "",
    "extension_end": null,
@@ -3867,7 +6554,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5721656098"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5721656098",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-068abc",
+     "ref": "ocds-h6vhtk-068abc"
+    }
+   ],
+   "merged_ids": [
+    "FC-159",
+    "FTS-016"
+   ],
+   "ocid": "ocds-h6vhtk-068abc"
   },
   {
    "id": "FC-161",
@@ -3878,7 +6582,7 @@
    "notice_type": "UK1 Pipeline",
    "published": "2026-05-22",
    "deadline": null,
-   "start": null,
+   "start": "2027-04-01",
    "end": "2032-03-31",
    "extension_text": "",
    "extension_end": null,
@@ -3903,7 +6607,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5775104688"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5775104688",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-069f91",
+     "ref": "ocds-h6vhtk-069f91"
+    }
+   ],
+   "merged_ids": [
+    "FC-161",
+    "FTS-022"
+   ],
+   "ocid": "ocds-h6vhtk-069f91"
   },
   {
    "id": "FC-162",
@@ -3914,7 +6635,7 @@
    "notice_type": "UK1 Pipeline",
    "published": "2025-05-23",
    "deadline": null,
-   "start": null,
+   "start": "2027-01-27",
    "end": "2033-01-26",
    "extension_text": "",
    "extension_end": null,
@@ -3939,7 +6660,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5452373797"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5452373797",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-052134",
+     "ref": "ocds-h6vhtk-052134"
+    }
+   ],
+   "merged_ids": [
+    "FC-162",
+    "FTS-054"
+   ],
+   "ocid": "ocds-h6vhtk-052134"
   },
   {
    "id": "FC-163",
@@ -3950,7 +6688,7 @@
    "notice_type": "UK1 Pipeline",
    "published": "2026-04-20",
    "deadline": null,
-   "start": null,
+   "start": "2027-10-01",
    "end": "2034-09-30",
    "extension_text": "",
    "extension_end": null,
@@ -3975,7 +6713,24 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5712991800"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5712991800",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0685f8",
+     "ref": "ocds-h6vhtk-0685f8"
+    }
+   ],
+   "merged_ids": [
+    "FC-163",
+    "FTS-036"
+   ],
+   "ocid": "ocds-h6vhtk-0685f8"
   },
   {
    "id": "FC-164",
@@ -4011,6 +6766,16 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/5269250278"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5269250278",
+     "ref": ""
+    }
+   ],
+   "merged_ids": [
+    "FC-164"
    ]
   },
   {
@@ -4022,7 +6787,7 @@
    "notice_type": "UK4 Tender",
    "published": "2026-11-18",
    "deadline": "2026-12-16",
-   "start": null,
+   "start": "2027-04-01",
    "end": "2029-03-31",
    "extension_text": "",
    "extension_end": null,
@@ -4047,7 +6812,1386 @@
    "checked": "2026-11-30",
    "bip_urls": [
     "https://app.bipintelligence.com/ui/opportunities/notice/6043568457"
-   ]
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6043568457",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06d8c8",
+     "ref": "ocds-h6vhtk-06d8c8"
+    }
+   ],
+   "merged_ids": [
+    "FC-BE-29",
+    "FTS-029"
+   ],
+   "ocid": "ocds-h6vhtk-06d8c8"
+  },
+  {
+   "id": "FTS-006",
+   "title": "Rough Sleeping Assertive Outreach and Support Service",
+   "buyer": "Liverpool City Council",
+   "region": "LIV",
+   "kind": "engagement",
+   "notice_type": "UK3 Planned procurement",
+   "published": null,
+   "deadline": null,
+   "start": "2027-05-01",
+   "end": "2029-05-01",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Tender Publication Date (estimated)",
+   "next_date": "2026-11-13",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-078138",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-078138",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-078138",
+     "ref": "ocds-h6vhtk-078138"
+    }
+   ],
+   "merged_ids": [
+    "FTS-006"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-007",
+   "title": "COV - Housing Delivery",
+   "buyer": "Coventry City Council",
+   "region": "BIR",
+   "kind": "engagement",
+   "notice_type": "UK2 Preliminary market engagement",
+   "published": null,
+   "deadline": null,
+   "start": "2027-01-01",
+   "end": "2027-12-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Engagement Deadline Date",
+   "next_date": "2026-08-07",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06cdf1",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06cdf1",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06cdf1",
+     "ref": "ocds-h6vhtk-06cdf1"
+    }
+   ],
+   "merged_ids": [
+    "FTS-007"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-031",
+   "title": "WP4181 Contract for the delivery of Domestic Abuse Safe Accommodation with Intensive Housing Management/Support",
+   "buyer": "Walsall Council",
+   "region": "BIR",
+   "kind": "engagement",
+   "notice_type": "UK2 Preliminary market engagement",
+   "published": null,
+   "deadline": null,
+   "start": "2027-01-01",
+   "end": "2029-12-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 1050000,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": true,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Engagement Deadline Date",
+   "next_date": "2026-04-07",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-066960",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-066960",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-066960",
+     "ref": "ocds-h6vhtk-066960"
+    }
+   ],
+   "merged_ids": [
+    "FTS-031"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-032",
+   "title": "Provision of Off-the-Streets Direct Access Hostel Accommodation and Management",
+   "buyer": "Bath and North East Somerset Council",
+   "region": "BRS",
+   "kind": "engagement",
+   "notice_type": "UK2 Preliminary market engagement",
+   "published": null,
+   "deadline": null,
+   "start": "2027-04-01",
+   "end": "2031-04-01",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 2800000,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Pursue",
+   "reason": "Property-based accommodation route in a priority area, so Mack could bid for it or supply homes into it and Laurito homes could be leased to it.",
+   "mack_named": false,
+   "next_date_type": "Engagement Deadline Date",
+   "next_date": "2025-07-05",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-052a74",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-052a74",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-052a74",
+     "ref": "ocds-h6vhtk-052a74"
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0529b5",
+     "ref": "ocds-h6vhtk-0529b5"
+    }
+   ],
+   "merged_ids": [
+    "FTS-032",
+    "FTS-033"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-034",
+   "title": "Homeless Prevention and Accommodation Services",
+   "buyer": "Knowsley Council",
+   "region": "LIV",
+   "kind": "engagement",
+   "notice_type": "UK2 Preliminary market engagement",
+   "published": null,
+   "deadline": null,
+   "start": "2027-03-31",
+   "end": "2032-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Engagement Deadline Date",
+   "next_date": "2026-09-03",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06e918",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06e918",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06e918",
+     "ref": "ocds-h6vhtk-06e918"
+    }
+   ],
+   "merged_ids": [
+    "FTS-034"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-038",
+   "title": "Private Rented Offers and Support Service (PROS) Soft Market Engagement",
+   "buyer": "Rochdale Borough Council",
+   "region": "GM",
+   "kind": "engagement",
+   "notice_type": "UK2 Preliminary market engagement",
+   "published": null,
+   "deadline": null,
+   "start": "2027-03-31",
+   "end": "2030-03-30",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Pursue",
+   "reason": "Property-based accommodation route in a priority area, so Mack could bid for it or supply homes into it and Laurito homes could be leased to it.",
+   "mack_named": false,
+   "next_date_type": "Engagement Deadline Date",
+   "next_date": "2026-09-07",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06ea0e",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06ea0e",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06ea0e",
+     "ref": "ocds-h6vhtk-06ea0e"
+    }
+   ],
+   "merged_ids": [
+    "FTS-038"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-039",
+   "title": "Bridging Accommodation and Services Project",
+   "buyer": "Home Office",
+   "region": "National",
+   "kind": "engagement",
+   "notice_type": "UK2 Preliminary market engagement",
+   "published": null,
+   "deadline": null,
+   "start": "2026-06-08",
+   "end": "2031-06-08",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Asylum",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Engagement Deadline Date",
+   "next_date": "2025-08-15",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-055b2e",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-055b2e",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-055b2e",
+     "ref": "ocds-h6vhtk-055b2e"
+    }
+   ],
+   "merged_ids": [
+    "FTS-039"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-047",
+   "title": "Homelessness Prevention Pilot Service",
+   "buyer": "St Helens Council",
+   "region": "LIV",
+   "kind": "engagement",
+   "notice_type": "UK2 Preliminary market engagement",
+   "published": null,
+   "deadline": null,
+   "start": "2027-04-01",
+   "end": "2029-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 1500000,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Engagement Deadline Date",
+   "next_date": "2026-12-14",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-07c6da",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c6da",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c6da",
+     "ref": "ocds-h6vhtk-07c6da"
+    }
+   ],
+   "merged_ids": [
+    "FTS-047"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-048",
+   "title": "Homelessness Prevention Mediation Service",
+   "buyer": "Trafford Council",
+   "region": "GM",
+   "kind": "engagement",
+   "notice_type": "UK2 Preliminary market engagement",
+   "published": null,
+   "deadline": null,
+   "start": "2027-04-01",
+   "end": "2028-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Engagement Deadline Date",
+   "next_date": "2026-08-03",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06c83e",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06c83e",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06c83e",
+     "ref": "ocds-h6vhtk-06c83e"
+    }
+   ],
+   "merged_ids": [
+    "FTS-048"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-049",
+   "title": "Women's Homelessness Engagement Pathway",
+   "buyer": "Manchester City Council",
+   "region": "GM",
+   "kind": "engagement",
+   "notice_type": "UK2 Preliminary market engagement",
+   "published": null,
+   "deadline": null,
+   "start": "2027-04-01",
+   "end": "2029-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Engagement Deadline Date",
+   "next_date": "2026-09-21",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06f4fa",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06f4fa",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06f4fa",
+     "ref": "ocds-h6vhtk-06f4fa"
+    }
+   ],
+   "merged_ids": [
+    "FTS-049"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-053",
+   "title": "Short, medium and long term accommodation & support provision for 5 distinct cohorts of yp including 16-17 yo",
+   "buyer": "BIRMINGHAM CHILDREN'S TRUST COMMUNITY INTEREST COMPANY",
+   "region": "BIR",
+   "kind": "pipeline",
+   "notice_type": "UK1 Pipeline",
+   "published": null,
+   "deadline": null,
+   "start": "2027-04-01",
+   "end": "2031-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Tender or Transparency Notice Publication Date (estimated)",
+   "next_date": "2026-12-01",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06dede",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06dede",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06dede",
+     "ref": "ocds-h6vhtk-06dede"
+    }
+   ],
+   "merged_ids": [
+    "FTS-053"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-057",
+   "title": "Immigration Appeals Reports 2027",
+   "buyer": "Ministry of Justice",
+   "region": "National",
+   "kind": "pipeline",
+   "notice_type": "UK1 Pipeline",
+   "published": null,
+   "deadline": null,
+   "start": "2027-01-01",
+   "end": "2029-12-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 252000,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Asylum",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Tender or Transparency Notice Publication Date (estimated)",
+   "next_date": "2026-10-26",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-07857d",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07857d",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07857d",
+     "ref": "ocds-h6vhtk-07857d"
+    }
+   ],
+   "merged_ids": [
+    "FTS-057"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-064",
+   "title": "Refugee Integration Light Touch Framework Agreement",
+   "buyer": "Birmingham City Council",
+   "region": "BIR",
+   "kind": "pipeline",
+   "notice_type": "UK1 Pipeline",
+   "published": null,
+   "deadline": null,
+   "start": "2027-04-01",
+   "end": "2037-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 12000000,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": true,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Refugee",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Tender or Transparency Notice Publication Date (estimated)",
+   "next_date": "2026-10-01",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-069fbb",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-069fbb",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-069fbb",
+     "ref": "ocds-h6vhtk-069fbb"
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-069f8f",
+     "ref": "ocds-h6vhtk-069f8f"
+    }
+   ],
+   "merged_ids": [
+    "FTS-064",
+    "FTS-065"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-066",
+   "title": "Car Lease Salary Sacrifice Scheme",
+   "buyer": "Liverpool City Council",
+   "region": "LIV",
+   "kind": "engagement",
+   "notice_type": "UK2 Preliminary market engagement",
+   "published": null,
+   "deadline": null,
+   "start": "2027-06-01",
+   "end": "2030-05-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 1440000,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Other",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Engagement Deadline Date",
+   "next_date": "2026-07-17",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06b800",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06b800",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06b800",
+     "ref": "ocds-h6vhtk-06b800"
+    }
+   ],
+   "merged_ids": [
+    "FTS-066"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-067",
+   "title": "Home Electronics & Staff Benefit Scheme",
+   "buyer": "Liverpool City Council",
+   "region": "LIV",
+   "kind": "engagement",
+   "notice_type": "UK2 Preliminary market engagement",
+   "published": null,
+   "deadline": null,
+   "start": "2026-09-01",
+   "end": "2028-08-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 780000,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Other",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Engagement Deadline Date",
+   "next_date": "2026-07-21",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06bada",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06bada",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06bada",
+     "ref": "ocds-h6vhtk-06bada"
+    }
+   ],
+   "merged_ids": [
+    "FTS-067"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-068",
+   "title": "Commercial Opportunities Program MW",
+   "buyer": "Wolverhampton City Council",
+   "region": "BIR",
+   "kind": "engagement",
+   "notice_type": "UK2 Preliminary market engagement",
+   "published": null,
+   "deadline": null,
+   "start": "2026-10-01",
+   "end": "2027-09-30",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Other",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Engagement Deadline Date",
+   "next_date": "2026-03-09",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06123c",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06123c",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06123c",
+     "ref": "ocds-h6vhtk-06123c"
+    }
+   ],
+   "merged_ids": [
+    "FTS-068"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-084",
+   "title": "Accommodation and Support Post 18 Care Leavers",
+   "buyer": "Cheshire West and Chester Council",
+   "region": "CHS",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2025-09-03",
+   "deadline": null,
+   "start": "2025-10-01",
+   "end": "2027-12-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 576047.81,
+   "value_basis": "Contract value on Find a Tender",
+   "framework": false,
+   "suppliers": [
+    "Bedspace"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-067478",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067478",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067478",
+     "ref": "ocds-h6vhtk-067478"
+    }
+   ],
+   "merged_ids": [
+    "FTS-084"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-088",
+   "title": "Safe Accommodation for victims and survivors of domestic abuse",
+   "buyer": "Liverpool City Council",
+   "region": "LIV",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2025-09-01",
+   "deadline": null,
+   "start": "2025-09-01",
+   "end": "2028-08-30",
+   "extension_text": "3 contracts or lots end 2028-08-30, 2028-08-30, 2028-08-30",
+   "extension_end": null,
+   "value_gbp": 1000000,
+   "value_basis": "Contract value on Find a Tender (sum of lots)",
+   "framework": false,
+   "suppliers": [
+    "Liverpool YMCA"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-050302",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-050302",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-050302",
+     "ref": "ocds-h6vhtk-050302"
+    }
+   ],
+   "merged_ids": [
+    "FTS-088"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-090",
+   "title": "Therapeutic Support Services for Child Victims of Domestic Abuse Residing in Safe Accommodation",
+   "buyer": "Dudley Metropolitan Borough Council",
+   "region": "BIR",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2026-02-19",
+   "deadline": null,
+   "start": "2026-04-01",
+   "end": "2027-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 47936,
+   "value_basis": "Contract value on Find a Tender",
+   "framework": false,
+   "suppliers": [
+    "Barnardo's"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06678d",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06678d",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06678d",
+     "ref": "ocds-h6vhtk-06678d"
+    }
+   ],
+   "merged_ids": [
+    "FTS-090"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-091",
+   "title": "DOMESTIC VIOLENCE AND ABUSE REFUGE INCLUDING ENHANCED SUPPORT FOR DVA AND CHILDREN",
+   "buyer": "Bath & North East Somerset Council",
+   "region": "BRS",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2025-06-12",
+   "deadline": null,
+   "start": "2025-07-01",
+   "end": "2027-07-30",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 425444.04,
+   "value_basis": "Contract value on Find a Tender",
+   "framework": false,
+   "suppliers": [
+    "JULIAN HOUSE"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-0553d9",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0553d9",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0553d9",
+     "ref": "ocds-h6vhtk-0553d9"
+    }
+   ],
+   "merged_ids": [
+    "FTS-091"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-094",
+   "title": "UK7 - Contract Details Notice - WY (Leeds) - WYCCP - Resettlement Worker",
+   "buyer": "Ministry of Justice",
+   "region": "National",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2026-08-21",
+   "deadline": null,
+   "start": "2026-09-01",
+   "end": "2027-02-28",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 17135,
+   "value_basis": "Contract value on Find a Tender",
+   "framework": false,
+   "suppliers": [
+    "The West Yorkshire Community Chaplaincy Project (WYCCP)"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Justice",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06f311",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06f311",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06f311",
+     "ref": "ocds-h6vhtk-06f311"
+    }
+   ],
+   "merged_ids": [
+    "FTS-094"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-095",
+   "title": "UK7 - Contract Details Notice - WM - Contract - Ingeus GOALS - 26/27",
+   "buyer": "Ministry of Justice",
+   "region": "National",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2026-11-02",
+   "deadline": null,
+   "start": "2026-11-02",
+   "end": "2027-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 49999,
+   "value_basis": "Contract value on Find a Tender",
+   "framework": false,
+   "suppliers": [
+    "INGEUS UK LIMITED"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Justice",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-07b6f6",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07b6f6",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07b6f6",
+     "ref": "ocds-h6vhtk-07b6f6"
+    }
+   ],
+   "merged_ids": [
+    "FTS-095"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-102",
+   "title": "Homelessness Prevention Pathway Services - Henrietta Street",
+   "buyer": "Bath & North East Somerset Council",
+   "region": "BRS",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2026-09-29",
+   "deadline": null,
+   "start": "2026-10-01",
+   "end": "2028-06-01",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 110152.77,
+   "value_basis": "Contract value on Find a Tender",
+   "framework": false,
+   "suppliers": [
+    "The Alongside Charity"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-0788b2",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0788b2",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0788b2",
+     "ref": "ocds-h6vhtk-0788b2"
+    }
+   ],
+   "merged_ids": [
+    "FTS-102"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-103",
+   "title": "W5277 Contract for Mental Health Homelessness Support",
+   "buyer": "Walsall Council",
+   "region": "BIR",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2026-10-23",
+   "deadline": null,
+   "start": "2026-10-23",
+   "end": "2027-10-22",
+   "extension_text": "2 contracts or lots end 2027-10-22, 2027-10-22",
+   "extension_end": null,
+   "value_gbp": 100800,
+   "value_basis": "Contract value on Find a Tender (sum of lots)",
+   "framework": false,
+   "suppliers": [
+    "RESTORATION THERAPY LTD"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-07b2ae",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07b2ae",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07b2ae",
+     "ref": "ocds-h6vhtk-07b2ae"
+    }
+   ],
+   "merged_ids": [
+    "FTS-103"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-104",
+   "title": "CONTRACT FOR GLOUCESTERSHIRE ROUGH SLEEPER NEEDS ASSESSMENT",
+   "buyer": "Gloucester City Council; Cheltenham Borough Council; Cotswold District Council; Forest of Dean District Council; Stroud District Council; Tewkesbury Borough Council; Gloucestershire County Council; The Police and Crime Commissioner for Gloucestershire",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2026-03-06",
+   "deadline": null,
+   "start": "2026-03-06",
+   "end": "2027-03-05",
+   "extension_text": "2 contracts or lots end 2027-03-05, 2027-03-05",
+   "extension_end": null,
+   "value_gbp": 58000,
+   "value_basis": "Contract value on Find a Tender (sum of lots)",
+   "framework": false,
+   "suppliers": [
+    "HOMELESS LINK"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-05f8cc",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05f8cc",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05f8cc",
+     "ref": "ocds-h6vhtk-05f8cc"
+    }
+   ],
+   "merged_ids": [
+    "FTS-104"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-106",
+   "title": "GMCA1983 Safe Transitions - Refugee Lodging Scheme",
+   "buyer": "Greater Manchester Combined Authority",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2026-09-14",
+   "deadline": null,
+   "start": "2026-09-14",
+   "end": "2027-03-31",
+   "extension_text": "2 contracts or lots end 2027-03-31, 2027-03-31",
+   "extension_end": null,
+   "value_gbp": 562546.14,
+   "value_basis": "Contract value on Find a Tender (sum of lots)",
+   "framework": false,
+   "suppliers": [
+    "GREATER TOGETHER MANCHESTER"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Refugee",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Pursue",
+   "reason": "Property-based accommodation route in a priority area, so Mack could bid for it or supply homes into it and Laurito homes could be leased to it.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06a243",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06a243",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06a243",
+     "ref": "ocds-h6vhtk-06a243"
+    }
+   ],
+   "merged_ids": [
+    "FTS-106"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-107",
+   "title": "Supported Lodgings for Homeless 16-21 year olds",
+   "buyer": "Wirral Council",
+   "region": "LIV",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2026-03-19",
+   "deadline": null,
+   "start": "2026-04-01",
+   "end": "2026-12-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 145640.52,
+   "value_basis": "Contract value on Find a Tender",
+   "framework": false,
+   "suppliers": [
+    "LOCAL SOLUTIONS"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06e448",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06e448",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06e448",
+     "ref": "ocds-h6vhtk-06e448"
+    }
+   ],
+   "merged_ids": [
+    "FTS-107"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-111",
+   "title": "Refugee Welcome Programme -Work & Skills: Employment Support",
+   "buyer": "Greater Manchester Combined Authority",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2026-02-26",
+   "deadline": null,
+   "start": "2026-02-27",
+   "end": "2028-02-26",
+   "extension_text": "2 contracts or lots end 2028-02-26, 2028-02-26",
+   "extension_end": null,
+   "value_gbp": 392906,
+   "value_basis": "Contract value on Find a Tender (sum of lots)",
+   "framework": false,
+   "suppliers": [
+    "BREAKING BARRIERS"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Asylum",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-05d3b0",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05d3b0",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-05d3b0",
+     "ref": "ocds-h6vhtk-05d3b0"
+    }
+   ],
+   "merged_ids": [
+    "FTS-111"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-113",
+   "title": "Waiver - BSMHT - Midlands Arts Centre Trading Ltd - Systemic Training Programme",
+   "buyer": "Birmingham & Solihull Mental Health Foundation Trust",
+   "region": "BIR",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2025-11-17",
+   "deadline": null,
+   "start": "2025-12-23",
+   "end": "2026-12-22",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 30000,
+   "value_basis": "Contract value on Find a Tender",
+   "framework": false,
+   "suppliers": [
+    "Midlands Arts Centre Trading Ltd"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Other",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-0649cb",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0649cb",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0649cb",
+     "ref": "ocds-h6vhtk-0649cb"
+    }
+   ],
+   "merged_ids": [
+    "FTS-113"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-114",
+   "title": "Waiver - BSMHT - Community Health Partnerships Limited - Citywide CHP rooms hire/lease",
+   "buyer": "Birmingham & Solihull Mental Health Foundation Trust",
+   "region": "BIR",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2025-12-17",
+   "deadline": null,
+   "start": "2025-12-23",
+   "end": "2026-12-22",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 45600,
+   "value_basis": "Contract value on Find a Tender",
+   "framework": false,
+   "suppliers": [
+    "Community Health Partnerships Limited"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Other",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-0649c4",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0649c4",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0649c4",
+     "ref": "ocds-h6vhtk-0649c4"
+    }
+   ],
+   "merged_ids": [
+    "FTS-114"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
   }
  ]
 }
