@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-30",
- "source": "BiP Intelligence (licensed), Find a Tender, Contracts Finder and council contracts registers (public), read 30 Nov 2026. Rows found in more than one source are merged and list every link.",
+ "source": "BiP Intelligence (existing linked records), Find a Tender, Contracts Finder, Public Contracts Scotland and council records. Cross-posted notices are grouped with their source links.",
  "items": [
   {
    "id": "CF-001",
@@ -2733,19 +2733,19 @@
    "deadline": null,
    "start": "2027-04-01",
    "end": "2030-03-31",
-   "extension_text": "",
-   "extension_end": null,
+   "extension_text": "Possible extension to 31 Mar 2032.",
+   "extension_end": "2032-03-31",
    "value_gbp": 1600000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "value_basis": "Find a Tender published estimate excluding VAT, not landlord rent.",
    "framework": false,
    "suppliers": [],
    "supplier_count": 0,
    "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
+   "homes_or_units": 60,
+   "lease_or_term_text": "Indicative service: 3 years, potentially 5 with extension. Individual landlord leases are not published.",
    "self_contained": null,
    "relevance": "Pursue",
-   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes.",
+   "reason": "Early engagement, not a tender. Council is testing a model of up to 60 two-, three- and four-bedroom homes, with leasing, management and support. RFI responses due 10 Dec 2026.",
    "mack_named": false,
    "links": {
     "bip_record": "BE-22",
@@ -2877,11 +2877,11 @@
    "suppliers": [],
    "supplier_count": 0,
    "accom_type": "Temporary accommodation",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
+   "homes_or_units": 250,
+   "lease_or_term_text": "Council is seeking secured access for more than 10 years. Individual lease terms are not published.",
    "self_contained": true,
    "relevance": "Pursue",
-   "reason": "Early notice of a property-based procurement in a priority area; Mack can prepare and Laurito can line up homes.",
+   "reason": "Early engagement, not a tender. Bristol is testing how it can secure around 250 self-contained family homes for more than 10 years.",
    "mack_named": false,
    "links": {
     "bip_record": "BE-21",
@@ -6733,52 +6733,6 @@
    "ocid": "ocds-h6vhtk-0685f8"
   },
   {
-   "id": "FC-164",
-   "title": "Furniture Removal, Storage, Design and Move Management",
-   "buyer": "City Of Edinburgh Council",
-   "region": "EDI",
-   "kind": "engagement",
-   "notice_type": "UK2 Preliminary market engagement",
-   "published": "2025-08-29",
-   "deadline": null,
-   "start": null,
-   "end": null,
-   "extension_text": "",
-   "extension_end": null,
-   "value_gbp": 4000000,
-   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
-   "framework": true,
-   "suppliers": [],
-   "supplier_count": 0,
-   "accom_type": "Other",
-   "homes_or_units": null,
-   "lease_or_term_text": "",
-   "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Property route, but outside the three priority areas.",
-   "mack_named": false,
-   "links": {
-    "bip_record": null,
-    "framework_item": null
-   },
-   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5269250278",
-   "fts": "",
-   "checked": "2026-11-30",
-   "bip_urls": [
-    "https://app.bipintelligence.com/ui/opportunities/notice/5269250278"
-   ],
-   "sources": [
-    {
-     "name": "BiP",
-     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5269250278",
-     "ref": ""
-    }
-   ],
-   "merged_ids": [
-    "FC-164"
-   ]
-  },
-  {
    "id": "FC-BE-29",
    "title": "Bristol Respite Rooms",
    "buyer": "Bristol City Council",
@@ -8192,6 +8146,188 @@
    ],
    "bip_urls": [],
    "bip_url": ""
+  },
+  {
+   "buyer": "The City of Edinburgh Council",
+   "published": "2026-11-12",
+   "deadline": "2026-12-14",
+   "start": "2027-04-01",
+   "end": null,
+   "extension_text": "Council options of 2 years and 12 months, per section II.2.14 of the notice.",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Supported accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "Three-year initial service term from 1 Apr 2027. Not a landlord lease term.",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "mack_named": false,
+   "bip_url": "",
+   "bip_urls": [],
+   "merged_ids": [
+    "PCS-CT1875"
+   ],
+   "checked": "2026-11-30",
+   "id": "PCS-CT1875",
+   "title": "Year-round Welcome Centre",
+   "region": "EDI",
+   "kind": "tender",
+   "notice_type": "F21 Contract notice",
+   "reason": "Open tender to replace the current rough-sleeping welcome centre. It bundles short-stay accommodation and support under one operator. No stand-alone property supply route verified. Bids due 14 Dec 2026 at noon.",
+   "sources": [
+    {
+     "name": "Public Contracts Scotland",
+     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568711",
+     "ref": "NOV568711"
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/Notice/107683-2026",
+     "ref": "107683-2026"
+    }
+   ],
+   "ocid": "ocds-h6vhtk-06db94",
+   "buyer_ref": "CT1875"
+  },
+  {
+   "buyer": "South Lanarkshire Council",
+   "published": "2026-11-23",
+   "deadline": "2027-01-11",
+   "start": null,
+   "end": null,
+   "extension_text": "Council may extend by 3 years, then 2 more, subject to performance, standing and funding.",
+   "extension_end": null,
+   "value_gbp": 23195836.12,
+   "value_basis": "Estimated total contract value excluding VAT (Find a Tender), not landlord rent.",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "60-month initial services contract, not a landlord lease term.",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "mack_named": false,
+   "bip_url": "",
+   "bip_urls": [],
+   "merged_ids": [
+    "PCS-SLC-145"
+   ],
+   "checked": "2026-11-30",
+   "id": "PCS-SLC-145",
+   "title": "Provision of Homelessness Services in South Lanarkshire",
+   "region": "GLA",
+   "kind": "tender",
+   "notice_type": "F02 Contract notice",
+   "reason": "Open tender covering emergency and supported accommodation, plus outreach. Both accommodation services require 24/7 staffing. Monitor as an operator-led opportunity rather than a direct landlord bid. Bids due 11 Jan 2027 at noon.",
+   "sources": [
+    {
+     "name": "Public Contracts Scotland",
+     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569386",
+     "ref": "NOV569386"
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/Notice/110637-2026",
+     "ref": "110637-2026"
+    }
+   ],
+   "ocid": "ocds-h6vhtk-07c169",
+   "buyer_ref": "SLC/HT/24/145"
+  },
+  {
+   "buyer": "The City of Edinburgh Council",
+   "published": null,
+   "deadline": null,
+   "start": null,
+   "end": "2027-03-14",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 642400,
+   "value_basis": "Contract value in council delivery plan, not landlord rent.",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "mack_named": false,
+   "bip_url": "",
+   "bip_urls": [],
+   "merged_ids": [
+    "EDI-CT0627-244"
+   ],
+   "checked": "2026-11-30",
+   "id": "EDI-CT0627-244",
+   "title": "Temporary accommodation call-off CT0627-244",
+   "region": "EDI",
+   "kind": "expiry",
+   "notice_type": "Council procurement delivery plan: existing call-off",
+   "reason": "The council lists this call-off as ending 14 Mar 2027, including extensions. This is an expiry signal; no replacement tender is verified. It is not the expiry of the whole Flexible Purchasing System.",
+   "sources": [
+    {
+     "name": "Council pipeline",
+     "url": "https://democracy.edinburgh.gov.uk/documents/s103735/8.8%20Procurement%20Delivery%20Plan.pdf",
+     "ref": "CT0627-244"
+    }
+   ],
+   "buyer_ref": "CT0627-244"
+  },
+  {
+   "buyer": "The City of Edinburgh Council",
+   "published": null,
+   "deadline": null,
+   "start": null,
+   "end": "2028-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": true,
+   "relevance": "Monitor",
+   "mack_named": false,
+   "bip_url": "",
+   "bip_urls": [],
+   "merged_ids": [
+    "EDI-CT0627-275"
+   ],
+   "checked": "2026-11-30",
+   "id": "EDI-CT0627-275",
+   "title": "Private rented temporary accommodation call-off CT0627-275",
+   "region": "EDI",
+   "kind": "expiry",
+   "notice_type": "Council procurement delivery plan: existing call-off",
+   "reason": "The council delivery plan lists 31 Mar 2028 including extensions; an annual report award entry under the same reference shows 31 Mar 2027. The notices identify a self-contained private-rented route, but confirm the supplier-level dates before acting. This is not a replacement tender.",
+   "sources": [
+    {
+     "name": "Public Contracts Scotland",
+     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=MAY529592",
+     "ref": "MAY529592"
+    },
+    {
+     "name": "Council pipeline",
+     "url": "https://democracy.edinburgh.gov.uk/documents/s103735/8.8%20Procurement%20Delivery%20Plan.pdf",
+     "ref": "CT0627-275"
+    },
+    {
+     "name": "Council register",
+     "url": "https://www.edinburgh.gov.uk/downloads/file/41556/procurement-annual-report-2026",
+     "ref": "CT0627-275"
+    }
+   ],
+   "buyer_ref": "CT0627-275"
   }
  ]
 }
