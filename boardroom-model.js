@@ -225,7 +225,7 @@
       : 'Deals executed: ' + (deals == null ? 'not yet recorded' : deals) + '. Properties held: ' + (held == null ? 'not yet recorded' : held) + '.';
     const verdict = !omrKnown
       ? 'Open market rent is not in the ONS file for this area. ' + positionLine
-      : (allBelow ? 'LHA is below the September 2026 ONS rent on every comparable bed size.' : 'The LHA gap is not the same sign on every bed size.') + ' ' + positionLine;
+      : (allBelow ? 'LHA is below the ' + (ons && ons.month ? ons.month : 'latest') + ' ONS rent on every comparable bed size.' : 'The LHA gap is not the same sign on every bed size.') + ' ' + positionLine;
     return {
       today,
       region: {id: region.id, label: region.label, reference: reference ? reference.name : ''},
