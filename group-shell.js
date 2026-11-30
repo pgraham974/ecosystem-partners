@@ -14,7 +14,7 @@
 
   function asset(name) {
     const url = new URL(name, location.href);
-    url.searchParams.set('v', 'board-20261201d');
+    url.searchParams.set('v', 'board-20261201e');
     return url.href;
   }
   async function loadJson(name) {
@@ -163,7 +163,7 @@
       const buttons = [['analysis/regions', 'Evidence', evidenceOn], ['records/frameworks', 'Framework records', false], ['records/opportunities', 'Opportunity records', false], ['records/workbook', 'Workbook', false]];
       sub.innerHTML = '<button type="button" class="subb" data-gh-go="board">Back to the boardroom</button>' + buttons.map(([hash, label, on]) => '<button type="button" class="subb' + (on ? ' on' : '') + '" data-gh-go="' + hash + '">' + label + '</button>').join('');
     } else if (top === 'records') {
-      const buttons = [['records/position', 'Position', state.section === 'position'], ['records/frameworks', 'Frameworks', state.section === 'frameworks'], ['records/opportunities', 'Opportunities', state.section === 'opportunities'], ['records/workbook', 'Workbook', state.section === 'workbook'], ['records/counterparties', 'Counterparties', state.section === 'counterparties']];
+      const buttons = [['records/position', 'Position', state.section === 'position'], ['records/assets', 'Assets', state.section === 'assets'], ['records/frameworks', 'Frameworks', state.section === 'frameworks'], ['records/opportunities', 'Opportunities', state.section === 'opportunities'], ['records/workbook', 'Workbook', state.section === 'workbook'], ['records/counterparties', 'Counterparties', state.section === 'counterparties']];
       sub.innerHTML = '<button type="button" class="subb" data-gh-go="board">Back to the boardroom</button>' + buttons.map(([hash, label, on]) => '<button type="button" class="subb' + (on ? ' on' : '') + '" data-gh-go="' + hash + '">' + label + '</button>').join('');
     } else if (top === 'partners') {
       const buttons = [['partners/demand', 'Demand', state.partnersView === 'demand'], ['partners/share', 'Market share', state.partnersView !== 'demand']];
@@ -828,7 +828,7 @@
       if (state.mode === 'analysis') renderAnalysis();
       if (state.mode === 'partners') renderPartners();
       if (state.mode === 'mack') renderMack();
-      if (state.mode === 'records') renderRecords();
+      if (state.mode === 'records' && state.section !== 'assets') renderRecords();
       if (state.mode === 'market' && window.MarketScreen) MarketScreen.render();
     } catch (error) {}
   }
@@ -1322,7 +1322,7 @@
   shareView.innerHTML = '<main id="share-body"></main>';
   document.body.append(boardView, triageView, recordsView, mackView, analysisView, checklistView, shareView);
   document.addEventListener('keydown', (event) => {
-    if (event.key !== 'Escape') return;
+    if (event.key !== 'Escape' || document.querySelector('#as-dialog[open]')) return;
     if (state.watchOpen) { state.watchOpen = ''; if (state.mode === 'triage') renderTriage(); }
     else if (state.sharePick || state.shareGroup) { state.sharePick = ''; state.shareGroup = ''; if (state.mode === 'partners') renderPartners(); }
   });
