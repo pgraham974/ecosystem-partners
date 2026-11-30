@@ -1,19 +1,71 @@
 {
-  "updated": "2026-11-10",
+  "updated": "2026-11-30",
   "file": "analysis-evidence.json",
   "datasets": [
-    {"file": "partners.json", "label": "Accounts screen", "updated": "2026-10-15", "also": "Research reviewed 2026-10-19"},
-    {"file": "rp_charities.json", "label": "Registered provider and charity research", "updated": "2026-10-19"},
-    {"file": "operators.json", "label": "Operator file", "updated": "2026-10-14"},
-    {"file": "frameworks.json", "label": "Framework records", "updated": "2026-10-15"},
-    {"file": "sheets_public.json", "label": "Workbook import", "updated": "2026-10-20", "also": "v4 build 2026-11-03"},
-    {"file": "v4-enrich.json", "label": "v4 opportunity extract", "updated": "2026-11-03"},
-    {"file": "market-lha.json", "label": "LHA rate file", "updated": "2026-11-03", "also": "DWP publication updated 2026-04-08. Eight England rows rechecked 2026-11-10."},
-    {"file": "mack-living.json", "label": "Mack Living route file", "updated": "2026-11-03"},
-    {"file": "mack-monday.json", "label": "Monday meeting file", "updated": "2026-11-10"},
-    {"file": "scoring-weights.json", "label": "Score weights", "updated": "2026-11-10"},
-    {"file": "competitors.json", "label": "Competitors", "updated": "2026-11-10", "also": "Recovered from the Mack pipeline file and checked against v4 built 2026-11-03"},
-    {"file": "analysis-evidence.json", "label": "Analysis evidence", "updated": "2026-11-10"}
+    {
+      "file": "partners.json",
+      "label": "Accounts screen",
+      "updated": "2026-10-15",
+      "also": "Research reviewed 2026-10-19"
+    },
+    {
+      "file": "rp_charities.json",
+      "label": "Registered provider and charity research",
+      "updated": "2026-10-19"
+    },
+    {
+      "file": "operators.json",
+      "label": "Operator file",
+      "updated": "2026-10-14"
+    },
+    {
+      "file": "frameworks.json",
+      "label": "Framework records",
+      "updated": "2026-11-30"
+    },
+    {
+      "file": "sheets_public.json",
+      "label": "Workbook import",
+      "updated": "2026-10-20",
+      "also": "v4 build 2026-11-03"
+    },
+    {
+      "file": "v4-enrich.json",
+      "label": "v4 opportunity extract",
+      "updated": "2026-11-03"
+    },
+    {
+      "file": "market-lha.json",
+      "label": "LHA rate file",
+      "updated": "2026-11-03",
+      "also": "DWP publication updated 2026-04-08. Eight England rows rechecked 2026-11-10."
+    },
+    {
+      "file": "mack-living.json",
+      "label": "Mack Living route file",
+      "updated": "2026-11-03"
+    },
+    {
+      "file": "mack-monday.json",
+      "label": "Monday meeting file",
+      "updated": "2026-11-10"
+    },
+    {
+      "file": "scoring-weights.json",
+      "label": "Score weights",
+      "updated": "2026-11-10"
+    },
+    {
+      "file": "competitors.json",
+      "label": "Competitors",
+      "updated": "2026-11-10",
+      "also": "Recovered from the Mack pipeline file and checked against v4 built 2026-11-03"
+    },
+    {
+      "file": "analysis-evidence.json",
+      "label": "Analysis evidence",
+      "updated": "2026-11-30"
+    }
   ],
   "lha": {
     "period": "2026/27",
@@ -54,14 +106,78 @@
       "observedAt": "2026-11-03",
       "note": "These figures sit in the tenant-introduction section. They are not evidenced headlease rents, not a guaranteed rent and not a management fee."
     },
-    {"regionId": "GM", "topic": "Guaranteed rent", "value": "to be supplied", "sourceTitle": "", "sourceUrl": "", "observedAt": "", "note": "No public amount is recorded for a Greater Manchester guaranteed rent."},
-    {"regionId": "GM", "topic": "Management fee", "value": "to be supplied", "sourceTitle": "", "sourceUrl": "", "observedAt": "", "note": "No public management fee is recorded for Greater Manchester."},
-    {"regionId": "BRS", "topic": "Guaranteed rent", "value": "to be supplied", "sourceTitle": "", "sourceUrl": "", "observedAt": "", "note": "The Bristol council rent table above is not a guaranteed rent."},
-    {"regionId": "BRS", "topic": "Management fee", "value": "to be supplied", "sourceTitle": "", "sourceUrl": "", "observedAt": "", "note": "No public management fee is recorded for Bristol."},
-    {"regionId": "GLOS", "topic": "Guaranteed rent", "value": "to be supplied", "sourceTitle": "", "sourceUrl": "", "observedAt": "", "note": "No public amount is recorded for Gloucestershire."},
-    {"regionId": "GLOS", "topic": "Management fee", "value": "to be supplied", "sourceTitle": "", "sourceUrl": "", "observedAt": "", "note": "No public management fee is recorded for Gloucestershire."},
-    {"regionId": "EDI", "topic": "Guaranteed rent", "value": "to be supplied", "sourceTitle": "", "sourceUrl": "", "observedAt": "", "note": "No public amount is recorded for Edinburgh."},
-    {"regionId": "EDI", "topic": "Management fee", "value": "to be supplied", "sourceTitle": "", "sourceUrl": "", "observedAt": "", "note": "No public management fee is recorded for Edinburgh."}
+    {
+      "regionId": "GM",
+      "topic": "Guaranteed rent",
+      "value": "to be supplied",
+      "sourceTitle": "",
+      "sourceUrl": "",
+      "observedAt": "",
+      "note": "No public amount is recorded for a Greater Manchester guaranteed rent."
+    },
+    {
+      "regionId": "GM",
+      "topic": "Management fee",
+      "value": "to be supplied",
+      "sourceTitle": "",
+      "sourceUrl": "",
+      "observedAt": "",
+      "note": "No public management fee is recorded for Greater Manchester."
+    },
+    {
+      "regionId": "BRS",
+      "topic": "Guaranteed rent",
+      "value": "to be supplied",
+      "sourceTitle": "",
+      "sourceUrl": "",
+      "observedAt": "",
+      "note": "The Bristol council rent table above is not a guaranteed rent."
+    },
+    {
+      "regionId": "BRS",
+      "topic": "Management fee",
+      "value": "to be supplied",
+      "sourceTitle": "",
+      "sourceUrl": "",
+      "observedAt": "",
+      "note": "No public management fee is recorded for Bristol."
+    },
+    {
+      "regionId": "GLOS",
+      "topic": "Guaranteed rent",
+      "value": "to be supplied",
+      "sourceTitle": "",
+      "sourceUrl": "",
+      "observedAt": "",
+      "note": "No public amount is recorded for Gloucestershire."
+    },
+    {
+      "regionId": "GLOS",
+      "topic": "Management fee",
+      "value": "to be supplied",
+      "sourceTitle": "",
+      "sourceUrl": "",
+      "observedAt": "",
+      "note": "No public management fee is recorded for Gloucestershire."
+    },
+    {
+      "regionId": "EDI",
+      "topic": "Guaranteed rent",
+      "value": "to be supplied",
+      "sourceTitle": "",
+      "sourceUrl": "",
+      "observedAt": "",
+      "note": "No public amount is recorded for Edinburgh."
+    },
+    {
+      "regionId": "EDI",
+      "topic": "Management fee",
+      "value": "to be supplied",
+      "sourceTitle": "",
+      "sourceUrl": "",
+      "observedAt": "",
+      "note": "No public management fee is recorded for Edinburgh."
+    }
   ],
   "manchesterCas": {
     "id": "manchester-cas",
@@ -82,8 +198,8 @@
   "bip": {
     "name": "BiP Intelligence",
     "built": "2026-11-03",
-    "refreshChecked": "2026-11-03",
-    "source": "Licensed BiP Intelligence awards, notices and spend already carried in v4-enrich.json. The 3 November 2026 refresh overlay is build/bip_refresh.json.",
+    "refreshChecked": "2026-11-30",
+    "source": "Licensed BiP Intelligence awards, notices and spend carried in v4-enrich.json. Award and notice records were re-checked in the BiP web app on 30 November 2026, with the overlay in build/bip_refresh.json. Spend samples are from August 2026.",
     "where": "Framework records show the BiP award, notice and spend tables. The workbook holds the same evidence rows. This page only links to that existing view.",
     "view": "analysis/frameworks"
   }

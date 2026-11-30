@@ -5113,7 +5113,7 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/award/6030619061",
    "fts": "097997-2026",
    "published": "2026-10-16",
-   "checked": "2026-11-03",
+   "checked": "2026-11-30",
    "status": "Verified (live)",
    "use": "New row MJ-001; notes on Mears, Nacro, Centennial, Serco",
    "facts": [
@@ -5237,8 +5237,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/5983363476",
    "fts": "083244-2026",
    "published": "2026-09-02",
-   "checked": "2026-11-03",
-   "status": "Verified (live, engagement closed)",
+   "checked": "2026-11-30",
+   "status": "Verified (live, engagement closed; no tender notice on BiP at 30 Nov 2026)",
    "use": "New row GM-046",
    "facts": [
     "F-050"
@@ -5263,7 +5263,7 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/5425717621",
    "fts": "077872-2025",
    "published": "2025-11-27",
-   "checked": "2026-11-03",
+   "checked": "2026-11-30",
    "status": "Historical (superseded by BE-02)",
    "use": "Unit and cost requirements for GM-046",
    "facts": [
@@ -5289,7 +5289,7 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/award/5673675770",
    "fts": "029379-2026",
    "published": "2026-03-31",
-   "checked": "2026-11-03",
+   "checked": "2026-11-30",
    "status": "Verified (live)",
    "use": "Dates confirmed; entity IDs for Depaul, Contact, SSG",
    "facts": [
@@ -5326,7 +5326,7 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/award/5510256709",
    "fts": "005320-2026",
    "published": "2026-01-21",
-   "checked": "2026-11-03",
+   "checked": "2026-11-30",
    "status": "Verified (live)",
    "use": "Confirms F-020",
    "facts": [
@@ -5362,9 +5362,9 @@
    "deadline": null,
    "region": "UKD33",
    "url": "https://app.bipintelligence.com/ui/opportunities/award/5975122032",
-   "fts": null,
+   "fts": "082174-2026",
    "published": "2026-10-01",
-   "checked": "2026-11-03",
+   "checked": "2026-11-30",
    "status": "Verified (live)",
    "use": "Confirms GM-015 contract and type",
    "facts": [
@@ -5391,7 +5391,7 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/award/5828451523",
    "fts": "030770-2026",
    "published": "2026-06-14",
-   "checked": "2026-11-03",
+   "checked": "2026-11-30",
    "status": "Verified (live)",
    "use": "New row BR-009",
    "facts": [
@@ -5418,7 +5418,7 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/award/5661540875",
    "fts": null,
    "published": "2026-03-26",
-   "checked": "2026-11-03",
+   "checked": "2026-11-30",
    "status": "Verified (live)",
    "use": "GM-014 G-Geo UNKNOWN to PASS",
    "facts": [
@@ -5444,7 +5444,7 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/award/5418365308",
    "fts": "061765-2025",
    "published": "2025-11-24",
-   "checked": "2026-11-03",
+   "checked": "2026-11-30",
    "status": "Verified (live)",
    "use": "Confirms F-023 dates",
    "facts": [
@@ -5474,7 +5474,7 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/award/5443121182",
    "fts": null,
    "published": "2025-12-08",
-   "checked": "2026-11-03",
+   "checked": "2026-11-30",
    "status": "Historical (ended 30 Sep 2026)",
    "use": "GM activity context",
    "facts": [
@@ -5500,7 +5500,7 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/award/6022929851",
    "fts": null,
    "published": "2026-10-01",
-   "checked": "2026-11-03",
+   "checked": "2026-11-30",
    "status": "Verified (live)",
    "use": "Jigsaw context",
    "facts": [
@@ -5526,8 +5526,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6012944066",
    "fts": "089199-2026",
    "published": "2026-09-21",
-   "checked": "2026-11-03",
-   "status": "Verified (live)",
+   "checked": "2026-11-30",
+   "status": "Verified (live) - pipeline only; the contract notice expected 19 Nov 2026 is not on BiP at 30 Nov 2026",
    "use": "Context: MCC TA estate (services, not property)",
    "facts": [
     "F-058"
@@ -5552,8 +5552,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6030263868",
    "fts": "097950-2026",
    "published": "2026-10-16",
-   "checked": "2026-11-03",
-   "status": "Verified (live) - reviewed, not added",
+   "checked": "2026-11-30",
+   "status": "Verified (live) - reviewed, not added; tender deadline passed (30 Nov 2026)",
    "use": "Ofsted-regulated care service in a named building for up to 19 young people: not a leasing route",
    "facts": [],
    "opps": []
@@ -5574,8 +5574,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6023548684",
    "fts": "092987-2026",
    "published": "2026-10-01",
-   "checked": "2026-11-03",
-   "status": "Verified (live) - reviewed, not added",
+   "checked": "2026-11-30",
+   "status": "Verified (live) - reviewed, not added; tender deadline passed, no award notice on BiP at 30 Nov 2026",
    "use": "Children 16-17 and care leavers support services framework (one lot per bidder): service contract, not a leasing route",
    "facts": [],
    "opps": []
@@ -5760,6 +5760,226 @@
     "GL-004",
     "BR-001"
    ]
+  },
+  "BE-21": {
+   "id": "BE-21",
+   "type": "Notice: preliminary market engagement",
+   "buyer": "Bristol City Council",
+   "suppliers": null,
+   "title": "Family Temporary Accommodation - Preliminary Market Engagement",
+   "value": null,
+   "basis": "No value published",
+   "start": null,
+   "end": "2037-05-01",
+   "framework": false,
+   "deadline": null,
+   "region": "UKK11",
+   "url": "https://app.bipintelligence.com/ui/opportunities/notice/6047504939",
+   "fts": "112212-2026",
+   "published": "2026-11-26",
+   "checked": "2026-11-30",
+   "status": "Verified (live)",
+   "use": "New 30 Nov 2026: about 250 self-contained family homes, secured access 10+ years. Most relevant new signal for Laurito.",
+   "facts": [],
+   "opps": []
+  },
+  "BE-22": {
+   "id": "BE-22",
+   "type": "Notice: preliminary market engagement",
+   "buyer": "South Gloucestershire Council",
+   "suppliers": null,
+   "title": "Request For Information for Supported Temporary Accommodation support model",
+   "value": 1600000,
+   "basis": "Estimated value on the BiP notice, not committed",
+   "start": null,
+   "end": "2030-03-31",
+   "framework": false,
+   "deadline": null,
+   "region": "UKK12",
+   "url": "https://app.bipintelligence.com/ui/opportunities/notice/6047600929",
+   "fts": "112525-2026",
+   "published": "2026-11-27",
+   "checked": "2026-11-30",
+   "status": "Verified (live)",
+   "use": "New 30 Nov 2026: request for information on sourcing, leasing and managing supported TA homes. Partner-led route.",
+   "facts": [],
+   "opps": []
+  },
+  "BE-23": {
+   "id": "BE-23",
+   "type": "Notice: tender",
+   "buyer": "Rochdale Borough Council",
+   "suppliers": null,
+   "title": "Open Framework for Prevention Accommodation and Housing Support Services",
+   "value": 5310000,
+   "basis": "Estimated value on the BiP notice, not committed",
+   "start": null,
+   "end": "2033-03-31",
+   "framework": true,
+   "deadline": "2027-01-05",
+   "region": "UKD3",
+   "url": "https://app.bipintelligence.com/ui/opportunities/notice/6045702023",
+   "fts": "110646-2026",
+   "published": "2026-11-23",
+   "checked": "2026-11-30",
+   "status": "Verified (live)",
+   "use": "New 30 Nov 2026: open framework, tender deadline 5 Jan 2027 12:00.",
+   "facts": [],
+   "opps": []
+  },
+  "BE-24": {
+   "id": "BE-24",
+   "type": "Notice: tender",
+   "buyer": "Rochdale Borough Council, Working In Partnership With The Integrated Care Partnership",
+   "suppliers": null,
+   "title": "Open Framework for Prevention Housing with Support",
+   "value": null,
+   "basis": "No value published",
+   "start": null,
+   "end": "2033-03-31",
+   "framework": true,
+   "deadline": "2027-01-05",
+   "region": "UKD3",
+   "url": "https://app.bipintelligence.com/ui/opportunities/notice/6046198141",
+   "fts": null,
+   "published": "2026-11-24",
+   "checked": "2026-11-30",
+   "status": "Verified (live)",
+   "use": "New 30 Nov 2026: companion open framework with the Integrated Care Partnership, deadline 5 Jan 2027.",
+   "facts": [],
+   "opps": []
+  },
+  "BE-25": {
+   "id": "BE-25",
+   "type": "Notice: tender",
+   "buyer": "Metropolitan Borough Of Bury",
+   "suppliers": null,
+   "title": "High Needs Supported Accommodation Service for Young People Aged From 16 Years - Strategic Partner",
+   "value": 13000000,
+   "basis": "Estimated value on the BiP notice, not committed",
+   "start": null,
+   "end": "2037-03-01",
+   "framework": false,
+   "deadline": "2026-12-21",
+   "region": "UKD3",
+   "url": "https://app.bipintelligence.com/ui/opportunities/notice/6045034102",
+   "fts": "110336-2026",
+   "published": "2026-11-22",
+   "checked": "2026-11-30",
+   "status": "Verified (live)",
+   "use": "New 30 Nov 2026: strategic partner funds, designs and builds at least five properties and runs the service.",
+   "facts": [],
+   "opps": []
+  },
+  "BE-26": {
+   "id": "BE-26",
+   "type": "Notice: preliminary market engagement",
+   "buyer": "Rochdale Borough Council",
+   "suppliers": null,
+   "title": "Temporary Accommodation & Homelessness Supported Housing Framework Soft Market Engagement",
+   "value": null,
+   "basis": "No value published",
+   "start": null,
+   "end": "2030-04-01",
+   "framework": true,
+   "deadline": null,
+   "region": "UKD3",
+   "url": "https://app.bipintelligence.com/ui/opportunities/notice/6037162523",
+   "fts": "103813-2026",
+   "published": "2026-11-02",
+   "checked": "2026-11-30",
+   "status": "Verified (live)",
+   "use": "New 30 Nov 2026: soft market engagement for a temporary accommodation and homelessness supported housing framework.",
+   "facts": [],
+   "opps": []
+  },
+  "BE-27": {
+   "id": "BE-27",
+   "type": "Notice: tender",
+   "buyer": "Knowsley Council",
+   "suppliers": null,
+   "title": "Knowsley Supported Lodgings and Emergency Bedspaces (Crash Bed) Enhanced Service",
+   "value": 2540000,
+   "basis": "Estimated value on the BiP notice, not committed",
+   "start": null,
+   "end": "2032-03-31",
+   "framework": false,
+   "deadline": "2026-12-21",
+   "region": "UKD7",
+   "url": "https://app.bipintelligence.com/ui/opportunities/notice/6047505228",
+   "fts": "112240-2026",
+   "published": "2026-11-27",
+   "checked": "2026-11-30",
+   "status": "Verified (live) - reviewed, not added; householder supported lodgings, no investor property route",
+   "use": "Context only.",
+   "facts": [],
+   "opps": []
+  },
+  "BE-28": {
+   "id": "BE-28",
+   "type": "Notice: preliminary market engagement",
+   "buyer": "Coventry City Council",
+   "suppliers": null,
+   "title": "Provision of Supported Accommodation and Floating Support Services for Young People aged 16 and above",
+   "value": 11286000,
+   "basis": "Estimated value on the BiP notice, not committed",
+   "start": null,
+   "end": "2030-03-31",
+   "framework": false,
+   "deadline": null,
+   "region": "UKG33",
+   "url": "https://app.bipintelligence.com/ui/opportunities/notice/6041472725",
+   "fts": "107805-2026",
+   "published": "2026-11-13",
+   "checked": "2026-11-30",
+   "status": "Verified (live) - reviewed, not added; West Midlands but outside Birmingham",
+   "use": "Context only.",
+   "facts": [],
+   "opps": []
+  },
+  "BE-29": {
+   "id": "BE-29",
+   "type": "Notice: tender",
+   "buyer": "Bristol City Council",
+   "suppliers": null,
+   "title": "Bristol Respite Rooms",
+   "value": 707778,
+   "basis": "Estimated value on the BiP notice, not committed",
+   "start": null,
+   "end": "2029-03-31",
+   "framework": false,
+   "deadline": "2026-12-16",
+   "region": "UKK11",
+   "url": "https://app.bipintelligence.com/ui/opportunities/notice/6043568457",
+   "fts": "109233-2026",
+   "published": "2026-11-18",
+   "checked": "2026-11-30",
+   "status": "Verified (live)",
+   "use": "New 30 Nov 2026: short-stay respite rooms, mainly a service contract. Monitor.",
+   "facts": [],
+   "opps": []
+  },
+  "BE-30": {
+   "id": "BE-30",
+   "type": "Framework award",
+   "buyer": "Bristol City Council",
+   "suppliers": "About 20 suppliers including Mack Residential, Ashley Community & Housing Limited T/A ACH, Access2homes Ltd and A M E Fry",
+   "title": "G&R/HLN/Emergency Accommodation Framework",
+   "value": 96000000,
+   "basis": "Framework ceiling on the BiP award record, not committed spend",
+   "start": "2023-11-01",
+   "end": "2027-10-31",
+   "framework": true,
+   "deadline": null,
+   "region": "UKK11",
+   "url": "https://app.bipintelligence.com/ui/opportunities/award/4675245690",
+   "fts": null,
+   "published": "2024-10-25",
+   "checked": "2026-11-30",
+   "status": "Verified (live)",
+   "use": "Mack Residential is listed as a supplier on this BiP award (found by supplier keyword search, 30 Nov 2026). Confirm the appointed legal entity and lots.",
+   "facts": [],
+   "opps": []
   }
  },
  "facts": {
@@ -6549,6 +6769,54 @@
    ],
    "kind": "Awarded contracts",
    "mack": "Supply homes to Serco (GM) via its property team; no AASC spend rows seen in the BiP sample."
+  },
+  {
+   "match": "^Bristol Family Temporary Accommodation \\(250 self-contained ",
+   "bip": [
+    "BE-21"
+   ],
+   "kind": "Preliminary market engagement (UK2)",
+   "mack": "Not appointed. Direct bid route when the tender is published."
+  },
+  {
+   "match": "^South Gloucestershire Supported Temporary Accommodation supp",
+   "bip": [
+    "BE-22"
+   ],
+   "kind": "Request for information (UK2)",
+   "mack": "Partner-led route."
+  },
+  {
+   "match": "^Rochdale Open Framework for Prevention Accommodation and Hou",
+   "bip": [
+    "BE-23"
+   ],
+   "kind": "Open framework tender (UK4)",
+   "mack": "Not appointed. Deadline 5 Jan 2027."
+  },
+  {
+   "match": "^Bury High Needs Supported Accommodation for Young People",
+   "bip": [
+    "BE-25"
+   ],
+   "kind": "Tender (UK4)",
+   "mack": "Not appointed. Deadline 21 Dec 2026."
+  },
+  {
+   "match": "^Bristol Respite Rooms",
+   "bip": [
+    "BE-29"
+   ],
+   "kind": "Tender (UK4)",
+   "mack": "Monitor: mainly a service contract."
+  },
+  {
+   "match": "^Emergency Accommodation \\(EA\\) Open Framework DN677298",
+   "bip": [
+    "BE-30"
+   ],
+   "kind": "Framework (appointees)",
+   "mack": "Mack Residential is listed as a supplier on the BiP award record (Nov 2023 to Oct 2027). Confirm the appointed entity and lots."
   }
  ],
  "newItems": [
@@ -6640,7 +6908,7 @@
    ],
    "geography": "UKD33",
    "route": "Pipeline notice",
-   "status": "Forthcoming (pipeline; contract notice expected 19 Nov 2026)",
+   "status": "Forthcoming (pipeline; contract notice expected 19 Nov 2026 not yet published at 30 Nov 2026)",
    "start": "2027-04-01",
    "end": "2031-04-01",
    "value_gbp": 14880000,
@@ -6758,7 +7026,7 @@
    ],
    "geography": "UKK13",
    "route": "Tender notice",
-   "status": "Forthcoming (tender, deadline 16 Nov 2026)",
+   "status": "Closed (tender deadline passed, extended deadline 30 Nov 2026)",
    "start": "2027-04-01",
    "end": "2030-04-01",
    "value_gbp": 7500000,
@@ -6882,7 +7150,7 @@
    "rev": 98.8,
    "pmeasure": "Result before tax",
    "profit": -0.17,
-   "margin": -0.0,
+   "margin": 0,
    "assets": "Free reserves deficit £9.1m; cash £11.4m",
    "B": {
     "B1": 4,
@@ -9233,11 +9501,17 @@
   "BE-12",
   "BE-13",
   "BE-14",
-  "BE-19"
+  "BE-19",
+  "BE-21",
+  "BE-22",
+  "BE-23",
+  "BE-25",
+  "BE-29",
+  "BE-30"
  ],
  "refresh": {
-  "checked": "2026-11-03",
-  "note": "Live BiP re-fetch 3 Nov 2026 (get_award / search_spend_transactions). Overlays BiP_Evidence values in the site build; workbook cells unchanged."
+  "checked": "2026-11-30",
+  "note": "Live BiP re-check 30 Nov 2026 in the BiP web app; overlays BiP_Evidence values; workbook cells unchanged."
  },
  "placements": {
   "OPP:GM-001": [
@@ -10324,6 +10598,36 @@
   ],
   "METH:M110": [
    "pscreen"
+  ],
+  "BIP:BE-21": [
+   "frameworks"
+  ],
+  "BIP:BE-22": [
+   "frameworks"
+  ],
+  "BIP:BE-23": [
+   "frameworks"
+  ],
+  "BIP:BE-24": [
+   "frameworks"
+  ],
+  "BIP:BE-25": [
+   "frameworks"
+  ],
+  "BIP:BE-26": [
+   "frameworks"
+  ],
+  "BIP:BE-27": [
+   "frameworks"
+  ],
+  "BIP:BE-28": [
+   "frameworks"
+  ],
+  "BIP:BE-29": [
+   "frameworks"
+  ],
+  "BIP:BE-30": [
+   "frameworks"
   ]
  },
  "sheetsOnly": {
