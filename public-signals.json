@@ -1,11 +1,13 @@
 {
-  "updated": "2026-11-18",
+  "updated": "2026-11-30",
   "watch": [
     {
       "id": "signal-national-cas",
       "name": "National CAS",
       "units": 3000,
-      "regions": ["all"],
+      "regions": [
+        "all"
+      ],
       "date": "",
       "kind": "Reported live",
       "when": "18 November 2026",
@@ -27,7 +29,9 @@
       "id": "signal-glasgow-prsa",
       "name": "Glasgow private rented sector accommodation",
       "units": 250,
-      "regions": ["GLA"],
+      "regions": [
+        "GLA"
+      ],
       "date": "2027-04-01",
       "kind": "Reported start",
       "noticeType": "Tender",
@@ -56,7 +60,9 @@
       "id": "clearsprings",
       "name": "Clearsprings",
       "units": 2500,
-      "regions": ["all"],
+      "regions": [
+        "all"
+      ],
       "signal": "Asylum accommodation. South of England demand.",
       "public": "The Home Office answer of 30 April 2025 places Clearsprings Ready Homes in Wales, the South East and London. On 9 June 2026 Clearsprings told the Home Affairs Committee that about 2,500 bedspaces across the south were proposed and ready to go live.",
       "gap": "A separate south of England requirements notice is not yet recorded.",
@@ -75,7 +81,9 @@
     {
       "id": "serco",
       "name": "Serco",
-      "regions": ["all"],
+      "regions": [
+        "all"
+      ],
       "signal": "Requirements opened nationally.",
       "public": "The Home Office answer of 30 April 2025 places Serco on the asylum accommodation contracts for the North West, the Midlands and the East of England.",
       "gap": "A public notice that requirements have opened nationally is not yet recorded.",
