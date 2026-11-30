@@ -2093,8 +2093,8 @@
    "homes_or_units": null,
    "lease_or_term_text": "",
    "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
+   "relevance": "Ignore",
+   "reason": "Monitoring equipment for approved premises, not accommodation.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -2243,8 +2243,8 @@
    "homes_or_units": null,
    "lease_or_term_text": "",
    "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
+   "relevance": "Ignore",
+   "reason": "Forensic testing for prisons and probation, not accommodation.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -2279,8 +2279,8 @@
    "homes_or_units": null,
    "lease_or_term_text": "",
    "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
+   "relevance": "Ignore",
+   "reason": "Alcohol testing service, not accommodation.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -2315,8 +2315,8 @@
    "homes_or_units": null,
    "lease_or_term_text": "",
    "self_contained": null,
-   "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
+   "relevance": "Ignore",
+   "reason": "Drug detection for prisons and probation, not accommodation.",
    "mack_named": false,
    "links": {
     "bip_record": null,
@@ -2388,7 +2388,7 @@
    "lease_or_term_text": "",
    "self_contained": null,
    "relevance": "Monitor",
-   "reason": "Accommodation-related but service-led or terms unclear, so watch rather than act.",
+   "reason": "FACT is the Home Office re-procurement of asylum accommodation (contracts from Sep 2029). The accommodation lot is the route for Mack to supply homes into the winning primes; the tender notice expected around 16 Nov 2026 is not out yet.",
    "mack_named": false,
    "links": {
     "bip_record": null,
