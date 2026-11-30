@@ -14,7 +14,7 @@
 
   function asset(name) {
     const url = new URL(name, location.href);
-    url.searchParams.set('v', 'board-20261201a');
+    url.searchParams.set('v', 'board-20261201b');
     return url.href;
   }
   async function loadJson(name) {
