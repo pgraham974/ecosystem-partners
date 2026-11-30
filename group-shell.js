@@ -14,7 +14,7 @@
 
   function asset(name) {
     const url = new URL(name, location.href);
-    url.searchParams.set('v', 'board-20261130a');
+    url.searchParams.set('v', 'board-20261130f');
     return url.href;
   }
   async function loadJson(name) {
@@ -890,6 +890,7 @@
       + '<article class="tr-verdict tr-' + tone + '"><h2>' + esc(screen.verdict) + '</h2><p>' + esc(screen.rule) + '</p>' + (screen.missing.length ? '<ul class="an-takes">' + screen.missing.map((line) => '<li>' + esc(line) + '</li>').join('') + '</ul>' : '') + '</article>'
       + '<div class="an-grid"><article class="tr-step" id="tr-watch"><h2>Upcoming frameworks watch</h2><p class="foot">' + esc(watchNote) + '</p>' + watchList(screen) + '</article>'
       + '<article class="tr-step"><h2>Mack Living data feed</h2><p>' + (screen.feed.awaiting ? 'Awaiting Mack Living feed.' : screen.feed.supplied + ' of ' + screen.feed.required + ' items supplied.') + '</p><p class="foot">' + (screen.feed.updated ? 'Last updated ' + esc(screen.feed.updated) + '.' : 'Last updated not yet recorded.') + '</p><ul>' + screen.feed.items.map((item) => '<li>' + esc(item.label) + ' <span class="' + (item.supplied ? '' : 'is-blank') + '">' + (item.supplied ? 'Supplied' : 'Awaiting Mack Living feed') + '</span></li>').join('') + '</ul><p class="foot">' + esc(screen.feed.weeklyTarget) + '</p></article></div>';
+    try { host.insertAdjacentHTML('beforeend', forecastBlock(area, today)); bindForecast(host); } catch (error) { console.warn('forecast', error); }
     const button = document.getElementById('tr-example');
     if (button) button.onclick = () => { state.triageExample = !state.triageExample; renderTriage(); };
     host.querySelectorAll('[data-watch]').forEach((row) => row.onclick = () => {
@@ -901,6 +902,56 @@
     const panel = document.getElementById('tr-watch-detail');
     if (panel) panel.focus();
     mountCharts(host, built, ['kpis', 'bubbles', 'gaps']);
+  }
+  function forecastWhen(row) {
+    if (row.signal === 'Predicted' && row.predicted) return ukWhen(row.predicted.from) + ' to ' + ukWhen(row.predicted.to);
+    return row.keyDate ? ukWhen(row.keyDate) : 'Date not firm';
+  }
+  function forecastBlock(area, today) {
+    if (!window.ForecastModel) return '';
+    if (!state.forecast) return '<section class="card fc-wrap" id="tr-forecast"><h2>Contract forecast, next 24 months</h2><p class="is-blank">The forecast file is not loaded.</p></section>';
+    const f = state.forecastFilter || {relevance: 'Pursue', signal: ''};
+    const out = ForecastModel.build(state.forecast, area.id, today, f);
+    const chip = (attr, value, label, count, on) => '<button type="button" class="bd-chip' + (on ? ' on' : '') + '" data-fc-' + attr + '="' + esc(value) + '"><b>' + count + '</b> ' + esc(label) + '</button>';
+    const rc = out.counts.relevance;
+    const sc = out.counts.signal;
+    const chips = '<div class="bd-chips">'
+      + chip('rel', 'Pursue', 'Pursue', rc.Pursue, f.relevance === 'Pursue')
+      + chip('rel', 'Monitor', 'Monitor', rc.Monitor, f.relevance === 'Monitor')
+      + chip('rel', '', 'All', out.counts.total, !f.relevance)
+      + '</div><div class="bd-chips">'
+      + chip('sig', 'Live tender', 'Live tender', sc['Live tender'], f.signal === 'Live tender')
+      + chip('sig', 'Likely', 'Likely (notice on file)', sc['Likely'], f.signal === 'Likely')
+      + chip('sig', 'Predicted', 'Predicted (contract end)', sc['Predicted'], f.signal === 'Predicted')
+      + chip('sig', '', 'Any signal', out.counts.total, !f.signal)
+      + '</div>';
+    const tone = {'Live tender': 'fc-live', 'Likely': 'fc-likely', 'Predicted': 'fc-pred'};
+    const rows = out.rows.map((row) => {
+      const open = state.forecastOpen === row.id;
+      const value = typeof row.value_gbp === 'number' ? moneyPlain(row.value_gbp) : '<span class="is-blank">Not published</span>';
+      const links = [row.bip_url ? '<a href="' + esc(row.bip_url) + '" target="_blank" rel="noopener">BiP record</a>' : '', row.fts ? '<a href="https://www.find-tender.service.gov.uk/Notice/' + esc(row.fts) + '" target="_blank" rel="noopener">Find a Tender ' + esc(row.fts) + '</a>' : ''].filter(Boolean).join(' · ');
+      const detail = open ? '<tr class="fc-detail"><td colspan="5"><p>' + shown(row.reason || 'No reason recorded.') + '</p>'
+        + '<p class="foot">' + esc(row.notice_type || '') + (row.published ? '. Published ' + esc(ukWhen(row.published)) : '') + (row.start ? '. Start ' + esc(ukWhen(row.start)) : '') + (row.end ? '. End ' + esc(ukWhen(row.end)) : '') + (row.extension_text ? '. Extension: ' + shown(row.extension_text) : '') + (row.predictedIfExtended ? '. If extended, window ' + esc(ukWhen(row.predictedIfExtended.from)) + ' to ' + esc(ukWhen(row.predictedIfExtended.to)) : '') + '.</p>'
+        + (row.suppliers && row.suppliers.length ? '<p class="foot">' + (row.signal === 'Predicted' ? 'Incumbents' : 'Suppliers') + ': ' + shown(row.suppliers.join(', ')) + (row.supplier_count > row.suppliers.length ? ' and ' + (row.supplier_count - row.suppliers.length) + ' more' : '') + '</p>' : '')
+        + (row.homes_or_units ? '<p class="foot">Homes or units stated: ' + esc(row.homes_or_units) + '</p>' : '')
+        + (row.lease_or_term_text ? '<p class="foot">Term: ' + shown(row.lease_or_term_text) + '</p>' : '')
+        + (links ? '<p>' + links + '</p>' : '') + '</td></tr>' : '';
+      return '<tr class="fc-row' + (open ? ' on' : '') + '" data-fc-row="' + esc(row.id) + '"><td><b>' + shown(row.title) + '</b>' + (row.mack_named ? ' <span class="fc-tag fc-mack">Mack named</span>' : '') + '<div class="foot">' + shown(row.buyer) + (row.region === 'National' ? ' · National' : '') + '</div></td>'
+        + '<td><span class="fc-tag ' + (tone[row.signal] || '') + '">' + esc(row.signal) + '</span></td>'
+        + '<td>' + esc(row.keyLabel || '') + '<div><b>' + esc(forecastWhen(row)) + '</b></div></td>'
+        + '<td>' + value + '</td><td>' + esc(row.relevance || '') + '</td></tr>' + detail;
+    }).join('');
+    const style = '<style>.fc-wrap{margin-top:16px}.fc-table{width:100%;border-collapse:collapse;margin-top:8px}.fc-table th{text-align:left;font-weight:500;font-size:12px;opacity:.7;padding:6px 8px;border-bottom:1px solid rgba(0,0,0,.12)}.fc-table td{padding:8px;border-bottom:1px solid rgba(0,0,0,.08);vertical-align:top}.fc-row{cursor:pointer}.fc-row:hover,.fc-row.on{background:rgba(0,0,0,.03)}.fc-tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:10px;background:rgba(0,0,0,.06);white-space:nowrap}.fc-live{background:#e3f4ea;color:#14663f}.fc-likely{background:#fff2d6;color:#7a5200}.fc-pred{background:#e8eef7;color:#284d7a}.fc-mack{background:#efe6fb;color:#5b2d91}.fc-detail td{background:rgba(0,0,0,.02)}</style>';
+    return style + '<section class="card fc-wrap" id="tr-forecast"><h2>Contract forecast, next 24 months</h2>'
+      + '<p class="foot">Live tender means a tender is open now. Likely means a pipeline or market engagement notice is on file. Predicted means only an end date is known, so the re-tender notice window is estimated at 12 to 6 months before a framework ends and 9 to 3 months before a contract ends. A prediction is not a notice. Relevance is a first-pass triage for Mack Living and Laurito (keyword rule plus manual checks), not a bid decision. Source: ' + shown(out.source) + ' Updated ' + esc(out.updated ? ukWhen(out.updated) : 'not yet recorded') + '.</p>'
+      + chips
+      + (out.rows.length ? '<table class="fc-table"><thead><tr><th>Contract</th><th>Signal</th><th>Key date</th><th>Value</th><th>Relevance</th></tr></thead><tbody>' + rows + '</tbody></table>' : '<p class="is-blank">Nothing on file for this filter.</p>')
+      + '</section>';
+  }
+  function bindForecast(host) {
+    host.querySelectorAll('[data-fc-rel]').forEach((b) => b.onclick = () => { state.forecastFilter = Object.assign({relevance: 'Pursue', signal: ''}, state.forecastFilter, {relevance: b.dataset.fcRel}); renderTriage(); });
+    host.querySelectorAll('[data-fc-sig]').forEach((b) => b.onclick = () => { state.forecastFilter = Object.assign({relevance: 'Pursue', signal: ''}, state.forecastFilter, {signal: b.dataset.fcSig}); renderTriage(); });
+    host.querySelectorAll('[data-fc-row]').forEach((r) => r.onclick = (event) => { if (event.target.closest('a')) return; state.forecastOpen = state.forecastOpen === r.dataset.fcRow ? '' : r.dataset.fcRow; renderTriage(); });
   }
   function watchBlank(value) {
     return value ? esc(value) : '<span class="is-blank">Not yet recorded</span>';
@@ -1204,10 +1255,11 @@
 
   try { state.localNotes = localStorage.getItem(NOTES_KEY) || ''; } catch (error) { state.localNotes = ''; }
   const ready = (async () => {
-    const [scores, monday, evidence, living, lha, frameworks, competitors, v4, positionFile, auctions, feed, signals, ons, prices] = await Promise.all([
+    const [scores, monday, evidence, living, lha, frameworks, competitors, v4, positionFile, auctions, feed, signals, ons, prices, forecast] = await Promise.all([
       loadJson('scoring-weights.json'), loadJson('mack-monday.json'), loadJson('analysis-evidence.json'), loadJson('mack-living.json'), loadJson('market-lha.json'), loadJson('frameworks.json'), loadJson('competitors.json'), loadJson('v4-enrich.json'), loadJson('portfolio-position.json'), loadJson('auction-targets.json'), loadJson('mack-feed.json'), loadJson('public-signals.json'),
       fetch('https://raw.githubusercontent.com/pgrahamLC/ecosystem-deals/main/rents.json', {cache: 'no-store'}).then((response) => response.ok ? response.json() : null).catch(() => null),
-      fetch('https://raw.githubusercontent.com/pgrahamLC/ecosystem-deals/main/prices.json', {cache: 'no-store'}).then((response) => response.ok ? response.json() : null).catch(() => null)
+      fetch('https://raw.githubusercontent.com/pgrahamLC/ecosystem-deals/main/prices.json', {cache: 'no-store'}).then((response) => response.ok ? response.json() : null).catch(() => null),
+      loadJson('forecast.json').catch(() => null)
     ]);
     state.positionFile = positionFile;
     state.auctions = auctions;
@@ -1217,6 +1269,7 @@
     state.prices = prices;
     state.feed = feed;
     state.signals = signals;
+    state.forecast = forecast;
     try { state.region = localStorage.getItem('gh-region') || 'GM'; } catch (error) { state.region = 'GM'; }
     applyRegion();
     state.scores = scores;
