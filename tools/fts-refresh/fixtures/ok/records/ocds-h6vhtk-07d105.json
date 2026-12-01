@@ -1,0 +1,50 @@
+{
+ "records": [
+  {
+   "ocid": "ocds-h6vhtk-07d105",
+   "releases": [
+    {
+     "ocid": "ocds-h6vhtk-07d105",
+     "id": "105000-2026",
+     "date": "2026-10-20T09:00:00Z",
+     "tag": [
+      "tender"
+     ],
+     "parties": [
+      {
+       "id": "GB-PPON-LIVE",
+       "name": "Liverpool City Council",
+       "roles": [
+        "buyer"
+       ],
+       "address": {
+        "region": "UKD72"
+       }
+      }
+     ],
+     "buyer": {
+      "name": "Liverpool City Council"
+     },
+     "tender": {
+      "title": "Homeless Hostel Provision",
+      "status": "active",
+      "tenderPeriod": {
+       "endDate": "2026-11-20T12:00:00Z"
+      },
+      "classification": {
+       "scheme": "CPV",
+       "id": "98341000"
+      },
+      "documents": [
+       {
+        "id": "105000-2026",
+        "documentType": "noticeDocument",
+        "noticeType": "UK4"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

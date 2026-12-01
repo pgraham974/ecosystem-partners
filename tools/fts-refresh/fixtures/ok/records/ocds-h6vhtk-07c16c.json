@@ -1,0 +1,105 @@
+{
+ "records": [
+  {
+   "ocid": "ocds-h6vhtk-07c16c",
+   "releases": [
+    {
+     "ocid": "ocds-h6vhtk-07c16c",
+     "id": "108801-2026",
+     "date": "2026-11-23T09:00:00Z",
+     "tag": [
+      "tender"
+     ],
+     "parties": [
+      {
+       "id": "GB-PPON-ROCH",
+       "name": "Rochdale Borough Council",
+       "roles": [
+        "buyer"
+       ],
+       "address": {
+        "region": "UKD37"
+       }
+      }
+     ],
+     "buyer": {
+      "name": "Rochdale Borough Council"
+     },
+     "tender": {
+      "title": "Open Framework for Prevention Accommodation and Housing Support Services",
+      "status": "active",
+      "tenderPeriod": {
+       "endDate": "2027-01-05T12:00:00Z"
+      },
+      "contractPeriod": {
+       "startDate": "2027-04-01",
+       "endDate": "2033-03-31"
+      },
+      "classification": {
+       "scheme": "CPV",
+       "id": "98341000"
+      },
+      "techniques": {
+       "hasFrameworkAgreement": true
+      },
+      "documents": [
+       {
+        "id": "108801-2026",
+        "documentType": "noticeDocument",
+        "noticeType": "UK4"
+       }
+      ]
+     }
+    },
+    {
+     "ocid": "ocds-h6vhtk-07c16c",
+     "id": "110950-2026",
+     "date": "2026-11-28T09:00:00Z",
+     "tag": [
+      "tenderUpdate"
+     ],
+     "parties": [
+      {
+       "id": "GB-PPON-ROCH",
+       "name": "Rochdale Borough Council",
+       "roles": [
+        "buyer"
+       ],
+       "address": {
+        "region": "UKD37"
+       }
+      }
+     ],
+     "buyer": {
+      "name": "Rochdale Borough Council"
+     },
+     "tender": {
+      "title": "Open Framework for Prevention Accommodation and Housing Support Services",
+      "status": "active",
+      "tenderPeriod": {
+       "endDate": "2027-01-19T12:00:00Z"
+      },
+      "contractPeriod": {
+       "startDate": "2027-04-01",
+       "endDate": "2033-03-31"
+      },
+      "classification": {
+       "scheme": "CPV",
+       "id": "98341000"
+      },
+      "techniques": {
+       "hasFrameworkAgreement": true
+      },
+      "documents": [
+       {
+        "id": "110950-2026",
+        "documentType": "noticeDocument",
+        "noticeType": "UK4"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

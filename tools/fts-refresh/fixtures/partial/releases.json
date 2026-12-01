@@ -1,0 +1,222 @@
+{
+ "releases": [
+  {
+   "ocid": "ocds-h6vhtk-07d101",
+   "id": "111500-2026",
+   "date": "2026-11-29T09:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "parties": [
+    {
+     "id": "GB-PPON-SALF",
+     "name": "Salford City Council",
+     "roles": [
+      "buyer"
+     ],
+     "address": {
+      "region": "UKD34"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Salford City Council"
+   },
+   "tender": {
+    "title": "Leased Temporary Accommodation for Families",
+    "description": "Self-contained homes leased for households owed a homelessness duty.",
+    "status": "active",
+    "tenderPeriod": {
+     "endDate": "2027-01-25T12:00:00Z"
+    },
+    "contractPeriod": {
+     "startDate": "2027-04-01",
+     "endDate": "2032-03-31"
+    },
+    "value": {
+     "amount": 12000000,
+     "currency": "GBP"
+    },
+    "classification": {
+     "scheme": "CPV",
+     "id": "98341000"
+    },
+    "lots": [
+     {
+      "id": "1",
+      "title": "Salford (North)",
+      "value": {
+       "amount": 7000000
+      }
+     },
+     {
+      "id": "2",
+      "title": "Salford (South)",
+      "value": {
+       "amount": 5000000
+      }
+     }
+    ],
+    "documents": [
+     {
+      "id": "111500-2026",
+      "documentType": "noticeDocument",
+      "noticeType": "UK4"
+     }
+    ]
+   }
+  },
+  {
+   "ocid": "ocds-h6vhtk-07d102",
+   "id": "111510-2026",
+   "date": "2026-11-29T09:00:00Z",
+   "tag": [
+    "planning"
+   ],
+   "parties": [
+    {
+     "id": "GB-PPON-BRIS",
+     "name": "Bristol City Council",
+     "roles": [
+      "buyer"
+     ],
+     "address": {
+      "region": "UKK11"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Bristol City Council"
+   },
+   "tender": {
+    "title": "Supported Housing for Young People Pipeline",
+    "status": "planned",
+    "contractPeriod": {
+     "startDate": "2027-10-01",
+     "endDate": "2031-09-30"
+    },
+    "classification": {
+     "scheme": "CPV",
+     "id": "98341000"
+    },
+    "documents": [
+     {
+      "id": "111510-2026",
+      "documentType": "noticeDocument",
+      "noticeType": "UK1"
+     }
+    ]
+   }
+  },
+  {
+   "ocid": "ocds-h6vhtk-07d103",
+   "id": "111520-2026",
+   "date": "2026-11-30T09:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "parties": [
+    {
+     "id": "GB-PPON-OLDH",
+     "name": "Oldham Metropolitan Borough Council",
+     "roles": [
+      "buyer"
+     ],
+     "address": {
+      "region": "UKD31"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Oldham Metropolitan Borough Council"
+   },
+   "tender": {
+    "title": "Emergency Accommodation Framework",
+    "status": "active",
+    "tenderPeriod": {
+     "endDate": "2027-01-12T12:00:00Z"
+    },
+    "classification": {
+     "scheme": "CPV",
+     "id": "98341000"
+    },
+    "documents": [
+     {
+      "id": "111520-2026",
+      "documentType": "noticeDocument",
+      "noticeType": "UK4"
+     }
+    ]
+   }
+  },
+  {
+   "ocid": "ocds-h6vhtk-07c16c",
+   "id": "111500-2026",
+   "date": "2026-11-29T09:00:00Z",
+   "tag": [
+    "tender"
+   ],
+   "parties": [
+    {
+     "id": "GB-PPON-SALF",
+     "name": "Salford City Council",
+     "roles": [
+      "buyer"
+     ],
+     "address": {
+      "region": "UKD34"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Salford City Council"
+   },
+   "tender": {
+    "title": "Leased Temporary Accommodation for Families",
+    "description": "Self-contained homes leased for households owed a homelessness duty.",
+    "status": "active",
+    "tenderPeriod": {
+     "endDate": "2027-01-25T12:00:00Z"
+    },
+    "contractPeriod": {
+     "startDate": "2027-04-01",
+     "endDate": "2032-03-31"
+    },
+    "value": {
+     "amount": 12000000,
+     "currency": "GBP"
+    },
+    "classification": {
+     "scheme": "CPV",
+     "id": "98341000"
+    },
+    "lots": [
+     {
+      "id": "1",
+      "title": "Salford (North)",
+      "value": {
+       "amount": 7000000
+      }
+     },
+     {
+      "id": "2",
+      "title": "Salford (South)",
+      "value": {
+       "amount": 5000000
+      }
+     }
+    ],
+    "documents": [
+     {
+      "id": "111500-2026",
+      "documentType": "noticeDocument",
+      "noticeType": "UK4"
+     }
+    ]
+   }
+  }
+ ],
+ "links": {
+  "next": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages?cursor=p2"
+ }
+}

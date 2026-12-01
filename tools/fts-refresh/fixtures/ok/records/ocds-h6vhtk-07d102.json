@@ -1,0 +1,51 @@
+{
+ "records": [
+  {
+   "ocid": "ocds-h6vhtk-07d102",
+   "releases": [
+    {
+     "ocid": "ocds-h6vhtk-07d102",
+     "id": "111510-2026",
+     "date": "2026-11-29T09:00:00Z",
+     "tag": [
+      "planning"
+     ],
+     "parties": [
+      {
+       "id": "GB-PPON-BRIS",
+       "name": "Bristol City Council",
+       "roles": [
+        "buyer"
+       ],
+       "address": {
+        "region": "UKK11"
+       }
+      }
+     ],
+     "buyer": {
+      "name": "Bristol City Council"
+     },
+     "tender": {
+      "title": "Supported Housing for Young People Pipeline",
+      "status": "planned",
+      "contractPeriod": {
+       "startDate": "2027-10-01",
+       "endDate": "2031-09-30"
+      },
+      "classification": {
+       "scheme": "CPV",
+       "id": "98341000"
+      },
+      "documents": [
+       {
+        "id": "111510-2026",
+        "documentType": "noticeDocument",
+        "noticeType": "UK1"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

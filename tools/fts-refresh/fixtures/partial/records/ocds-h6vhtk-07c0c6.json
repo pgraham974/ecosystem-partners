@@ -1,0 +1,54 @@
+{
+ "records": [
+  {
+   "ocid": "ocds-h6vhtk-07c0c6",
+   "releases": [
+    {
+     "ocid": "ocds-h6vhtk-07c0c6",
+     "id": "108312-2026",
+     "date": "2026-11-22T09:00:00Z",
+     "tag": [
+      "tender"
+     ],
+     "parties": [
+      {
+       "id": "GB-PPON-METR",
+       "name": "Metropolitan Borough Of Bury",
+       "roles": [
+        "buyer"
+       ],
+       "address": {
+        "region": "UKD7"
+       }
+      }
+     ],
+     "buyer": {
+      "name": "Metropolitan Borough Of Bury"
+     },
+     "tender": {
+      "title": "High Needs Supported Accommodation Service for Young People Aged From 16 Years - Strategic Partner",
+      "status": "active",
+      "tenderPeriod": {
+       "endDate": "2026-12-21T12:00:00Z"
+      },
+      "contractPeriod": {
+       "startDate": "2027-03-01",
+       "endDate": "2037-03-01"
+      },
+      "classification": {
+       "scheme": "CPV",
+       "id": "98341000"
+      },
+      "documents": [
+       {
+        "id": "108312-2026",
+        "documentType": "noticeDocument",
+        "noticeType": "UK4"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

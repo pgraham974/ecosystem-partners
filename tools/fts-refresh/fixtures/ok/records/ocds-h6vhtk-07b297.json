@@ -1,0 +1,97 @@
+{
+ "records": [
+  {
+   "ocid": "ocds-h6vhtk-07b297",
+   "releases": [
+    {
+     "ocid": "ocds-h6vhtk-07b297",
+     "id": "099001-2026",
+     "date": "2026-11-04T09:00:00Z",
+     "tag": [
+      "award"
+     ],
+     "parties": [
+      {
+       "id": "GB-PPON-ROCH",
+       "name": "Rochdale Borough Council",
+       "roles": [
+        "buyer"
+       ],
+       "address": {
+        "region": "UKD"
+       }
+      }
+     ],
+     "buyer": {
+      "name": "Rochdale Borough Council"
+     },
+     "tender": {
+      "title": "Family Dispersed Temporary Accommodation and Support Services",
+      "status": "complete",
+      "classification": {
+       "scheme": "CPV",
+       "id": "98341000"
+      },
+      "lots": [
+       {
+        "id": "1",
+        "title": "Self-contained units",
+        "contractPeriod": {
+         "endDate": "2027-03-31"
+        }
+       },
+       {
+        "id": "2",
+        "title": "Shared units",
+        "contractPeriod": {
+         "endDate": "2028-03-31"
+        }
+       }
+      ],
+      "documents": [
+       {
+        "id": "099001-2026",
+        "documentType": "noticeDocument",
+        "noticeType": "UK6"
+       }
+      ]
+     },
+     "awards": [
+      {
+       "id": "A1",
+       "relatedLots": [
+        "1"
+       ],
+       "status": "active",
+       "suppliers": [
+        {
+         "name": "Supplier One Ltd"
+        }
+       ],
+       "contractPeriod": {
+        "startDate": "2026-07-01",
+        "endDate": "2027-03-31"
+       }
+      },
+      {
+       "id": "A2",
+       "relatedLots": [
+        "2"
+       ],
+       "status": "active",
+       "suppliers": [
+        {
+         "name": "Supplier Two Ltd"
+        }
+       ],
+       "contractPeriod": {
+        "startDate": "2026-07-01",
+        "endDate": "2028-03-31"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
