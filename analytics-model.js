@@ -41,7 +41,7 @@
       const cells = ['1', '2', '3', '4'].map((key) => {
         const bed = built.rates.find((row) => row.key === key);
         if (!bed || bed.gapPercent == null) return {text: 'n/a', band: 'na', title: 'Not yet recorded'};
-        return {text: (bed.gapPercent > 0 ? '+' : '') + bed.gapPercent + '%', band: Model.gapBand(bed.gapPercent), title: bed.label + ' ' + money(Math.abs(bed.gap))};
+        return {text: (bed.gapPercent > 0 ? '+' : '') + Number(bed.gapPercent).toFixed(1) + '%', band: Model.gapBand(bed.gapPercent), title: bed.label + ' ' + money(Math.abs(bed.gap))};
       });
       return {id: area.id, label: area.label, cells};
     });

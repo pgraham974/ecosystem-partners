@@ -15,7 +15,7 @@
   function heatmap(pack) {
     const head = '<tr><th>Area</th><th>1 bed</th><th>2 bed</th><th>3 bed</th><th>4 bed</th></tr>';
     const body = pack.heatmap.map((row) => '<tr><th><button type="button" data-an-region="' + esc(row.id) + '">' + esc(row.label) + '</button></th>' + row.cells.map((cell) => '<td class="bd-gap ' + esc(cell.band) + '" title="' + esc(cell.title) + '">' + esc(cell.text) + '</td>').join('') + '</tr>').join('');
-    return '<section class="bd-rent an-pack"><h2>LHA gap by area</h2><p class="bd-src">Gap percent is LHA minus the ONS open market rent. Under 10% is green, 10 to 25% is amber, over 25% is red. n/a means one side is not recorded. Shared rooms have no ONS series.</p><table class="hm-table"><thead>' + head + '</thead><tbody>' + body + '</tbody></table></section>';
+    return '<section class="bd-rent an-pack"><h2>LHA gap by area</h2><p class="bd-src">Gap percent is LHA minus the ONS open market rent. Colour shows the size of the gap either way: under 10% is green, 10 to 25% is amber, over 25% is red. n/a means one side is not recorded. Shared rooms have no ONS series.</p><table class="hm-table"><thead>' + head + '</thead><tbody>' + body + '</tbody></table></section>';
   }
   function gapBars(pack) {
     const rows = pack.gaps.filter((row) => row.pounds != null);
@@ -63,10 +63,10 @@
     const max = Math.max(1, ...pack.demand.map((row) => row.units || 0));
     const marks = pack.demand.map((row, index) => {
       const r = row.units ? 8 + (row.units / max) * 28 : 8;
-      const cx = 30 + index * (pack.demand.length > 1 ? 220 / (pack.demand.length - 1) : 110);
+      const cx = 44 + index * (pack.demand.length > 1 ? 192 / (pack.demand.length - 1) : 96); // 44px side margin keeps the largest circle and its label inside the 280-wide view
       return '<g><circle cx="' + cx + '" cy="70" r="' + r.toFixed(1) + '" fill="' + (row.unverified ? 'none' : '#1f4d3a') + '" stroke="#1f4d3a" stroke-dasharray="' + (row.unverified ? '3 2' : '0') + '"/><text x="' + cx + '" y="118" text-anchor="middle" font-size="11">' + esc(row.name) + '</text><text x="' + cx + '" y="' + (70 - r - 4) + '" text-anchor="middle" font-size="10">' + (row.units ? esc(String(row.units)) : 'n/a') + '</text></g>';
     }).join('');
-    return '<section class="bd-targets an-pack"><h2>Demand signals</h2><svg viewBox="0 0 280 130" class="an-bubbles" role="img">' + marks + '</svg><p class="bd-src">Circle size is the stated unit count. A dashed circle is unverified. n/a means no unit count is recorded. This is not a supply comparison.</p><details><summary>Show detail</summary><ul>' + pack.demand.map((row) => '<li>' + esc(row.name) + '. ' + esc(row.note) + (row.units ? '. ' + row.units + ' units stated.' : '. Units not yet recorded.') + (row.unverified ? ' Unverified.' : '') + '</li>').join('') + '</ul></details></section>';
+    return '<section class="bd-targets an-pack"><h2>Demand signals</h2><svg viewBox="0 0 280 130" class="an-bubbles" role="img" aria-label="Demand signals by stated unit count: ' + esc(pack.demand.map((row) => row.name + ' ' + (row.units || 'n/a')).join(', ')) + '">' + marks + '</svg><p class="bd-src">Circle size is the stated unit count. A dashed circle is unverified. n/a means no unit count is recorded. This is not a supply comparison.</p><details><summary>Show detail</summary><ul>' + pack.demand.map((row) => '<li>' + esc(row.name) + '. ' + esc(row.note) + (row.units ? '. ' + row.units + ' units stated.' : '. Units not yet recorded.') + (row.unverified ? ' Unverified.' : '') + '</li>').join('') + '</ul></details></section>';
   }
   function concentration(pack) {
     const chart = pack.concentration;

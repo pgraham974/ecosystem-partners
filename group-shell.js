@@ -1017,11 +1017,11 @@
     const sig = FC_SIGNALS.find(s => s.key === row.signal);
     const date = row.predicted ? ukWhen(row.predicted.from) + ' to ' + ukWhen(row.predicted.to) : (row.keyDate ? ukWhen(row.keyDate) : 'Date not firm');
     const days = row.deadline ? Math.round((Date.parse(row.deadline) - Date.parse(today)) / 86400000) : null;
-    const reminder = row.signal === 'Live tender' && days >= 0 && days <= 30 && days !== null ? (days === 0 ? 'Closes today' : 'Closes in ' + days + (days === 1 ? ' day' : ' days')) : (row.predicted && row.predicted.from <= today ? (row.predicted.to < today ? 'Estimate passed' : 'Estimated window open') : '');
+    const reminder = row.signal === 'Live tender' && days >= 0 && days <= 30 && days !== null ? (days === 0 ? 'Closes today' : 'Closes in ' + days + (days === 1 ? ' day' : ' days')) : (row.predicted && row.predicted.from <= today ? (row.predicted.to < today ? 'Estimate passed' : 'Estimated window open') : (row.nextStep && row.nextStep.passed ? row.nextStep.note : ''));
     const sources = forecastSources(row);
     const value = typeof row.value_gbp === 'number' ? moneyPlain(row.value_gbp) : 'Not published';
     const facts = [
-      ['Notice type',row.notice_type],['Published',row.published && ukWhen(row.published)],['Start',row.start && ukWhen(row.start)],['End',row.end && ukWhen(row.end)],['Extensions',row.extension_text],
+      ['Notice type',row.notice_type],[row.nextStep ? row.nextStep.type : 'Next date',row.nextStep && (ukWhen(row.nextStep.date) + (row.nextStep.passed ? ' (passed)' : ''))],['Published',row.published && ukWhen(row.published)],['Start',row.start && ukWhen(row.start)],['End',row.end && ukWhen(row.end)],['Extensions',row.extension_text],
       ['If extended, estimated window',row.predictedIfExtended && (ukWhen(row.predictedIfExtended.from) + ' to ' + ukWhen(row.predictedIfExtended.to))],
       ['Current contract ends',row.incumbent_end && ukWhen(row.incumbent_end)],['Contract value',value],['Value basis',row.value_basis],['Homes or units stated',row.homes_or_units],['Term',row.lease_or_term_text],
       ['Current suppliers',(row.incumbent_suppliers && row.incumbent_suppliers.length ? row.incumbent_suppliers : (row.suppliers || [])).join(', ') + (row.supplier_count > (row.suppliers || []).length && (row.suppliers || []).length ? ' and ' + (row.supplier_count - row.suppliers.length) + ' more' : '')],['Buyer reference',row.buyer_ref],['Last checked',row.checked && ukWhen(row.checked)]

@@ -147,7 +147,7 @@
       schemes.push({
         id: 'fw-' + index,
         name: item.name,
-        short: item.name.length > 42 ? item.name.slice(0, 40) + '...' : item.name,
+        short: item.name.length > 42 ? item.name.slice(0, 41).replace(/\s+\S*$/, '').replace(/[\s,;:(-]+$/, '') + '…' : item.name,
         buyer: item.buyer || (records[0] && records[0].buyer) || '',
         type: classify((item.accom_type || '') + ' ' + item.name),
         status: item.status_n || 'Unknown',

@@ -2,6 +2,15 @@
 (function (root) {
   'use strict';
   const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+// Shorten at a word break and never leave an unclosed bracket ("CAS3 contracts (C..." becomes "CAS3 contracts…").
+const shortName = (name, max) => {
+  let text = String(name || '');
+  if (text.length <= max) return text;
+  text = text.replace(/\s*\([^)]*\)\s*/g, ' ').trim();
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max - 1);
+  return cut.slice(0, cut.lastIndexOf(' ') > max / 2 ? cut.lastIndexOf(' ') : cut.length).replace(/[\s,;:(-]+$/, '') + '…';
+};
   const tidy = (value) => String(value ?? '').replace(/\s*;\s*/g, '. ').replace(/[\u2014\u2013]/g, ', ');
   let screen = null;
   let hooks = {};
@@ -33,7 +42,7 @@
     }
     if (bed.gap == null) return 'Not yet recorded';
     const sign = bed.gap > 0 ? '+' : '';
-    return sign + root.BoardroomModel.money(bed.gap) + ' (' + (bed.gapPercent > 0 ? '+' : '') + bed.gapPercent + '%)';
+    return sign + root.BoardroomModel.money(bed.gap) + ' (' + (bed.gapPercent > 0 ? '+' : '') + Number(bed.gapPercent).toFixed(1) + '%)';
   }
   function xOf(iso) {
     const [year, month, day] = iso.split('-').map(Number);
@@ -173,8 +182,8 @@
     const watch = root.TriageModel && root.TriageModel.mergeWatch ? root.TriageModel.mergeWatch(watched, extra) : watched;
     const first = (watch.items || []).find((row) => row.date) || watch.items[0];
     const when = first && first.date ? root.BoardroomModel.ukDate(first.date) : '';
-    const label = first ? ((first.name.length > 36 ? first.name.slice(0, 34) + '...' : first.name) + (when ? ', ' + when : ', date not firm')) : 'Nothing in the next 18 months';
-    return '<button type="button" class="bd-count" data-go="triage" title="Open the upcoming frameworks watch"><b>' + watch.items.length + '</b><span>upcoming frameworks</span><span>' + esc(label) + '</span></button>';
+    const label = first ? (shortName(first.name, 36) + (when ? ', ' + when : ', date not firm')) : 'Nothing in the next 18 months';
+    return '<button type="button" class="bd-count" data-go="triage" title="' + esc(first ? first.name + ' - open the upcoming frameworks watch' : 'Open the upcoming frameworks watch') + '"><b>' + watch.items.length + '</b><span>upcoming frameworks</span><span>' + esc(label) + '</span></button>';
   }
   function pounds(value) {
     if (value == null || !Number.isFinite(Number(value))) return '';
@@ -197,7 +206,7 @@
     const omHigh = omValues.length ? Math.max(...omValues) : null;
     const widest = rates.filter((row) => row.gap != null).sort((a, b) => Math.abs(b.gap) - Math.abs(a.gap))[0];
     const take = widest
-      ? 'Widest gap: ' + widest.label + ', ' + pounds(Math.abs(widest.gap)) + ' pcm (' + Math.abs(widest.gapPercent) + '% ' + (widest.gap < 0 ? 'below open market' : 'above open market') + ').'
+      ? 'Widest gap: ' + widest.label + ', ' + pounds(Math.abs(widest.gap)) + ' pcm (' + Math.abs(widest.gapPercent).toFixed(1) + '% ' + (widest.gap < 0 ? 'below open market' : 'above open market') + ').'
       : 'Widest gap: not yet recorded.';
     const area = next.ons && next.ons.area ? next.ons.area + (next.ons.month ? ', ' + next.ons.month : '') : 'not yet recorded';
     const rows = rates.map((bed) => {
@@ -206,7 +215,7 @@
       const omTitle = !bed.onsLabel ? 'ONS does not publish a shared room rent' : 'Not yet recorded';
       const gapTitle = bed.gap == null ? 'Not yet recorded' : 'LHA minus open market';
       const gapText = bed.gap == null ? 'n/a' : ((bed.gap > 0 ? '+' : '') + pounds(bed.gap));
-      const pctText = bed.gapPercent == null ? 'n/a' : ((bed.gapPercent > 0 ? '+' : '') + bed.gapPercent + '%');
+      const pctText = bed.gapPercent == null ? 'n/a' : ((bed.gapPercent > 0 ? '+' : '') + Number(bed.gapPercent).toFixed(1) + '%');
       return '<tr' + (clickable ? ' data-bed="' + esc(bed.key) + '"' : '') + (active === bed.key ? ' class="on"' : '') + '>'
         + '<th scope="row" data-h="Beds">' + esc(bed.label) + '</th>'
         + '<td data-h="LHA 2026/27 (pcm)"' + (lhaMissing ? ' class="na" title="Not yet recorded"' : shade(bed.reference, lhaLow, lhaHigh)) + '>' + (lhaMissing ? 'n/a' : esc(pounds(bed.reference))) + '</td>'

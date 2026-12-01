@@ -57,4 +57,15 @@ test('signals are labelled, not invented', () => {
   assert.equal(F.signalOf({kind: 'expiry'}, today), 'Predicted');
   assert.equal(F.signalOf({kind: 'other'}, today), 'Not yet recorded');
 });
+test('an early notice whose next date has passed says so and stays an early notice', () => {
+  const tender = F.prepare({kind: 'engagement', next_date: '2026-11-13', next_date_type: 'Tender Publication Date (estimated)'}, today);
+  assert.equal(tender.signal, 'Likely');
+  assert.equal(tender.nextStep.passed, true);
+  assert.match(tender.nextStep.note, /Check for a new notice/);
+  const engagement = F.prepare({kind: 'engagement', next_date: '2026-08-07', next_date_type: 'Engagement Deadline Date'}, today);
+  assert.equal(engagement.nextStep.note, 'Engagement deadline passed');
+  const future = F.prepare({kind: 'pipeline', next_date: '2027-02-01', next_date_type: 'Engagement Deadline Date'}, today);
+  assert.equal(future.nextStep.passed, false);
+  assert.equal(F.prepare({kind: 'expiry', end: '2028-01-01', next_date: '2026-01-01'}, today).nextStep, null);
+});
 if (failed) process.exit(1);

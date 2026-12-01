@@ -48,13 +48,22 @@
     } else if (signal === 'Likely') {
       keyDate = iso(item.start) || iso(item.published);
       keyLabel = iso(item.start) ? 'Expected start' : 'Notice published';
+    }
+    // An early notice can carry a dated next step (engagement deadline or estimated tender date).
+    // Once that date passes, say so: the notice is not evidence that a tender is now open.
+    let nextStep = null;
+    if (signal === 'Likely' && iso(item.next_date)) {
+      const tenderDate = /tender|transparency/i.test(String(item.next_date_type || ''));
+      const passed = item.next_date < today;
+      nextStep = {date: item.next_date, type: String(item.next_date_type || 'Next date'), passed,
+        note: passed ? (tenderDate ? 'Expected tender date passed. Check for a new notice' : 'Engagement deadline passed') : ''};
     } else if (signal === 'Predicted' && end) {
       predicted = windowFor(end, item.framework === true);
       if (extEnd && extEnd > end) predictedIfExtended = windowFor(extEnd, item.framework === true);
       keyDate = predicted.from;
       keyLabel = 'Predicted notice window';
     }
-    return Object.assign({}, item, {signal, keyDate, keyLabel, predicted, predictedIfExtended});
+    return Object.assign({}, item, {signal, keyDate, keyLabel, predicted, predictedIfExtended, nextStep});
   }
   function inRegion(item, regionId) {
     if (!regionId || regionId === 'National') return true;
