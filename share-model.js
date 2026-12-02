@@ -15,6 +15,10 @@
   function norm(value) {
     return clean(value).toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim();
   }
+  // Legal-form words do not make a different firm: "X Ltd", "X Limited" and "X" are one supplier.
+  function firmKey(value) {
+    return norm(value).replace(/\b(limited|ltd|plc|llp|cic|cio)\b/g, ' ').replace(/^the\s+/, '').replace(/\s+/g, ' ').trim();
+  }
   function tidyName(value) {
     return clean(value).replace(/\s+t\/a\s+.*/i, '').replace(/\s+-\s+aasc$/i, '');
   }
@@ -69,17 +73,23 @@
     if (lots && typeof lots === 'object' && Object.keys(lots).length) {
       const counts = {};
       for (const names of Object.values(lots)) {
+        const seen = new Set();
         for (const name of names || []) {
-          const key = clean(name);
-          if (key) counts[key] = (counts[key] || 0) + 1;
+          const key = firmKey(name);
+          if (!key || seen.has(key)) continue; // one place per firm per lot
+          seen.add(key);
+          if (!counts[key]) counts[key] = {name: clean(name), amount: 0};
+          counts[key].amount += 1;
         }
       }
-      const rows = Object.keys(counts).map((name) => ({name, amount: counts[name]}));
+      const rows = Object.values(counts);
       if (rows.length) return {metric: 'lots', rows, total: rows.reduce((sum, row) => sum + row.amount, 0)};
     }
     const text = clean(record.suppliers);
     if (!text || incomplete(text)) return null;
-    const names = splitNames(text);
+    const byKey = new Map();
+    for (const name of splitNames(text)) if (firmKey(name) && !byKey.has(firmKey(name))) byKey.set(firmKey(name), name);
+    const names = [...byKey.values()];
     if (!names.length) return null;
     if (names.length === 1 && typeof record.value === 'number' && record.value > 0) {
       return {metric: 'value', rows: [{name: names[0], amount: record.value}], total: record.value};
@@ -103,8 +113,10 @@
   function rollup(rows) {
     const groups = {};
     for (const row of rows) {
-      if (!groups[row.group]) groups[row.group] = {name: row.group, amount: 0, entities: {}, contracts: []};
-      const group = groups[row.group];
+      const key = firmKey(row.group) || row.group;
+      if (!groups[key]) groups[key] = {name: row.group, amount: 0, entities: {}, contracts: []};
+      const group = groups[key];
+      if (row.group.length < group.name.length) group.name = row.group; // show the plainest spelling
       group.amount += row.amount;
       group.entities[row.entity] = true;
       group.contracts.push(row.contract);
@@ -195,5 +207,5 @@
       otherMetrics: [...new Set(other.map((contract) => contract.metricLabel))]
     };
   }
-  root.ShareModel = Object.freeze({build, groupFor, LABELS});
+  root.ShareModel = Object.freeze({firmKey, build, groupFor, LABELS});
 })(typeof window !== 'undefined' ? window : globalThis);

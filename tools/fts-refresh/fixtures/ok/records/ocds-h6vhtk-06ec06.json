@@ -1,0 +1,92 @@
+{
+ "records": [
+  {
+   "ocid": "ocds-h6vhtk-06ec06",
+   "releases": [
+    {
+     "ocid": "ocds-h6vhtk-06ec06",
+     "id": "071234-2026",
+     "date": "2026-06-10T09:00:00Z",
+     "tag": [
+      "planning"
+     ],
+     "parties": [
+      {
+       "id": "GB-PPON-TRAF",
+       "name": "Trafford Council",
+       "roles": [
+        "buyer"
+       ],
+       "address": {
+        "region": "UKD33"
+       }
+      }
+     ],
+     "buyer": {
+      "name": "Trafford Council"
+     },
+     "tender": {
+      "title": "Provision of Domestic Abuse Safe Accommodation - Soft Market Testing",
+      "status": "planned",
+      "classification": {
+       "scheme": "CPV",
+       "id": "98341000"
+      },
+      "documents": [
+       {
+        "id": "071234-2026",
+        "documentType": "noticeDocument",
+        "noticeType": "UK2"
+       }
+      ]
+     }
+    },
+    {
+     "ocid": "ocds-h6vhtk-06ec06",
+     "id": "111200-2026",
+     "date": "2026-11-27T09:00:00Z",
+     "tag": [
+      "tender"
+     ],
+     "parties": [
+      {
+       "id": "GB-PPON-TRAF",
+       "name": "Trafford Council",
+       "roles": [
+        "buyer"
+       ],
+       "address": {
+        "region": "UKD33"
+       }
+      }
+     ],
+     "buyer": {
+      "name": "Trafford Council"
+     },
+     "tender": {
+      "title": "Provision of Domestic Abuse Safe Accommodation - Soft Market Testing",
+      "status": "active",
+      "tenderPeriod": {
+       "endDate": "2027-02-10T12:00:00Z"
+      },
+      "contractPeriod": {
+       "startDate": "2027-06-01",
+       "endDate": "2030-05-31"
+      },
+      "classification": {
+       "scheme": "CPV",
+       "id": "98341000"
+      },
+      "documents": [
+       {
+        "id": "111200-2026",
+        "documentType": "noticeDocument",
+        "noticeType": "UK4"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

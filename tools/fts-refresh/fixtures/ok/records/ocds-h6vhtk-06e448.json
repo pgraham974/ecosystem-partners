@@ -1,0 +1,122 @@
+{
+ "records": [
+  {
+   "ocid": "ocds-h6vhtk-06e448",
+   "releases": [
+    {
+     "ocid": "ocds-h6vhtk-06e448",
+     "id": "041100-2025",
+     "date": "2026-03-19T09:00:00Z",
+     "tag": [
+      "award"
+     ],
+     "parties": [
+      {
+       "id": "GB-PPON-WIRR",
+       "name": "Wirral Council",
+       "roles": [
+        "buyer"
+       ],
+       "address": {
+        "region": "UKG31"
+       }
+      }
+     ],
+     "buyer": {
+      "name": "Wirral Council"
+     },
+     "tender": {
+      "title": "Supported Lodgings for Homeless 16-21 year olds",
+      "status": "complete",
+      "classification": {
+       "scheme": "CPV",
+       "id": "98341000"
+      },
+      "documents": [
+       {
+        "id": "041100-2025",
+        "documentType": "noticeDocument",
+        "noticeType": "UK6"
+       }
+      ]
+     },
+     "awards": [
+      {
+       "id": "1",
+       "status": "active",
+       "suppliers": [
+        {
+         "name": "LOCAL SOLUTIONS"
+        }
+       ],
+       "contractPeriod": {
+        "startDate": "2026-04-01",
+        "endDate": "2026-12-31"
+       }
+      }
+     ]
+    },
+    {
+     "ocid": "ocds-h6vhtk-06e448",
+     "id": "110400-2026",
+     "date": "2026-11-26T09:00:00Z",
+     "tag": [
+      "contract"
+     ],
+     "parties": [
+      {
+       "id": "GB-PPON-WIRR",
+       "name": "Wirral Council",
+       "roles": [
+        "buyer"
+       ],
+       "address": {
+        "region": "UKG31"
+       }
+      }
+     ],
+     "buyer": {
+      "name": "Wirral Council"
+     },
+     "tender": {
+      "title": "Supported Lodgings for Homeless 16-21 year olds",
+      "status": "complete",
+      "classification": {
+       "scheme": "CPV",
+       "id": "98341000"
+      },
+      "documents": [
+       {
+        "id": "110400-2026",
+        "documentType": "noticeDocument",
+        "noticeType": "UK7"
+       }
+      ]
+     },
+     "awards": [
+      {
+       "id": "1",
+       "status": "active",
+       "suppliers": [
+        {
+         "name": "LOCAL SOLUTIONS"
+        }
+       ]
+      }
+     ],
+     "contracts": [
+      {
+       "id": "C1",
+       "awardID": "1",
+       "status": "active",
+       "period": {
+        "startDate": "2026-04-01",
+        "endDate": "2027-06-30"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

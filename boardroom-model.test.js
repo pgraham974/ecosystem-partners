@@ -81,8 +81,12 @@ test('Deals areas use their own BRMA and do not copy Manchester', () => {
   assert.equal(liv.region.reference, 'Greater Liverpool');
   assert.equal(liv.rates.find((row) => row.key === '2').reference, 595);
   assert.equal(liv.rates.find((row) => row.key === '2').omr, 840);
-  assert.equal(liv.contracts.schemes, 0);
-  assert.equal(liv.lights.find((row) => row.label === 'Operator coverage').detail, 'Not yet recorded');
+  // Liverpool counts only its own framework records (Knowsley since the 1 Dec 2026 BiP check), never Manchester's.
+  const livOwn = input.frameworks.items.filter((f) => (f.regions || []).includes('LIV')).length;
+  assert.equal(liv.contracts.schemes, livOwn);
+  assert.ok(liv.contracts.schemes < Model.build({...input, region: 'GM'}).contracts.schemes);
+  // A Liverpool scheme is on file but names no operators yet, which is 'None recorded' rather than 'Not yet recorded'.
+  assert.equal(liv.lights.find((row) => row.label === 'Operator coverage').detail, livOwn ? 'None recorded' : 'Not yet recorded');
   const gla = Model.build({...input, region: 'GLA', ons});
   assert.equal(gla.rates.find((row) => row.key === '2').reference, 850);
   assert.equal(gla.region.reference, 'Greater Glasgow');

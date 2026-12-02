@@ -1,0 +1,494 @@
+{
+ "updated": "2026-11-30",
+ "source": "BiP Intelligence (existing linked records), Find a Tender, Contracts Finder, Public Contracts Scotland and council records. Cross-posted notices are grouped with their source links.",
+ "items": [
+  {
+   "id": "FC-001",
+   "title": "Emergency Accommodation (4 short contracts)",
+   "buyer": "Oldham Metropolitan Borough Council",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2025-12-23",
+   "deadline": null,
+   "start": "2025-12-24",
+   "end": "2026-12-24",
+   "extension_text": "4 separate contracts end 24 Dec 2026, 22 Jan 2027, 23 Feb 2027, 30 Apr 2027. The window shown uses the earliest",
+   "extension_end": null,
+   "value_gbp": 790108.02,
+   "value_basis": "Combined value of 4 related contracts on BiP (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Dacy Care Ltd",
+    "Willow Tree Support Limited"
+   ],
+   "supplier_count": 2,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Pursue",
+   "reason": "Property-based contract in a priority area that ends by Nov 2028, so a re-tender is a chance for Mack to get on and for Laurito homes to be supplied into it.",
+   "mack_named": false,
+   "links": {
+    "bip_record": null,
+    "framework_item": null
+   },
+   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5470923878",
+   "fts": "",
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5470923878",
+    "https://app.bipintelligence.com/ui/opportunities/award/5512274932",
+    "https://app.bipintelligence.com/ui/opportunities/award/5582482943",
+    "https://app.bipintelligence.com/ui/opportunities/award/5735228920"
+   ],
+   "merged_ids": [
+    "FC-001",
+    "FC-002",
+    "FC-003",
+    "FC-007"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5470923878",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5512274932",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5582482943",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5735228920",
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "FC-005",
+   "title": "Family Dispersed Temporary Accommodation and Support Services",
+   "buyer": "Rochdale Borough Council",
+   "region": "GM",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2026-11-04",
+   "deadline": null,
+   "start": "2026-07-01",
+   "end": "2027-03-31",
+   "extension_text": "6 contracts or lots end 2027-03-31, 2027-03-31, 2027-03-31, 2027-03-31, 2027-03-31, 2027-03-31",
+   "extension_end": null,
+   "value_gbp": 77933,
+   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Stepping Stone Projects"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": true,
+   "relevance": "Pursue",
+   "reason": "Property-based contract in a priority area that ends by Nov 2028, so a re-tender is a chance for Mack to get on and for Laurito homes to be supplied into it.",
+   "mack_named": false,
+   "links": {
+    "bip_record": null,
+    "framework_item": null
+   },
+   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/6038027663",
+   "fts": "",
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/6038027663"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/6038027663",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07b297",
+     "ref": "ocds-h6vhtk-07b297"
+    }
+   ],
+   "merged_ids": [
+    "FC-005",
+    "FTS-070"
+   ],
+   "ocid": "ocds-h6vhtk-07b297"
+  },
+  {
+   "id": "FC-008",
+   "title": "Provision of Domestic Abuse Safe Accommodation - Soft Market Testing",
+   "buyer": "Trafford Council",
+   "region": "GM",
+   "kind": "engagement",
+   "notice_type": "UK2 Preliminary market engagement",
+   "published": "2026-08-26",
+   "deadline": null,
+   "start": "2027-04-01",
+   "end": "2028-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 1787795,
+   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Other",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Pursue",
+   "reason": "Property-based accommodation route in a priority area, so Mack could bid for it or supply homes into it and Laurito homes could be leased to it.",
+   "mack_named": false,
+   "links": {
+    "bip_record": null,
+    "framework_item": null
+   },
+   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/5998549128",
+   "fts": "",
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/5998549128"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/5998549128",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06ec06",
+     "ref": "ocds-h6vhtk-06ec06"
+    }
+   ],
+   "merged_ids": [
+    "FC-008",
+    "FTS-028"
+   ],
+   "ocid": "ocds-h6vhtk-06ec06"
+  },
+  {
+   "id": "FC-036",
+   "title": "Open Framework for Prevention Accommodation and Housing Support Services",
+   "buyer": "Rochdale Borough Council",
+   "region": "GM",
+   "kind": "tender",
+   "notice_type": "UK4 Tender",
+   "published": "2026-11-23",
+   "deadline": "2027-01-05",
+   "start": "2027-04-01",
+   "end": "2033-03-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 5310000,
+   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "framework": true,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Pursue",
+   "reason": "Open framework for prevention accommodation in Rochdale with a live deadline of 5 Jan 2027, a direct route for Mack to get on a Greater Manchester accommodation framework.",
+   "mack_named": false,
+   "links": {
+    "bip_record": "BE-23",
+    "framework_item": "Rochdale Open Framework for Prevention Accommodation and Housing Support Services"
+   },
+   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6045702023",
+   "fts": "",
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6045702023"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6045702023",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c16c",
+     "ref": "ocds-h6vhtk-07c16c"
+    }
+   ],
+   "merged_ids": [
+    "FC-036",
+    "FTS-019"
+   ],
+   "ocid": "ocds-h6vhtk-07c16c"
+  },
+  {
+   "id": "FC-039",
+   "title": "High Needs Supported Accommodation Service for Young People Aged From 16 Years - Strategic Partner",
+   "buyer": "Metropolitan Borough Of Bury",
+   "region": "GM",
+   "kind": "tender",
+   "notice_type": "UK4 Tender",
+   "published": "2026-11-22",
+   "deadline": "2026-12-21",
+   "start": "2027-03-01",
+   "end": "2037-03-01",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 13000000,
+   "value_basis": "Value on BiP summary (estimate or award value as published, not committed spend)",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Pursue",
+   "reason": "Property-based accommodation route in a priority area, so Mack could bid for it or supply homes into it and Laurito homes could be leased to it.",
+   "mack_named": false,
+   "links": {
+    "bip_record": "BE-25",
+    "framework_item": "Bury High Needs Supported Accommodation for Young People 16+ (Strategic Partner)"
+   },
+   "bip_url": "https://app.bipintelligence.com/ui/opportunities/notice/6045034102",
+   "fts": "",
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/notice/6045034102"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/notice/6045034102",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c0c6",
+     "ref": "ocds-h6vhtk-07c0c6"
+    }
+   ],
+   "merged_ids": [
+    "FC-039",
+    "FTS-015"
+   ],
+   "ocid": "ocds-h6vhtk-07c0c6"
+  },
+  {
+   "id": "FC-047",
+   "title": "B&NES Homelessness Prevention: Young People Supported Accommodation (2 contracts, Curo)",
+   "buyer": "Bath & North East Somerset Council",
+   "region": "BRS",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2026-04-01",
+   "deadline": null,
+   "start": "2026-04-01",
+   "end": "2028-03-31",
+   "extension_text": "2 separate contracts end 31 Mar 2028, 31 Mar 2028. The window shown uses the earliest",
+   "extension_end": null,
+   "value_gbp": 338364,
+   "value_basis": "Combined value of 2 related contracts on BiP (not committed spend)",
+   "framework": false,
+   "suppliers": [
+    "Curo choice"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Pursue",
+   "reason": "Property-based contract in a priority area that ends by Nov 2028, so a re-tender is a chance for Mack to get on and for Laurito homes to be supplied into it.",
+   "mack_named": false,
+   "links": {
+    "bip_record": null,
+    "framework_item": null
+   },
+   "bip_url": "https://app.bipintelligence.com/ui/opportunities/award/5675521374",
+   "fts": "",
+   "checked": "2026-11-30",
+   "bip_urls": [
+    "https://app.bipintelligence.com/ui/opportunities/award/5675521374",
+    "https://app.bipintelligence.com/ui/opportunities/award/5675718748"
+   ],
+   "merged_ids": [
+    "FC-047",
+    "FC-064",
+    "FTS-074",
+    "FTS-075"
+   ],
+   "sources": [
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5675521374",
+     "ref": ""
+    },
+    {
+     "name": "BiP",
+     "url": "https://app.bipintelligence.com/ui/opportunities/award/5675718748",
+     "ref": ""
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067984",
+     "ref": "ocds-h6vhtk-067984"
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-067977",
+     "ref": "ocds-h6vhtk-067977"
+    }
+   ],
+   "ocid": "ocds-h6vhtk-067984"
+  },
+  {
+   "id": "FTS-006",
+   "title": "Rough Sleeping Assertive Outreach and Support Service",
+   "buyer": "Liverpool City Council",
+   "region": "LIV",
+   "kind": "engagement",
+   "notice_type": "UK3 Planned procurement",
+   "published": null,
+   "deadline": null,
+   "start": "2027-05-01",
+   "end": "2029-05-01",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "Estimated value on Find a Tender (exc. VAT where given), not committed",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Temporary accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "next_date_type": "Tender Publication Date (estimated)",
+   "next_date": "2026-11-13",
+   "fts": "",
+   "ocid": "ocds-h6vhtk-078138",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-078138",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-078138",
+     "ref": "ocds-h6vhtk-078138"
+    }
+   ],
+   "merged_ids": [
+    "FTS-006"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "id": "FTS-107",
+   "title": "Supported Lodgings for Homeless 16-21 year olds",
+   "buyer": "Wirral Council",
+   "region": "LIV",
+   "kind": "expiry",
+   "notice_type": "Contract award",
+   "published": "2026-03-19",
+   "deadline": null,
+   "start": "2026-04-01",
+   "end": "2026-12-31",
+   "extension_text": "",
+   "extension_end": null,
+   "value_gbp": 145640.52,
+   "value_basis": "Contract value on Find a Tender",
+   "framework": false,
+   "suppliers": [
+    "LOCAL SOLUTIONS"
+   ],
+   "supplier_count": 1,
+   "accom_type": "Young people",
+   "homes_or_units": null,
+   "lease_or_term_text": "",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "reason": "Accommodation-related but service-led, outside the priority areas, or terms unclear, so watch rather than act now.",
+   "mack_named": false,
+   "fts": "",
+   "ocid": "ocds-h6vhtk-06e448",
+   "source": "Find a Tender",
+   "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06e448",
+   "checked": "2026-11-30",
+   "sources": [
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06e448",
+     "ref": "ocds-h6vhtk-06e448"
+    }
+   ],
+   "merged_ids": [
+    "FTS-107"
+   ],
+   "bip_urls": [],
+   "bip_url": ""
+  },
+  {
+   "buyer": "The City of Edinburgh Council",
+   "published": "2026-11-12",
+   "deadline": "2026-12-14",
+   "start": "2027-04-01",
+   "end": null,
+   "extension_text": "Council options of 2 years and 12 months, per section II.2.14 of the notice.",
+   "extension_end": null,
+   "value_gbp": null,
+   "value_basis": "",
+   "framework": false,
+   "suppliers": [],
+   "supplier_count": 0,
+   "accom_type": "Supported accommodation",
+   "homes_or_units": null,
+   "lease_or_term_text": "Three-year initial service term from 1 Apr 2027. Not a landlord lease term.",
+   "self_contained": null,
+   "relevance": "Monitor",
+   "mack_named": false,
+   "bip_url": "",
+   "bip_urls": [],
+   "merged_ids": [
+    "PCS-CT1875"
+   ],
+   "checked": "2026-11-30",
+   "id": "PCS-CT1875",
+   "title": "Year-round Welcome Centre",
+   "region": "EDI",
+   "kind": "tender",
+   "notice_type": "F21 Contract notice",
+   "reason": "Open tender to replace the current rough-sleeping welcome centre. It bundles short-stay accommodation and support under one operator. No stand-alone property supply route verified. Bids due 14 Dec 2026 at noon.",
+   "sources": [
+    {
+     "name": "Public Contracts Scotland",
+     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568711",
+     "ref": "NOV568711"
+    },
+    {
+     "name": "Find a Tender",
+     "url": "https://www.find-tender.service.gov.uk/Notice/107683-2026",
+     "ref": "107683-2026"
+    }
+   ],
+   "ocid": "ocds-h6vhtk-06db94",
+   "buyer_ref": "CT1875"
+  }
+ ]
+}

@@ -60,8 +60,19 @@ test('real Greater Manchester share uses only supplier-level awards', () => {
   assert.ok(built.skipped.length > 0);
   const bristol = Share.build({region: {id: 'BRS', label: 'Bristol', bip: ['UKK11']}, opps: v4.opps, bip: v4.bip});
   assert.equal(bristol.metric, 'awards');
-  assert.ok(bristol.groups.every((row) => row.share === 14.3));
+  // 30 Nov 2026 BiP refresh: BE-07 plus BE-30. Ashley holds an award on each, under two spellings.
+  assert.equal(bristol.groups.length, 10);
+  assert.equal(bristol.groups[0].name, 'Ashley Community & Housing');
+  assert.equal(bristol.groups[0].share, 18.2);
+  assert.equal(bristol.groups.filter((row) => /^Ashley/.test(row.name)).length, 1);
+  assert.ok(bristol.groups.slice(1).every((row) => row.share === 9.1));
   assert.equal(bristol.groups.some((row) => row.name === 'Places for People Living+'), true);
   assert.equal(bristol.groups.some((row) => /Great Places/.test(row.name)), false);
+});
+test('legal-form words do not split one firm into two', () => {
+  assert.equal(Share.firmKey('Access2homes Ltd'), Share.firmKey('Access2homes Limited'));
+  assert.equal(Share.firmKey('The Housing Network'), Share.firmKey('Housing Network Ltd'));
+  const built = Share.build({region: {id: 'GM', label: 'GM', bip: ['UKD3']}, opps: [], bip: [{id: 'X', region: 'UKD3', suppliers: 'Acme Homes Ltd; Acme Homes Limited; Beta Care'}]});
+  assert.equal(built.groups.length, 2);
 });
 if (failed) process.exit(1);

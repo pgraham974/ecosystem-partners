@@ -1,0 +1,53 @@
+{
+ "records": [
+  {
+   "ocid": "ocds-h6vhtk-06db94",
+   "releases": [
+    {
+     "ocid": "ocds-h6vhtk-06db94",
+     "id": "107683-2026",
+     "date": "2026-11-12T09:00:00Z",
+     "tag": [
+      "tender"
+     ],
+     "parties": [
+      {
+       "id": "GB-PPON-THE ",
+       "name": "The City of Edinburgh Council",
+       "roles": [
+        "buyer"
+       ],
+       "address": {
+        "region": "UKM75"
+       }
+      }
+     ],
+     "buyer": {
+      "name": "The City of Edinburgh Council"
+     },
+     "tender": {
+      "title": "Year-round Welcome Centre",
+      "status": "active",
+      "tenderPeriod": {
+       "endDate": "2026-12-14T12:00:00Z"
+      },
+      "contractPeriod": {
+       "startDate": "2027-04-01"
+      },
+      "classification": {
+       "scheme": "CPV",
+       "id": "85311000"
+      },
+      "documents": [
+       {
+        "id": "107683-2026",
+        "documentType": "noticeDocument",
+        "noticeType": "F21"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

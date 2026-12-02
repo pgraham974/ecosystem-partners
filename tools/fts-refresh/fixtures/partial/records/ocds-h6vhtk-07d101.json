@@ -1,0 +1,75 @@
+{
+ "records": [
+  {
+   "ocid": "ocds-h6vhtk-07d101",
+   "releases": [
+    {
+     "ocid": "ocds-h6vhtk-07d101",
+     "id": "111500-2026",
+     "date": "2026-11-29T09:00:00Z",
+     "tag": [
+      "tender"
+     ],
+     "parties": [
+      {
+       "id": "GB-PPON-SALF",
+       "name": "Salford City Council",
+       "roles": [
+        "buyer"
+       ],
+       "address": {
+        "region": "UKD34"
+       }
+      }
+     ],
+     "buyer": {
+      "name": "Salford City Council"
+     },
+     "tender": {
+      "title": "Leased Temporary Accommodation for Families",
+      "description": "Self-contained homes leased for households owed a homelessness duty.",
+      "status": "active",
+      "tenderPeriod": {
+       "endDate": "2027-01-25T12:00:00Z"
+      },
+      "contractPeriod": {
+       "startDate": "2027-04-01",
+       "endDate": "2032-03-31"
+      },
+      "value": {
+       "amount": 12000000,
+       "currency": "GBP"
+      },
+      "classification": {
+       "scheme": "CPV",
+       "id": "98341000"
+      },
+      "lots": [
+       {
+        "id": "1",
+        "title": "Salford (North)",
+        "value": {
+         "amount": 7000000
+        }
+       },
+       {
+        "id": "2",
+        "title": "Salford (South)",
+        "value": {
+         "amount": 5000000
+        }
+       }
+      ],
+      "documents": [
+       {
+        "id": "111500-2026",
+        "documentType": "noticeDocument",
+        "noticeType": "UK4"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

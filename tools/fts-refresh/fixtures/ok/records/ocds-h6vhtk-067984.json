@@ -1,0 +1,66 @@
+{
+ "records": [
+  {
+   "ocid": "ocds-h6vhtk-067984",
+   "releases": [
+    {
+     "ocid": "ocds-h6vhtk-067984",
+     "id": "031001-2026",
+     "date": "2026-04-01T09:00:00Z",
+     "tag": [
+      "award"
+     ],
+     "parties": [
+      {
+       "id": "GB-PPON-BATH",
+       "name": "Bath & North East Somerset Council",
+       "roles": [
+        "buyer"
+       ],
+       "address": {
+        "region": "UKK12"
+       }
+      }
+     ],
+     "buyer": {
+      "name": "Bath & North East Somerset Council"
+     },
+     "tender": {
+      "title": "B&NES Homelessness Prevention: Young People Supported Accommodation (2 contracts, Curo)",
+      "status": "complete",
+      "classification": {
+       "scheme": "CPV",
+       "id": "98341000"
+      },
+      "documents": [
+       {
+        "id": "031001-2026",
+        "documentType": "noticeDocument",
+        "noticeType": "UK6"
+       }
+      ]
+     },
+     "awards": [
+      {
+       "id": "1",
+       "status": "active",
+       "suppliers": [
+        {
+         "name": "Curo Choice"
+        }
+       ],
+       "contractPeriod": {
+        "startDate": "2026-04-01",
+        "endDate": "2028-03-31"
+       },
+       "value": {
+        "amount": 169182,
+        "currency": "GBP"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
