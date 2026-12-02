@@ -1013,6 +1013,14 @@
     const seen = new Set();
     return sources.filter(s => !seen.has(short[s.name] || s.name) && seen.add(short[s.name] || s.name)).map(s => '<a class="fc-link" href="' + esc(s.url) + '" target="_blank" rel="noopener" aria-label="Open ' + esc(s.name) + ' source in a new tab">' + esc(short[s.name] || s.name) + ' ↗</a>').join('');
   }
+  // Lease and rent terms as the BiP notice states them (2 Dec 2026 sweep). "Not stated" fields are left out, except lease type and where the full terms are.
+  function leaseFacts(d) {
+    if (!d) return [];
+    const said = (v) => v && !/^not stated/i.test(String(v).trim()) ? v : '';
+    return [['Lease type', d.lease_type || 'Not stated'], ['Who holds the lease', said(d.lease_holder)], ['Term (notice)', said(d.term)], ['Breaks and extensions', said(d.breaks_extensions)],
+      ['Rent basis', said(d.rent_basis)], ['Rent stated', said(d.rent_level)], ['Units', said(d.units)], ['Repairs', said(d.repairs)], ['Voids', said(d.voids)], ['Furnishing and bills', said(d.furnishing_bills)],
+      ['Where the full terms are', d.where_terms_live]];
+  }
   function forecastRow(row, today) {
     const sig = FC_SIGNALS.find(s => s.key === row.signal);
     const date = row.predicted ? ukWhen(row.predicted.from) + ' to ' + ukWhen(row.predicted.to) : (row.keyDate ? ukWhen(row.keyDate) : 'Date not firm');
@@ -1023,7 +1031,7 @@
     const facts = [
       ['Notice type',row.notice_type],[row.nextStep ? row.nextStep.type : 'Next date',row.nextStep && (ukWhen(row.nextStep.date) + (row.nextStep.passed ? ' (passed)' : ''))],['Published',row.published && ukWhen(row.published)],['Start',row.start && ukWhen(row.start)],['End',row.end && ukWhen(row.end)],['Extensions',row.extension_text],
       ['If extended, estimated window',row.predictedIfExtended && (ukWhen(row.predictedIfExtended.from) + ' to ' + ukWhen(row.predictedIfExtended.to))],
-      ['Current contract ends',row.incumbent_end && ukWhen(row.incumbent_end)],['Contract value',value],['Value basis',row.value_basis],['Homes or units stated',row.homes_or_units],['Term',row.lease_or_term_text],
+      ['Current contract ends',row.incumbent_end && ukWhen(row.incumbent_end)],...leaseFacts(row.lease_detail),['Contract value',value],['Value basis',row.value_basis],['Homes or units stated',row.homes_or_units],['Term',row.lease_or_term_text],
       ['Current suppliers',(row.incumbent_suppliers && row.incumbent_suppliers.length ? row.incumbent_suppliers : (row.suppliers || [])).join(', ') + (row.supplier_count > (row.suppliers || []).length && (row.suppliers || []).length ? ' and ' + (row.supplier_count - row.suppliers.length) + ' more' : '')],['Buyer reference',row.buyer_ref],['Last checked',row.checked && ukWhen(row.checked)]
     ].filter(([,v]) => v).map(([k,v]) => '<div><dt>' + esc(k) + '</dt><dd>' + shown(v) + '</dd></div>').join('');
     return '<article class="fc-row fc-' + (sig ? sig.tone : 'other') + '" data-fc-id="' + esc(row.id) + '"><div class="fc-row-main"><div class="fc-row-copy"><div class="fc-meta"><span class="fc-type">' + esc(sig ? sig.label : row.signal) + '</span><span class="fc-relevance">' + esc(row.relevance || '') + '</span>' + (row.mack_named ? '<span class="fc-relevance">Mack named</span>' : '') + '</div><h3>' + shown(row.title) + '</h3><p class="fc-buyer">' + shown(row.buyer) + (row.region === 'National' ? ' · National' : '') + '</p><p class="fc-why">' + shown(row.reason || 'No reason recorded.') + '</p></div><div class="fc-date"><span>' + esc(row.keyLabel || 'Date') + '</span><strong>' + esc(date) + '</strong>' + (reminder ? '<small>' + esc(reminder) + '</small>' : '') + '</div></div><div class="fc-links">' + forecastChips(sources) + '</div>' + asRendered(row) + '<details class="fc-evidence"><summary>Evidence and terms</summary><dl>' + facts + '</dl>' + (sources.length ? '<ul aria-label="All source links">' + sources.map(s => '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + shown(s.name) + (s.ref ? ' · ' + shown(s.ref) : '') + ' ↗</a></li>').join('') + '</ul>' : '') + '</details></article>';
