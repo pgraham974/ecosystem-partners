@@ -1,7 +1,7 @@
 /* Mack Living commercial cards. Values are copied from the loaded files. Missing terms stay not stated or to confirm. */
 (function (root) {
   'use strict';
-  const REGION = {GM: 'Greater Manchester', BRS: 'Bristol / West', GLOS: 'Gloucestershire', TEES: 'Teesside'};
+  const REGION = {GM: 'Greater Manchester', BRS: 'Bristol / West', GLOS: 'Gloucestershire', TEES: 'Teesside', LIV: 'Liverpool City Region', CHS: 'Cheshire', BIR: 'West Midlands', GLA: 'Glasgow', EDI: 'Edinburgh'};
   const NOT_STATED = 'not stated';
   const TO_CONFIRM = 'to confirm';
 

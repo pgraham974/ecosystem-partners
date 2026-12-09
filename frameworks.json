@@ -4224,8 +4224,438 @@
       "contact_gap": "Mailbox only: commercial.services@gloucestershire.gov.uk.",
       "contacts_checked": "2026-12-09",
       "status_checked": "2026-12-09"
+    },
+    {
+      "name": "Liverpool Temporary and Permanent Accommodation (DN781727, 6 lots by bedroom size and HMO)",
+      "buyer": "Liverpool City Council",
+      "accom_type": "Temporary accommodation for homeless households, with a guaranteed share becoming permanent accommodation. L1 1-bed; L2 2-bed; L3 3-bed; L4 4-bed; L5 5-6 bed; L6 HMO",
+      "geography": "Liverpool",
+      "regions": [
+        "LIV"
+      ],
+      "route": "Competitive tender, 6 lots, five years plus up to two",
+      "status": "Awarded. Contract notice Nov 2025 (EOI end 10 Dec 2025); award published 14 Aug 2026 to 4 providers.",
+      "start": "2026-07-01",
+      "end": "2031-06-30",
+      "extensions": "Up to 2 years (contract notice)",
+      "next_window": "Not stated",
+      "value_gbp": 182511000,
+      "value_text": "GBP182.5m awarded (GBP191.1m estimated at notice)",
+      "suppliers": [
+        "Clear Path Homes Limited",
+        "Regency Hotel Group Limited",
+        "Unity Investment Group Ltd",
+        "We Regenerate Limited"
+      ],
+      "investor_route": "Partner-led",
+      "lease_terms": "Not stated",
+      "sources": [
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/award/5950127318",
+          "date": "2026-08-14",
+          "title": "BIP award 5950127318: Temporary and Permanent Accommodation"
+        },
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/5406989180",
+          "date": "2025-11-17",
+          "title": "BIP notice 5406989180: contract notice DN781727"
+        }
+      ],
+      "confidence": "H",
+      "notes": "",
+      "status_n": "Live (closed to new)",
+      "route_detail": "Supply homes to one of the four awarded providers.",
+      "contacts": [
+        {
+          "name": "Ranjana Kapur",
+          "role": "Contact on the contract notice",
+          "organisation": "Liverpool City Council",
+          "email": "Ranjana.Kapur@liverpool.gov.uk",
+          "phone": "01513512940",
+          "url": "https://procontract.due-north.com/Advert?advertId=a252ff1d-92c0-f011-813a-005056b64545",
+          "purpose": "Procurement queries",
+          "source_url": "https://app.bipintelligence.com/ui/opportunities/notice/5406989180",
+          "source_title": "Contract notice DN781727",
+          "evidence_date": "2025-11-17",
+          "checked_date": "2026-12-09",
+          "limitations": "Procurement contact at Nov 2025."
+        }
+      ],
+      "contact_gap": "",
+      "contacts_checked": "2026-12-09",
+      "status_checked": "2026-12-09"
+    },
+    {
+      "name": "Knowsley Open Framework for Temporary Hotel Accommodation for the Homeless",
+      "buyer": "Knowsley Council",
+      "accom_type": "Hotel-based temporary accommodation for homeless households",
+      "geography": "Knowsley",
+      "regions": [
+        "LIV"
+      ],
+      "route": "Open framework",
+      "status": "Tender notices May and Jun 2026 (deadline 3 Jul 2026); further notice 3 Sep 2026. Award not found in BIP as of 9 Dec 2026.",
+      "start": "",
+      "end": "",
+      "extensions": "Not stated",
+      "next_window": "Open framework: reopenings by new tender notice.",
+      "value_gbp": 3300000,
+      "value_text": "GBP3.3m (Jun 2026 notice; GBP2.75m in May notice)",
+      "suppliers": [],
+      "investor_route": "Monitor",
+      "lease_terms": "Not stated",
+      "sources": [
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/5850939754",
+          "date": "2026-06-25",
+          "title": "BIP notice 5850939754"
+        },
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/5983560095",
+          "date": "2026-09-03",
+          "title": "BIP notice 5983560095"
+        }
+      ],
+      "confidence": "M",
+      "notes": "Hotel route; useful as demand evidence only.",
+      "status_n": "Live (closed to new)",
+      "route_detail": "",
+      "contacts": [],
+      "contact_gap": "No named contact captured.",
+      "contacts_checked": "2026-12-09",
+      "status_checked": "2026-12-09"
+    },
+    {
+      "name": "Knowsley Supported Lodgings and Emergency Bedspaces (Crash Bed) Enhanced Service",
+      "buyer": "Knowsley Council",
+      "accom_type": "Supported lodgings and emergency bedspaces for young people",
+      "geography": "Knowsley",
+      "regions": [
+        "LIV"
+      ],
+      "route": "Tender",
+      "status": "Tender open. Notice 27 Nov 2026 (amended 9 Dec 2026); deadline 6 Jan 2027.",
+      "start": "",
+      "end": "",
+      "extensions": "Not stated",
+      "next_window": "Not stated",
+      "value_gbp": 2540000,
+      "value_text": "GBP2.54m",
+      "suppliers": [],
+      "investor_route": "Monitor",
+      "lease_terms": "Not stated",
+      "sources": [
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/6052438841",
+          "date": "2026-11-27",
+          "title": "BIP notice 6052438841"
+        }
+      ],
+      "confidence": "M",
+      "notes": "Full notice not read.",
+      "status_n": "Open to join",
+      "route_detail": "",
+      "contacts": [],
+      "contact_gap": "No named contact captured.",
+      "contacts_checked": "2026-12-09",
+      "status_checked": "2026-12-09"
+    },
+    {
+      "name": "Cheshire East Supported Accommodation for 16-25 year olds",
+      "buyer": "Cheshire East Council",
+      "accom_type": "Supported accommodation for young people aged 16-25",
+      "geography": "Cheshire East",
+      "regions": [
+        "CHS"
+      ],
+      "route": "Tender (notices Dec 2025 and Jan 2026)",
+      "status": "Awarded to 2 providers; award published 30 Sep 2026.",
+      "start": "2026-07-01",
+      "end": "2031-06-30",
+      "extensions": "Not stated",
+      "next_window": "Not stated",
+      "value_gbp": 20510462,
+      "value_text": "GBP20.5m awarded (GBP24.6m at notice)",
+      "suppliers": [
+        "People Potential Possibilities",
+        "YMCA Cheshire Limited"
+      ],
+      "investor_route": "Partner-led",
+      "lease_terms": "Not stated",
+      "sources": [
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/award/6022392634",
+          "date": "2026-09-30",
+          "title": "BIP award 6022392634"
+        },
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/5496611591",
+          "date": "2026-01-14",
+          "title": "BIP notice 5496611591"
+        }
+      ],
+      "confidence": "M",
+      "notes": "",
+      "status_n": "Live (closed to new)",
+      "route_detail": "",
+      "contacts": [],
+      "contact_gap": "No named contact captured.",
+      "contacts_checked": "2026-12-09",
+      "status_checked": "2026-12-09"
+    },
+    {
+      "name": "Cheshire East Supported Accommodation and HMO Provision for Young People Aged 18-25",
+      "buyer": "Cheshire East Council",
+      "accom_type": "Supported accommodation and HMO provision for 18-25 year olds",
+      "geography": "Cheshire East",
+      "regions": [
+        "CHS"
+      ],
+      "route": "To confirm (notice 23 Sep 2026)",
+      "status": "Forthcoming. Notice published 23 Sep 2026; no deadline shown in BIP.",
+      "start": "",
+      "end": "",
+      "extensions": "Not stated",
+      "next_window": "Not stated",
+      "value_gbp": null,
+      "value_text": "Not stated",
+      "suppliers": [],
+      "investor_route": "Direct bid",
+      "lease_terms": "Not stated",
+      "sources": [
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/6015262670",
+          "date": "2026-09-23",
+          "title": "BIP notice 6015262670"
+        }
+      ],
+      "confidence": "L",
+      "notes": "Notice type and dates not yet read; unverified.",
+      "status_n": "Forthcoming",
+      "route_detail": "HMO supply fits owned stock; read the notice before acting.",
+      "contacts": [],
+      "contact_gap": "No named contact captured.",
+      "contacts_checked": "2026-12-09",
+      "status_checked": "2026-12-09"
+    },
+    {
+      "name": "Cheshire West and Chester Hotels Framework 2026",
+      "buyer": "Cheshire West and Chester Council",
+      "accom_type": "Hotel accommodation (homelessness use to confirm)",
+      "geography": "Cheshire West and Chester",
+      "regions": [
+        "CHS"
+      ],
+      "route": "Framework",
+      "status": "Awarded to 2 providers; award published 14 Aug 2026.",
+      "start": "2026-08-13",
+      "end": "2028-07-31",
+      "extensions": "Not stated",
+      "next_window": "Not stated",
+      "value_gbp": 2000000,
+      "value_text": "GBP2.0m awarded (GBP9.2m at notice)",
+      "suppliers": [
+        "OPH Property Holdings Limited",
+        "Quarterz Ltd"
+      ],
+      "investor_route": "Monitor",
+      "lease_terms": "Not stated",
+      "sources": [
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/award/5950298822",
+          "date": "2026-08-14",
+          "title": "BIP award 5950298822"
+        },
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/5625092784",
+          "date": "2026-03-12",
+          "title": "BIP notice 5625092784"
+        }
+      ],
+      "confidence": "M",
+      "notes": "Use for homeless households not confirmed from the notice text.",
+      "status_n": "Live (closed to new)",
+      "route_detail": "",
+      "contacts": [],
+      "contact_gap": "No named contact captured.",
+      "contacts_checked": "2026-12-09",
+      "status_checked": "2026-12-09"
+    },
+    {
+      "name": "Halton Short Term Supported Accommodation for Domestic Abuse and Homeless Families, Grangeway Court, Runcorn",
+      "buyer": "Halton Borough Council",
+      "accom_type": "Short-term supported accommodation for families (domestic abuse and homeless) at a named scheme",
+      "geography": "Runcorn, Halton",
+      "regions": [
+        "CHS"
+      ],
+      "route": "Single-provider contract",
+      "status": "Awarded to People Potential Possibilities; award published 21 Sep and 21 Oct 2026.",
+      "start": "2027-01-11",
+      "end": "2030-01-10",
+      "extensions": "Not stated",
+      "next_window": "Not stated",
+      "value_gbp": 1138447,
+      "value_text": "GBP1.14m",
+      "suppliers": [
+        "People Potential Possibilities"
+      ],
+      "investor_route": "Monitor",
+      "lease_terms": "Not stated",
+      "sources": [
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/award/6032387966",
+          "date": "2026-10-21",
+          "title": "BIP award 6032387966"
+        }
+      ],
+      "confidence": "M",
+      "notes": "Halton sits in the Liverpool City Region; tagged CHS as the Cheshire side of the Mersey. Building-based service.",
+      "status_n": "Live (closed to new)",
+      "route_detail": "",
+      "contacts": [],
+      "contact_gap": "No named contact captured.",
+      "contacts_checked": "2026-12-09",
+      "status_checked": "2026-12-09"
+    },
+    {
+      "name": "Coventry Supported Accommodation and Floating Support for Young People 16+",
+      "buyer": "Coventry City Council",
+      "accom_type": "Supported accommodation and floating support for young people aged 16 and over",
+      "geography": "Coventry (West Midlands)",
+      "regions": [
+        "BIR"
+      ],
+      "route": "Tender (Mar 2026 notice, deadline 24 Apr 2026)",
+      "status": "Tender notice 2 Mar 2026; a further notice 13 Nov 2026 at GBP11.3m (likely award or intent; not read).",
+      "start": "",
+      "end": "",
+      "extensions": "Not stated",
+      "next_window": "Not stated",
+      "value_gbp": 24600000,
+      "value_text": "GBP24.6m at tender; GBP11.3m on the Nov 2026 notice",
+      "suppliers": [],
+      "investor_route": "Partner-led",
+      "lease_terms": "Not stated",
+      "sources": [
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/5658263731",
+          "date": "2026-03-02",
+          "title": "BIP notice 5658263731"
+        },
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/6041472725",
+          "date": "2026-11-13",
+          "title": "BIP notice 6041472725"
+        }
+      ],
+      "confidence": "M",
+      "notes": "Birmingham City Council itself shows no TA or leasing framework in BIP for 2025-26; checked 9 Dec 2026.",
+      "status_n": "Live (closed to new)",
+      "route_detail": "",
+      "contacts": [],
+      "contact_gap": "No named contact captured.",
+      "contacts_checked": "2026-12-09",
+      "status_checked": "2026-12-09"
+    },
+    {
+      "name": "Glasgow Accommodation Only Services for People Experiencing Homelessness - Private Rented Sector Accommodation (GCC006634SW)",
+      "buyer": "Glasgow City Council",
+      "accom_type": "Furnished PRS homes with full property management, used as temporary accommodation for singles, couples and families. Council is the leaseholder and sets the lease terms",
+      "geography": "Glasgow City (UKM82)",
+      "regions": [
+        "GLA"
+      ],
+      "route": "Open procedure (Public Contracts Scotland), up to 4 contracts of 250 homes each",
+      "status": "Tender closed 20 Nov 2026 12:00. Award not yet published as of 9 Dec 2026.",
+      "start": "2027 (estimated)",
+      "end": "4 years from start, plus up to 3",
+      "extensions": "Up to 3 years",
+      "next_window": "Not stated",
+      "value_gbp": 177706635,
+      "value_text": "GBP177.7m ex VAT estimated",
+      "suppliers": [
+        "Award not yet published"
+      ],
+      "investor_route": "Partner-led",
+      "lease_terms": "Council leases each home from the supplier on council-defined terms; suppliers must be on the Scottish Letting Agent Register.",
+      "sources": [
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/6032361434",
+          "date": "2026-10-21",
+          "title": "BIP notice 6032361434: contract notice"
+        },
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/5770935107",
+          "date": "2026-05-20",
+          "title": "BIP notice 5770935107: earlier PRS accommodation notice"
+        }
+      ],
+      "confidence": "H",
+      "notes": "",
+      "status_n": "Live (closed to new)",
+      "route_detail": "Each awarded supplier must deliver 250 homes by end of year 1. Owners supply homes through an awarded letting agent.",
+      "contacts": [
+        {
+          "name": "Pete Dumayne",
+          "role": "Contact on the contract notice",
+          "organisation": "Glasgow City Council (HSCP procurement)",
+          "email": "gchscp_procurement@glasgow.gov.uk",
+          "phone": "+44 1412876516",
+          "url": "https://www.publictendersscotland.publiccontractsscotland.gov.uk",
+          "purpose": "Tender queries",
+          "source_url": "https://app.bipintelligence.com/ui/opportunities/notice/6032361434",
+          "source_title": "Contract notice GCC006634SW",
+          "evidence_date": "2026-10-21",
+          "checked_date": "2026-12-09",
+          "limitations": "Procurement contact."
+        }
+      ],
+      "contact_gap": "",
+      "contacts_checked": "2026-12-09",
+      "status_checked": "2026-12-09"
+    },
+    {
+      "name": "Edinburgh Category 2a Temporary Accommodation and Associated Services Flexible Purchasing System (CT0627)",
+      "buyer": "City of Edinburgh Council",
+      "accom_type": "Temporary accommodation and associated services",
+      "geography": "Edinburgh",
+      "regions": [
+        "EDI"
+      ],
+      "route": "Flexible purchasing system with periodic reopenings",
+      "status": "Reopened Dec 2025 to Feb 2026 (CT2907, deadline 9 Feb 2026). No later reopening found in BIP as of 9 Dec 2026.",
+      "start": "",
+      "end": "",
+      "extensions": "Not stated",
+      "next_window": "Reopenings appear roughly yearly (last Dec 2025 to Feb 2026); next not announced.",
+      "value_gbp": 1500000,
+      "value_text": "GBP1.5m on the reopening notices",
+      "suppliers": [],
+      "investor_route": "Direct bid",
+      "lease_terms": "Not stated",
+      "sources": [
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/5490822681",
+          "date": "2026-01-11",
+          "title": "BIP notice 5490822681: CT2907 reopening"
+        },
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/5470900344",
+          "date": "2025-12-23",
+          "title": "BIP notice 5470900344: reopening Dec/Jan 2025/26"
+        }
+      ],
+      "confidence": "M",
+      "notes": "Full notice not read; value may be per reopening.",
+      "status_n": "Live (closed to new)",
+      "route_detail": "",
+      "contacts": [],
+      "contact_gap": "No named contact captured.",
+      "contacts_checked": "2026-12-09",
+      "status_checked": "2026-12-09"
     }
   ],
   "contact_research_checked": "2026-10-20",
-  "status_review_note": "Only explicit corrections from inspected official notices were applied on 20 Oct; other statuses retain earlier source dates. Current admission/intake needs confirmation. Refresh 30 Nov 2026: forthcoming/open items rechecked where possible and new Find a Tender notices from 6 to 30 Nov 2026 added. Find a Tender rate-limited the scan, so notices from 15 Oct to 6 Nov 2026 were not scanned in this pass. Sweep 9 Dec 2026 (BIP Tracker): scanned 15 Oct to 9 Dec 2026 for North West and South West, added Teesside (TEES) with six items, added Rochdale TA framework PME, Manchester P-1691 and Trevone House; GMCA 1769 flagged for a possible further round. No new FACT or CAS notice found in BIP for the period."
+  "status_review_note": "Only explicit corrections from inspected official notices were applied on 20 Oct; other statuses retain earlier source dates. Current admission/intake needs confirmation. Refresh 30 Nov 2026: forthcoming/open items rechecked where possible and new Find a Tender notices from 6 to 30 Nov 2026 added. Find a Tender rate-limited the scan, so notices from 15 Oct to 6 Nov 2026 were not scanned in this pass. Sweep 9 Dec 2026 (BIP Tracker): scanned 15 Oct to 9 Dec 2026 for North West and South West, added Teesside (TEES) with six items, added Rochdale TA framework PME, Manchester P-1691 and Trevone House; GMCA 1769 flagged for a possible further round. No new FACT or CAS notice found in BIP for the period. Same sweep added Liverpool City Region, Cheshire, West Midlands, Glasgow and Edinburgh (ten items)."
 }
