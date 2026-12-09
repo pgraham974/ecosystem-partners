@@ -81,8 +81,10 @@ test('Deals areas use their own BRMA and do not copy Manchester', () => {
   assert.equal(liv.region.reference, 'Greater Liverpool');
   assert.equal(liv.rates.find((row) => row.key === '2').reference, 595);
   assert.equal(liv.rates.find((row) => row.key === '2').omr, 840);
-  assert.equal(liv.contracts.schemes, 0);
-  assert.equal(liv.lights.find((row) => row.label === 'Operator coverage').detail, 'Not yet recorded');
+  const livItems = input.frameworks.items.filter((item) => (item.regions || []).includes('LIV'));
+  assert.equal(liv.contracts.schemes, livItems.length);
+  assert.ok(livItems.every((item) => !(item.regions || []).includes('GM')));
+  assert.equal(liv.lights.find((row) => row.label === 'Operator coverage').detail, livItems.length ? 'None recorded' : 'Not yet recorded');
   const gla = Model.build({...input, region: 'GLA', ons});
   assert.equal(gla.rates.find((row) => row.key === '2').reference, 850);
   assert.equal(gla.region.reference, 'Greater Glasgow');
