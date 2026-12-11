@@ -2913,7 +2913,16 @@
         }
       ],
       "contact_gap": "Procurement and a genuine provider landlord intake found. No CABS-specific published property acquisitions lead or asset-specific lease requirement found.",
-      "contacts_checked": "2026-10-20"
+      "contacts_checked": "2026-10-20",
+      "rfis": [
+        {
+          "title": "Pre-Market Engagement Community and Accommodation Based Support (CABS) Framework",
+          "council": "Gloucestershire County Council",
+          "published": "2025-01-21",
+          "notice_url": "https://app.bipintelligence.com/ui/opportunities/notice/4802773011",
+          "documents": "ProContract, Opportunity Id DN759810, login required"
+        }
+      ]
     },
     {
       "name": "Supported Accommodation for 16+ Young People (Gloucestershire Open Framework)",
@@ -3590,7 +3599,16 @@
       "route_detail": "Direct (landlord or investor supplying homes on long terms) or partner-led",
       "contacts": [],
       "contact_gap": "Contacts not yet researched",
-      "contacts_checked": null
+      "contacts_checked": null,
+      "rfis": [
+        {
+          "title": "Family Temporary Accommodation - Preliminary Market Engagement",
+          "council": "Bristol City Council",
+          "published": "2026-11-26",
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/116498-2026",
+          "documents": "ProContract, ref DN837311, login required (PME document and Response Template there)"
+        }
+      ]
     },
     {
       "name": "South Gloucestershire Supported Temporary Accommodation support model (RFI)",
@@ -3635,7 +3653,16 @@
       "route_detail": "Partner-led (provider leases homes from landlords)",
       "contacts": [],
       "contact_gap": "Contacts not yet researched",
-      "contacts_checked": null
+      "contacts_checked": null,
+      "rfis": [
+        {
+          "title": "Request For Information for Supported Temporary Accommodation support model",
+          "council": "South Gloucestershire Council",
+          "published": "2026-11-27",
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/112525-2026",
+          "documents": "Supplying the South West (supplyingthesouthwest.org.uk), ref DN836882, register interest required"
+        }
+      ]
     },
     {
       "name": "Rochdale Open Framework for Prevention Accommodation and Housing Support Services",
@@ -3833,7 +3860,16 @@
       ],
       "contact_gap": "Housing options / TA commissioning lead not named.",
       "contacts_checked": "2026-12-09",
-      "status_checked": "2026-12-09"
+      "status_checked": "2026-12-09",
+      "rfis": [
+        {
+          "title": "Open Framework for Supported and Temporary Accommodation Market Engagement",
+          "council": "Stockton-on-Tees Borough Council",
+          "published": "2026-06-23",
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/058970-2026",
+          "documents": "OPEN portal (open-uk.org), ref OPEN20261394, login required"
+        }
+      ]
     },
     {
       "name": "Middlesbrough Temporary Accommodation and Private Rented Sector for Homeless Clients framework (ASC016/2023, DN701232)",
@@ -3948,7 +3984,16 @@
       ],
       "contact_gap": "No named contact beyond the notice mailbox.",
       "contacts_checked": "2026-12-09",
-      "status_checked": "2026-12-09"
+      "status_checked": "2026-12-09",
+      "rfis": [
+        {
+          "title": "Temporary Accommodation Services for Homeless Clients",
+          "council": "Redcar and Cleveland Borough Council",
+          "published": "2026-09-01",
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/082844-2026",
+          "documents": "No portal documents; register by email to procurement@redcar-cleveland.gov.uk"
+        }
+      ]
     },
     {
       "name": "Redcar and Cleveland Ofsted Registered Supported Accommodation for 16-17 Year Olds",
@@ -4223,7 +4268,16 @@
       "contacts": [],
       "contact_gap": "Mailbox only: commercial.services@gloucestershire.gov.uk.",
       "contacts_checked": "2026-12-09",
-      "status_checked": "2026-12-09"
+      "status_checked": "2026-12-09",
+      "rfis": [
+        {
+          "title": "Supported Accommodation at Trevone House",
+          "council": "Gloucestershire County Council",
+          "published": "2026-08-17",
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/077971-2026",
+          "documents": "Questionnaire by email request to the council (not on a portal)"
+        }
+      ]
     },
     {
       "name": "Liverpool Temporary and Permanent Accommodation (DN781727, 6 lots by bedroom size and HMO)",
@@ -4283,7 +4337,16 @@
       ],
       "contact_gap": "",
       "contacts_checked": "2026-12-09",
-      "status_checked": "2026-12-09"
+      "status_checked": "2026-12-09",
+      "rfis": [
+        {
+          "title": "Temporary and Permanent Accommodation",
+          "council": "Liverpool City Council",
+          "published": "2025-07-10",
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/038930-2025",
+          "documents": "ProContract (procontract.due-north.com), ref PR1074 DN781727, login required"
+        }
+      ]
     },
     {
       "name": "Knowsley Open Framework for Temporary Hotel Accommodation for the Homeless",
@@ -4436,7 +4499,16 @@
       "contacts": [],
       "contact_gap": "No named contact captured.",
       "contacts_checked": "2026-12-09",
-      "status_checked": "2026-12-09"
+      "status_checked": "2026-12-09",
+      "rfis": [
+        {
+          "title": "Supported Accommodation and HMO Provision for Young People Aged 18-25",
+          "council": "Cheshire East Council",
+          "published": "2026-09-22",
+          "notice_url": "https://www.find-tender.service.gov.uk/Notice/089762-2026",
+          "documents": "The Chest (the-chest.org.uk), Project ID DN830467, free registration required"
+        }
+      ]
     },
     {
       "name": "Cheshire West and Chester Hotels Framework 2026",
@@ -4613,7 +4685,16 @@
       ],
       "contact_gap": "",
       "contacts_checked": "2026-12-09",
-      "status_checked": "2026-12-09"
+      "status_checked": "2026-12-09",
+      "rfis": [
+        {
+          "title": "Private Rented Sector Accommodation (market engagement event)",
+          "council": "Glasgow City Council",
+          "published": "2026-05-20",
+          "notice_url": "https://www.publiccontractsscotland.gov.uk/Search/Search_Switch.aspx?ID=831676",
+          "documents": "Public Contracts Scotland, SC Ref 831676; slides and Q&A published to registered suppliers, login required"
+        }
+      ]
     },
     {
       "name": "Edinburgh Category 2a Temporary Accommodation and Associated Services Flexible Purchasing System (CT0627)",
