@@ -5113,7 +5113,7 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/award/6030619061",
    "fts": "097997-2026",
    "published": "2026-10-16",
-   "checked": "2026-11-30",
+   "checked": "2026-12-14",
    "status": "Verified (live)",
    "use": "New row MJ-001; notes on Mears, Nacro, Centennial, Serco",
    "facts": [
@@ -5237,8 +5237,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/5983363476",
    "fts": "083244-2026",
    "published": "2026-09-02",
-   "checked": "2026-11-30",
-   "status": "Verified (live, engagement closed; no tender notice on BiP at 30 Nov 2026)",
+   "checked": "2026-12-14",
+   "status": "Verified (live, engagement closed. No tender notice on BiP or Find a Tender at 14 Dec 2026)",
    "use": "New row GM-046",
    "facts": [
     "F-050"
@@ -5364,7 +5364,7 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/award/5975122032",
    "fts": "082174-2026",
    "published": "2026-10-01",
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "status": "Verified (live)",
    "use": "Confirms GM-015 contract and type",
    "facts": [
@@ -5526,8 +5526,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6012944066",
    "fts": "089199-2026",
    "published": "2026-09-21",
-   "checked": "2026-11-30",
-   "status": "Verified (live) - pipeline only; the contract notice expected 19 Nov 2026 is not on BiP at 30 Nov 2026",
+   "checked": "2026-12-14",
+   "status": "Verified (live) - pipeline only. The contract notice expected 19 Nov 2026 is still not on BiP or Find a Tender at 14 Dec 2026",
    "use": "Context: MCC TA estate (services, not property)",
    "facts": [
     "F-058"
@@ -5552,8 +5552,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6030263868",
    "fts": "097950-2026",
    "published": "2026-10-16",
-   "checked": "2026-11-30",
-   "status": "Verified (live) - reviewed, not added; tender deadline passed (30 Nov 2026)",
+   "checked": "2026-12-14",
+   "status": "Verified (live) - reviewed, not added. Tender deadline passed (30 Nov 2026), no award notice on Find a Tender at 14 Dec 2026",
    "use": "Ofsted-regulated care service in a named building for up to 19 young people: not a leasing route",
    "facts": [],
    "opps": []
@@ -5574,8 +5574,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6023548684",
    "fts": "092987-2026",
    "published": "2026-10-01",
-   "checked": "2026-11-30",
-   "status": "Verified (live) - reviewed, not added; tender deadline passed, no award notice on BiP at 30 Nov 2026",
+   "checked": "2026-12-14",
+   "status": "Verified (live) - reviewed, not added. Find a Tender deadline passed 20 Nov 2026, no award notice on BiP or Find a Tender at 14 Dec 2026. ProContract advert DN812920 shows an expression of interest window to 11 Jan 2027 (see BE-31)",
    "use": "Children 16-17 and care leavers support services framework (one lot per bidder): service contract, not a leasing route",
    "facts": [],
    "opps": []
@@ -5777,9 +5777,9 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6047504939",
    "fts": "112212-2026",
    "published": "2026-11-26",
-   "checked": "2026-11-30",
-   "status": "Verified (live)",
-   "use": "New 30 Nov 2026: about 250 self-contained family homes, secured access 10+ years. Most relevant new signal for Laurito.",
+   "checked": "2026-12-14",
+   "status": "Verified (live). Notice amended 9 Dec 2026 (2026/S 000-116498, updated description). Responses through the ProContract messaging system by 12 noon on 14 Jan 2027. Engagement closes 30 Apr 2027",
+   "use": "About 250 self-contained family homes, secured access for more than ten years. Respond on ProContract DN837311 by 12 noon 14 Jan 2027. Most relevant open signal for Laurito.",
    "facts": [],
    "opps": []
   },
@@ -5799,8 +5799,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6047600929",
    "fts": "112525-2026",
    "published": "2026-11-27",
-   "checked": "2026-11-30",
-   "status": "Verified (live)",
+   "checked": "2026-12-14",
+   "status": "Verified (live). No further notice at 14 Dec 2026",
    "use": "New 30 Nov 2026: request for information on sourcing, leasing and managing supported TA homes. Partner-led route.",
    "facts": [],
    "opps": []
@@ -5821,8 +5821,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6045702023",
    "fts": "110646-2026",
    "published": "2026-11-23",
-   "checked": "2026-11-30",
-   "status": "Verified (live)",
+   "checked": "2026-12-14",
+   "status": "Verified (live). Tender open to 5 Jan 2027 12:00, no amendment at 14 Dec 2026",
    "use": "New 30 Nov 2026: open framework, tender deadline 5 Jan 2027 12:00.",
    "facts": [],
    "opps": []
@@ -5843,8 +5843,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6046198141",
    "fts": null,
    "published": "2026-11-24",
-   "checked": "2026-11-30",
-   "status": "Verified (live)",
+   "checked": "2026-12-14",
+   "status": "Verified (live). Deadline 5 Jan 2027, no amendment at 14 Dec 2026",
    "use": "New 30 Nov 2026: companion open framework with the Integrated Care Partnership, deadline 5 Jan 2027.",
    "facts": [],
    "opps": []
@@ -5865,8 +5865,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6045034102",
    "fts": "110336-2026",
    "published": "2026-11-22",
-   "checked": "2026-11-30",
-   "status": "Verified (live)",
+   "checked": "2026-12-14",
+   "status": "Verified (live). Tender open to 21 Dec 2026 12:00, no amendment at 14 Dec 2026",
    "use": "New 30 Nov 2026: strategic partner funds, designs and builds at least five properties and runs the service.",
    "facts": [],
    "opps": []
@@ -5887,8 +5887,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6037162523",
    "fts": "103813-2026",
    "published": "2026-11-02",
-   "checked": "2026-11-30",
-   "status": "Verified (live)",
+   "checked": "2026-12-14",
+   "status": "Verified (live). No tender notice at 14 Dec 2026",
    "use": "New 30 Nov 2026: soft market engagement for a temporary accommodation and homelessness supported housing framework.",
    "facts": [],
    "opps": []
@@ -5904,13 +5904,13 @@
    "start": null,
    "end": "2032-03-31",
    "framework": false,
-   "deadline": "2026-12-21",
+   "deadline": "2027-01-06",
    "region": "UKD7",
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6047505228",
    "fts": "112240-2026",
    "published": "2026-11-27",
-   "checked": "2026-11-30",
-   "status": "Verified (live) - reviewed, not added; householder supported lodgings, no investor property route",
+   "checked": "2026-12-14",
+   "status": "Verified (live) - reviewed, not added. Householder supported lodgings, no investor property route. Notice amended 9 Dec 2026, deadline moved to 6 Jan 2027",
    "use": "Context only.",
    "facts": [],
    "opps": []
@@ -5931,8 +5931,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6041472725",
    "fts": "107805-2026",
    "published": "2026-11-13",
-   "checked": "2026-11-30",
-   "status": "Verified (live) - reviewed, not added; West Midlands but outside Birmingham",
+   "checked": "2026-12-14",
+   "status": "Verified (live) - reviewed, not added. West Midlands but outside Birmingham. No tender notice at 14 Dec 2026",
    "use": "Context only.",
    "facts": [],
    "opps": []
@@ -5953,8 +5953,8 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/notice/6043568457",
    "fts": "109233-2026",
    "published": "2026-11-18",
-   "checked": "2026-11-30",
-   "status": "Verified (live)",
+   "checked": "2026-12-14",
+   "status": "Verified (live). Tender open to 16 Dec 2026, no amendment at 14 Dec 2026",
    "use": "New 30 Nov 2026: short-stay respite rooms, mainly a service contract. Monitor.",
    "facts": [],
    "opps": []
@@ -5963,7 +5963,7 @@
    "id": "BE-30",
    "type": "Framework award",
    "buyer": "Bristol City Council",
-   "suppliers": "Mack Residential, Ashley Community & Housing Limited T/A ACH, Access2homes Ltd, A M E Fry",
+   "suppliers": "Mack Residential (GL51 6TQ, joined in Round 7), Ashley Community & Housing Limited T/A ACH, Access2homes Ltd, A M E Fry and 15 others",
    "title": "G&R/HLN/Emergency Accommodation Framework",
    "value": 96000000,
    "basis": "Framework ceiling on the BiP award record, not committed spend",
@@ -5975,9 +5975,141 @@
    "url": "https://app.bipintelligence.com/ui/opportunities/award/4675245690",
    "fts": null,
    "published": "2024-10-25",
-   "checked": "2026-11-30",
+   "checked": "2026-12-14",
    "status": "Verified (live)",
-   "use": "About 20 suppliers in total; four shown here, full list on the BiP award. Mack Residential is listed as a supplier on this BiP award (found by supplier keyword search, 30 Nov 2026). Confirm the appointed legal entity and lots.",
+   "use": "19 suppliers on the BiP award and on the latest Contracts Finder award notice of 25 Oct 2024 (rounds 1 to 7). Mack Residential is listed in Round 7 at GL51 6TQ. The earlier Contracts Finder notice of 19 Apr 2024 listed 8 suppliers without Mack, which explains the earlier conflict. The notice gives no company number. At the award date the name Mack Residential Limited belonged to company 05543523 (formerly Mack Residential Lettings Limited, renamed 28 May 2021), registered at GL51 6TQ. Treat that entity as likely, not confirmed. The framework has no lots, suppliers join in rounds. Contracts Finder award end date 3 Dec 2027.",
+   "facts": [],
+   "opps": []
+  },
+  "BE-31": {
+   "id": "BE-31",
+   "type": "Notice: contract notice (ProContract advert)",
+   "buyer": "Greater Manchester Combined Authority",
+   "suppliers": "",
+   "title": "GMCA 1769: Regional Care Cooperative Supported Accommodation (ProContract DN812920)",
+   "value": null,
+   "basis": "No value published on this notice (the earlier tender notice BE-14 stated £20m)",
+   "start": "2026-10-01",
+   "end": "2034-11-30",
+   "framework": true,
+   "deadline": "2027-01-11",
+   "region": "UKD3",
+   "url": "https://app.bipintelligence.com/ui/opportunities/notice/6041558835",
+   "fts": null,
+   "published": "2026-11-13",
+   "checked": "2026-12-14",
+   "status": "Verified (live) - expression of interest window on ProContract 1 Oct 2026 to 11 Jan 2027 12:00. Multi provider open framework for 16 and 17 year olds leaving care. No award published at 14 Dec 2026. Whether bids are still accepted after the 20 Nov 2026 tender deadline is not confirmed",
+   "use": "Same procurement as BE-14. Provider led supported accommodation, monitor only. ProContract advert https://procontract.due-north.com/Advert?advertId=8b2bc400-70bd-f111-813c-005056b64545",
+   "facts": [],
+   "opps": []
+  },
+  "BE-32": {
+   "id": "BE-32",
+   "type": "Contract details notice",
+   "buyer": "Greater Manchester Combined Authority",
+   "suppliers": "",
+   "title": "GMCA1983 Safe Transitions - Refugee Lodging Scheme",
+   "value": 337527.68,
+   "basis": "Contract value on the UK7 contract details notice",
+   "start": null,
+   "end": null,
+   "framework": false,
+   "deadline": null,
+   "region": "UKD3",
+   "url": "https://app.bipintelligence.com/ui/opportunities/award/6045034707",
+   "fts": "110253-2026",
+   "published": "2026-11-22",
+   "checked": "2026-12-07",
+   "status": "Verified (live) - reviewed, not added. Resident landlord lodging for refugees, no investor property route",
+   "use": "Six month service contract. Matches refugees with resident landlords and supports move on. Not a leasing route",
+   "facts": [],
+   "opps": []
+  },
+  "BE-33": {
+   "id": "BE-33",
+   "type": "Notice: preliminary market engagement",
+   "buyer": "Bristol City Council",
+   "suppliers": null,
+   "title": "Housing First - Expression of Interest",
+   "value": null,
+   "basis": "No value published",
+   "start": "2027-07-01",
+   "end": "2029-03-31",
+   "framework": false,
+   "deadline": null,
+   "region": "UKK11",
+   "url": "https://app.bipintelligence.com/ui/opportunities/notice/6053153246",
+   "fts": "117021-2026",
+   "published": "2026-12-10",
+   "checked": "2026-12-14",
+   "status": "Verified (live) - reviewed, not added. Support service only. The notice says accommodation will be provided entirely separately",
+   "use": "Housing First support for 55 people (45 single adults, 10 young people), July 2027 to March 2029. Expression of interest via ProContract DN838562, engagement deadline 8 Jan 2027. Watch for a separate accommodation procurement.",
+   "facts": [],
+   "opps": []
+  },
+  "BE-34": {
+   "id": "BE-34",
+   "type": "Contract award",
+   "buyer": "Manchester City Council",
+   "suppliers": "Mosscare St Vincent's Housing Group Limited",
+   "title": "A Foyer Provision",
+   "value": 1450000,
+   "basis": "Contract value on the UK6 award notice",
+   "start": "2027-02-01",
+   "end": "2032-01-31",
+   "framework": false,
+   "deadline": null,
+   "region": "UKD33",
+   "url": "https://app.bipintelligence.com/ui/opportunities/award/6053182045",
+   "fts": "117214-2026",
+   "published": "2026-12-10",
+   "checked": "2026-12-14",
+   "status": "Verified (live) - reviewed, not added. Supported accommodation service awarded to a housing association, no investor property route",
+   "use": "Foyer model supported accommodation for homeless young people aged 16 to 25, five years from 1 Feb 2027. Award decision 9 Dec 2026.",
+   "facts": [],
+   "opps": []
+  },
+  "BE-35": {
+   "id": "BE-35",
+   "type": "Contract details notice",
+   "buyer": "Gloucestershire County Council",
+   "suppliers": "Caring for Communities and People (03002869)",
+   "title": "Refugee Accommodation Based Support",
+   "value": 197983,
+   "basis": "Contract value on the UK7 contract details notice",
+   "start": "2026-07-01",
+   "end": "2027-06-30",
+   "framework": false,
+   "deadline": null,
+   "region": "UKK13",
+   "url": "https://app.bipintelligence.com/ui/opportunities/award/6053124696",
+   "fts": "116937-2026",
+   "published": "2026-12-10",
+   "checked": "2026-12-14",
+   "status": "Verified (live) - contract details for the existing award. Service contract, no investor property route",
+   "use": "Short-term accommodation-based support for refugees granted leave to remain. Contract signed 1 Jul 2026, ends 30 Jun 2027, so a re-procurement is likely during 2027.",
+   "facts": [],
+   "opps": []
+  },
+  "BE-36": {
+   "id": "BE-36",
+   "type": "Framework award",
+   "buyer": "Wolverhampton City Council",
+   "suppliers": "Centennial Property Limited, Exclusive Housing Solutions Ltd, Marston & Heath Limited, Rent Connect Housing Ltd, Rneyz Housing Limited, Unity Housing Group Ltd",
+   "title": "Temporary Accommodation Framework",
+   "value": 20833333,
+   "basis": "Framework value on the UK6 award notice",
+   "start": "2026-12-10",
+   "end": "2029-11-30",
+   "framework": true,
+   "deadline": null,
+   "region": "UKG39",
+   "url": "https://app.bipintelligence.com/ui/opportunities/award/6053182328",
+   "fts": "117081-2026",
+   "published": "2026-12-10",
+   "checked": "2026-12-14",
+   "status": "Verified (live). Open framework, about 140 properties at any one time, the council may re-open it to new suppliers at any time. Outside the priority regions",
+   "use": "Corrected UK6 award list (original 2026/S 000-071370, standstill from 28 Jul 2026). Three years plus an optional two-year extension. Property route via the appointed TA suppliers or a future re-opening.",
    "facts": [],
    "opps": []
   }
@@ -6757,7 +6889,8 @@
   {
    "match": "GMCA 1769",
    "bip": [
-    "BE-14"
+    "BE-14",
+    "BE-31"
    ],
    "kind": "Framework (service contract)",
    "mack": "Reviewed: support services framework, not a leasing route."
@@ -6817,6 +6950,54 @@
    ],
    "kind": "Framework (appointees)",
    "mack": "Mack Residential is listed as a supplier on the BiP award record (Nov 2023 to Oct 2027). Confirm the appointed entity and lots."
+  },
+  {
+   "match": "^Wolverhampton Temporary Accommodation Framework",
+   "bip": [
+    "BE-36"
+   ],
+   "kind": "Open framework award (UK6)",
+   "mack": "Not appointed. Council may re-open the framework."
+  },
+  {
+   "match": "^Refugee Accommodation Based Support",
+   "bip": [
+    "BE-35"
+   ],
+   "kind": "Contract award (UK6) and contract details (UK7)",
+   "mack": "Not appointed. Service contract."
+  },
+  {
+   "match": "^Rochdale Temporary Accommodation and Homelessness Supported Housing Framework",
+   "bip": [
+    "BE-26"
+   ],
+   "kind": "Preliminary market engagement (UK2)",
+   "mack": "Monitor: framework tender not yet published."
+  },
+  {
+   "match": "^Gloucestershire County Council Supported Accommodation at Trevone House",
+   "bip": [
+    "BE-13"
+   ],
+   "kind": "Tender (UK4)",
+   "mack": "Not appointed. Deadline passed."
+  },
+  {
+   "match": "^Knowsley Supported Lodgings and Emergency Bedspaces",
+   "bip": [
+    "BE-27"
+   ],
+   "kind": "Tender (UK4)",
+   "mack": "No investor property route."
+  },
+  {
+   "match": "^Coventry Supported Accommodation and Floating Support for Young People",
+   "bip": [
+    "BE-28"
+   ],
+   "kind": "Preliminary market engagement (UK2)",
+   "mack": "Monitor: outside priority regions."
   }
  ],
  "newItems": [
@@ -6908,7 +7089,7 @@
    ],
    "geography": "UKD33",
    "route": "Pipeline notice",
-   "status": "Forthcoming (pipeline; contract notice expected 19 Nov 2026 not yet published at 30 Nov 2026)",
+   "status": "Forthcoming (pipeline. Contract notice expected 19 Nov 2026 not yet published at 7 Dec 2026)",
    "start": "2027-04-01",
    "end": "2031-04-01",
    "value_gbp": 14880000,
@@ -9507,11 +9688,12 @@
   "BE-23",
   "BE-25",
   "BE-29",
-  "BE-30"
+  "BE-30",
+  "BE-31"
  ],
  "refresh": {
-  "checked": "2026-11-30",
-  "note": "Live BiP re-check 30 Nov 2026 in the BiP web app; overlays BiP_Evidence values; workbook cells unchanged."
+  "checked": "2026-12-07",
+  "note": "Live BiP re-check 7 Dec 2026 in the BiP web app (saved searches from 28 Nov, record pages for every live record). Overlays BiP_Evidence values, workbook cells unchanged. New records BE-31 and BE-32."
  },
  "placements": {
   "OPP:GM-001": [
