@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "acronyms": "FACT = Future Asylum Contracts Transformation: the Home Office re-procurement of asylum accommodation and support (replacing AASC, AIRE and others), contract period 1 Sep 2029 to 31 Aug 2036; last market engagement notice 29 Sep 2026, next expected 16 Nov 2026. 'CAST' has no matching framework; the nearest is the MoJ Community Accommodation Services (CAS1-3) open framework, whose Lot 3 is the CAS3 temporary accommodation equivalent.",
   "items": [
     {
@@ -3565,11 +3565,11 @@
         "BRS"
       ],
       "route": "Preliminary market engagement (UK2)",
-      "status": "Forthcoming. Preliminary market engagement notice published 26 Nov 2026: the council wants views on securing around 250 self-contained family homes in Bristol for temporary accommodation, with secured access for more than ten years.",
+      "status": "Forthcoming. Preliminary market engagement notice published 26 Nov 2026: the council wants views on securing around 250 self-contained family homes in Bristol for temporary accommodation, with secured access for more than ten years. Notice re-issued 9 Dec 2026 with an updated description (DN837311): responses via the ProContract messaging system by 12 noon 14 Jan 2027.",
       "start": "2027-04-30",
       "end": "2037-05-01",
       "extensions": "not stated",
-      "next_window": "Market engagement open now; tender to follow (date not published)",
+      "next_window": "Market engagement responses due 14 Jan 2027 12:00; tender to follow (date not published)",
       "value_gbp": null,
       "value_text": null,
       "suppliers": [],
@@ -3591,6 +3591,16 @@
           "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c4d9",
           "title": "Find a Tender: Family Temporary Accommodation - Preliminary Market Engagement",
           "date": "2026-11-26"
+        },
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/notice/6052704368",
+          "date": "2026-12-09",
+          "title": "BIP notice 6052704368: Family TA preliminary market engagement (updated)"
+        },
+        {
+          "url": "https://www.find-tender.service.gov.uk/Notice/116498-2026",
+          "date": "2026-12-09",
+          "title": "Find a Tender UK2 notice 116498-2026"
         }
       ],
       "confidence": "H",
@@ -3608,7 +3618,8 @@
           "notice_url": "https://www.find-tender.service.gov.uk/Notice/116498-2026",
           "documents": "ProContract, ref DN837311, login required (PME document and Response Template there)"
         }
-      ]
+      ],
+      "status_checked": "2026-12-14"
     },
     {
       "name": "South Gloucestershire Supported Temporary Accommodation support model (RFI)",
@@ -4474,12 +4485,12 @@
       "regions": [
         "CHS"
       ],
-      "route": "To confirm (notice 23 Sep 2026)",
-      "status": "Forthcoming. Notice published 23 Sep 2026; no deadline shown in BIP.",
-      "start": "",
-      "end": "",
-      "extensions": "Not stated",
-      "next_window": "Not stated",
+      "route": "Light touch services; procurement route not yet chosen (framework, DPS or other under consultation)",
+      "status": "Forthcoming. Preliminary market engagement notice (UK2) published 22 Sep 2026 for North Cheshire including Macclesfield; engagement closed 1 Oct 2026. Contract notice estimated 1 Mar 2027.",
+      "start": "2027-07-01 (estimated)",
+      "end": "2031-07-01 (estimated; to 2033-07-01 with extension)",
+      "extensions": "Up to 2 years",
+      "next_window": "Contract notice estimated 1 Mar 2027",
       "value_gbp": null,
       "value_text": "Not stated",
       "suppliers": [],
@@ -4490,16 +4501,36 @@
           "url": "https://app.bipintelligence.com/ui/opportunities/notice/6015262670",
           "date": "2026-09-23",
           "title": "BIP notice 6015262670"
+        },
+        {
+          "url": "https://www.find-tender.service.gov.uk/Notice/089762-2026",
+          "date": "2026-09-22",
+          "title": "Find a Tender UK2 notice 089762-2026"
         }
       ],
-      "confidence": "L",
-      "notes": "Notice type and dates not yet read; unverified.",
+      "confidence": "H",
+      "notes": "Covers care leavers, homeless young adults and UASC. Providers must be or become registered under the Supported Accommodation (England) Regulations.",
       "status_n": "Forthcoming",
       "route_detail": "HMO supply fits owned stock; read the notice before acting.",
-      "contacts": [],
-      "contact_gap": "No named contact captured.",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Procurement mailbox",
+          "organisation": "Cheshire East Council",
+          "email": "procurementeast@cheshireeast.gov.uk",
+          "phone": null,
+          "url": "https://www.the-chest.org.uk/",
+          "purpose": "Register on The Chest, project DN830467",
+          "source_url": "https://www.find-tender.service.gov.uk/Notice/089762-2026",
+          "source_title": "UK2 notice 089762-2026",
+          "evidence_date": "2026-09-22",
+          "checked_date": "2026-12-14",
+          "limitations": "Mailbox only."
+        }
+      ],
+      "contact_gap": "",
       "contacts_checked": "2026-12-09",
-      "status_checked": "2026-12-09",
+      "status_checked": "2026-12-14",
       "rfis": [
         {
           "title": "Supported Accommodation and HMO Provision for Young People Aged 18-25",
@@ -4599,13 +4630,13 @@
         "BIR"
       ],
       "route": "Tender (Mar 2026 notice, deadline 24 Apr 2026)",
-      "status": "Tender notice 2 Mar 2026; a further notice 13 Nov 2026 at GBP11.3m (likely award or intent; not read).",
-      "start": "",
-      "end": "",
+      "status": "Partly awarded. The 2026 tender had 8 lots and 4 were not awarded. Preliminary market engagement (UK2) published 13 Nov 2026 to re-tender Lots 1-3 (15 solo beds each) and Lot 6 (27 shared beds), within 10 miles of CV1 5RS; one-to-one sessions 11-18 Dec 2026, group event early 2027, engagement open to 30 Apr 2027.",
+      "start": "2028-04-01 (estimated, re-tendered lots)",
+      "end": "2030-03-31 (to 2033-03-31 with extension)",
       "extensions": "Not stated",
-      "next_window": "Not stated",
-      "value_gbp": 24600000,
-      "value_text": "GBP24.6m at tender; GBP11.3m on the Nov 2026 notice",
+      "next_window": "Tender for the 4 unawarded lots after engagement; date not published",
+      "value_gbp": 11286000,
+      "value_text": "GBP11.3m ex VAT for the re-tendered lots (original tender GBP24.6m)",
       "suppliers": [],
       "investor_route": "Partner-led",
       "lease_terms": "Not stated",
@@ -4618,17 +4649,22 @@
         {
           "url": "https://app.bipintelligence.com/ui/opportunities/notice/6041472725",
           "date": "2026-11-13",
-          "title": "BIP notice 6041472725"
+          "title": "BIP notice 6041472725: UK2 preliminary market engagement for the 4 unawarded lots"
+        },
+        {
+          "url": "https://www.find-tender.service.gov.uk/Notice/107805-2026",
+          "date": "2026-11-13",
+          "title": "Find a Tender UK2 notice 107805-2026"
         }
       ],
-      "confidence": "M",
-      "notes": "Birmingham City Council itself shows no TA or leasing framework in BIP for 2025-26; checked 9 Dec 2026.",
-      "status_n": "Live (closed to new)",
+      "confidence": "H",
+      "notes": "Ofsted registration required. Birmingham City Council itself shows no TA or leasing framework in BIP for 2025-26; checked 9 Dec 2026.",
+      "status_n": "Forthcoming",
       "route_detail": "",
       "contacts": [],
       "contact_gap": "No named contact captured.",
       "contacts_checked": "2026-12-09",
-      "status_checked": "2026-12-09"
+      "status_checked": "2026-12-14"
     },
     {
       "name": "Glasgow Accommodation Only Services for People Experiencing Homelessness - Private Rented Sector Accommodation (GCC006634SW)",
@@ -4735,8 +4771,107 @@
       "contact_gap": "No named contact captured.",
       "contacts_checked": "2026-12-09",
       "status_checked": "2026-12-09"
+    },
+    {
+      "name": "Wolverhampton Temporary Accommodation Framework (CWC25009)",
+      "buyer": "Wolverhampton City Council",
+      "accom_type": "Temporary accommodation for homeless households, about 140 properties at any one time",
+      "geography": "Wolverhampton (UKG39)",
+      "regions": [
+        "BIR"
+      ],
+      "route": "Open flexible framework (Procurement Act 2023, light touch), open procedure; council may reopen at any time to admit further suppliers",
+      "status": "Awarded. Award decision 28 Jul 2026; corrected UK6 published 10 Dec 2026 listing 6 providers (21 tenders received). Framework from 10 Dec 2026.",
+      "start": "2026-12-10",
+      "end": "2029-11-30 (3 years, up to 5 with one 2-year extension)",
+      "extensions": "One 2-year extension",
+      "next_window": "Council can reopen the framework at any time to admit more suppliers; no date published.",
+      "value_gbp": 20833333,
+      "value_text": "GBP20.8m ex VAT (GBP25.0m inc VAT)",
+      "suppliers": [
+        "Centennial Property Limited (The Housing Network)",
+        "Exclusive Housing Solutions Ltd",
+        "Marston & Heath Limited",
+        "Rent Connect Housing Ltd",
+        "Rneyz Housing Limited",
+        "Unity Housing Group Ltd"
+      ],
+      "investor_route": "Direct bid",
+      "lease_terms": "Not stated",
+      "sources": [
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/award/6053182328",
+          "date": "2026-12-10",
+          "title": "BIP award 6053182328: Temporary Accommodation Framework (corrected UK6)"
+        },
+        {
+          "url": "https://www.find-tender.service.gov.uk/Notice/117081-2026",
+          "date": "2026-12-10",
+          "title": "Find a Tender UK6 notice 117081-2026"
+        }
+      ],
+      "confidence": "H",
+      "notes": "Corrects the provider list on the original UK6 (2026/S 000-071370).",
+      "status_n": "Live (closed to new)",
+      "route_detail": "Supply homes to an appointed provider now, or apply directly when the council reopens the framework.",
+      "contacts": [
+        {
+          "name": null,
+          "role": "Corporate procurement mailbox",
+          "organisation": "Wolverhampton City Council",
+          "email": "corporate.procurement@wolverhampton.gov.uk",
+          "phone": null,
+          "url": null,
+          "purpose": "Framework reopening queries",
+          "source_url": "https://www.find-tender.service.gov.uk/Notice/117081-2026",
+          "source_title": "UK6 notice 117081-2026",
+          "evidence_date": "2026-12-10",
+          "checked_date": "2026-12-14",
+          "limitations": "Mailbox only."
+        }
+      ],
+      "contact_gap": "",
+      "contacts_checked": "2026-12-14",
+      "status_checked": "2026-12-14"
+    },
+    {
+      "name": "Manchester A Foyer Provision",
+      "buyer": "Manchester City Council",
+      "accom_type": "Foyer: supported accommodation with training and employment support for young people",
+      "geography": "Manchester",
+      "regions": [
+        "GM"
+      ],
+      "route": "Single-provider contract",
+      "status": "Awarded to Mosscare St Vincent's Housing Group; award published 10 Dec 2026.",
+      "start": "2027-02-01",
+      "end": "2032-01-31",
+      "extensions": "Not stated",
+      "next_window": "Not stated",
+      "value_gbp": 1450000,
+      "value_text": "GBP1.45m",
+      "suppliers": [
+        "Mosscare St Vincent's Housing Group Limited"
+      ],
+      "investor_route": "Monitor",
+      "lease_terms": "Not stated",
+      "sources": [
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/award/6053182045",
+          "date": "2026-12-10",
+          "title": "BIP award 6053182045: A Foyer Provision"
+        }
+      ],
+      "confidence": "M",
+      "notes": "Building-based service; full notice not read.",
+      "status_n": "Live (closed to new)",
+      "route_detail": "",
+      "contacts": [],
+      "contact_gap": "No named contact captured.",
+      "contacts_checked": "2026-12-14",
+      "status_checked": "2026-12-14"
     }
   ],
   "contact_research_checked": "2026-10-20",
-  "status_review_note": "Only explicit corrections from inspected official notices were applied on 20 Oct; other statuses retain earlier source dates. Current admission/intake needs confirmation. Refresh 30 Nov 2026: forthcoming/open items rechecked where possible and new Find a Tender notices from 6 to 30 Nov 2026 added. Find a Tender rate-limited the scan, so notices from 15 Oct to 6 Nov 2026 were not scanned in this pass. Sweep 9 Dec 2026 (BIP Tracker): scanned 15 Oct to 9 Dec 2026 for North West and South West, added Teesside (TEES) with six items, added Rochdale TA framework PME, Manchester P-1691 and Trevone House; GMCA 1769 flagged for a possible further round. No new FACT or CAS notice found in BIP for the period. Same sweep added Liverpool City Region, Cheshire, West Midlands, Glasgow and Edinburgh (ten items)."
+  "status_review_note": "Only explicit corrections from inspected official notices were applied on 20 Oct; other statuses retain earlier source dates. Current admission/intake needs confirmation. Refresh 30 Nov 2026: forthcoming/open items rechecked where possible and new Find a Tender notices from 6 to 30 Nov 2026 added. Find a Tender rate-limited the scan, so notices from 15 Oct to 6 Nov 2026 were not scanned in this pass. Sweep 9 Dec 2026 (BIP Tracker): scanned 15 Oct to 9 Dec 2026 for North West and South West, added Teesside (TEES) with six items, added Rochdale TA framework PME, Manchester P-1691 and Trevone House; GMCA 1769 flagged for a possible further round. No new FACT or CAS notice found in BIP for the period. Same sweep added Liverpool City Region, Cheshire, West Midlands, Glasgow and Edinburgh (ten items). Sweep 14 Dec 2026 (BIP, 9 to 14 Dec): added Wolverhampton TA open framework and Manchester Foyer; updated Bristol Family TA (responses by 14 Jan 2027), Cheshire East HMO 18-25 (contract notice est. 1 Mar 2027) and Coventry 16+ (4 lots to be re-tendered). No new FACT, CAS or Home Office accommodation notice."
 }
