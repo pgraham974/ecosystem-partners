@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-14",
   "file": "analysis-evidence.json",
   "datasets": [
     {
@@ -21,7 +21,7 @@
     {
       "file": "frameworks.json",
       "label": "Framework records",
-      "updated": "2026-12-09"
+      "updated": "2026-12-14"
     },
     {
       "file": "sheets_public.json",
@@ -64,7 +64,7 @@
     {
       "file": "analysis-evidence.json",
       "label": "Analysis evidence",
-      "updated": "2026-11-30"
+      "updated": "2026-12-14"
     }
   ],
   "lha": {
@@ -198,8 +198,8 @@
   "bip": {
     "name": "BiP Intelligence",
     "built": "2026-11-03",
-    "refreshChecked": "2026-11-30",
-    "source": "Licensed BiP Intelligence awards, notices and spend carried in v4-enrich.json. Award and notice records were re-checked in the BiP web app on 30 November 2026, with the overlay in build/bip_refresh.json. Spend samples are from August 2026.",
+    "refreshChecked": "2026-12-14",
+    "source": "Licensed BiP Intelligence awards, notices and spend carried in v4-enrich.json. Award and notice records were re-checked in the BiP web app on 14 December 2026, with the overlay in build/bip_refresh.json. Spend samples are from August 2026.",
     "where": "Framework records show the BiP award, notice and spend tables. The workbook holds the same evidence rows. This page only links to that existing view.",
     "view": "analysis/frameworks"
   }

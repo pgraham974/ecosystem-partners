@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "acronyms": "FACT = Future Asylum Contracts Transformation: the Home Office re-procurement of asylum accommodation and support (replacing AASC, AIRE and others), contract period 1 Sep 2029 to 31 Aug 2036; last market engagement notice 29 Sep 2026, next expected 16 Nov 2026. 'CAST' has no matching framework; the nearest is the MoJ Community Accommodation Services (CAS1-3) open framework, whose Lot 3 is the CAS3 temporary accommodation equivalent.",
   "items": [
     {
@@ -240,11 +240,11 @@
         "GLOS"
       ],
       "route": "Competitive Flexible Procedure, Procurement Act 2023 (light touch); at preliminary market engagement",
-      "status": "Forthcoming (planning). Latest preliminary market engagement notice 29 Sep 2026 (2026/S 000-091726). The tender notice expected from about 16 Nov 2026 had not been published as of 30 Nov 2026.",
+      "status": "Forthcoming (planning). Latest preliminary market engagement notice 29 Sep 2026 (2026/S 000-091726, version 13 on BiP). Its estimated contract notice date of 16 Nov 2026 has passed and no tender notice was on BiP as of 14 Dec 2026.",
       "start": "2029-09-01",
       "end": "2036-08-31",
       "extensions": "Not stated",
-      "next_window": "Tender notice not yet published (was expected from about 16 Nov 2026). Recheck Find a Tender.",
+      "next_window": "Tender notice overdue (estimated 16 Nov 2026). Recheck Find a Tender.",
       "value_gbp": null,
       "value_text": "Not stated (PME GBP0 placeholder). Existing AASC projected GBP15.3bn over 10 yrs (NAO)",
       "suppliers": [
@@ -296,7 +296,8 @@
         }
       ],
       "contact_gap": "No current FACT tenant/awardee or named commercial officer verified. FACT is future procurement; existing AASC property-supply contacts belong to the separate current-contract record, not FACT winners.",
-      "contacts_checked": "2026-10-20"
+      "contacts_checked": "2026-10-20",
+      "status_checked": "2026-12-14"
     },
     {
       "name": "AASC - Asylum Accommodation and Support Contracts (Serco, Mears, Clearsprings)",
@@ -540,7 +541,7 @@
         "GM"
       ],
       "route": "Find a Tender notice 092987-2026; competitive flexible procedure; tender pack on The Chest; multi-provider open framework",
-      "status": "Tender closed 20 Nov 2026 12:00. Award not yet published as of 30 Nov 2026. A ProContract contract notice republished on 13 Nov 2026 shows an expression of interest end date of 11 Jan 2027 (opportunity DN812920); check whether a further round is open.",
+      "status": "Tender closed 20 Nov 2026 12:00 on Find a Tender. Award not yet published on BiP or Find a Tender as of 14 Dec 2026. A ProContract contract notice republished on 13 Nov 2026 shows an expression of interest end date of 11 Jan 2027 12:00 (opportunity DN812920). Whether new bids are accepted is not confirmed.",
       "start": "2027-04-01",
       "end": "2035-03-31",
       "extensions": "not stated",
@@ -576,6 +577,11 @@
           "url": "https://app.bipintelligence.com/ui/opportunities/notice/6041558835",
           "date": "2026-11-13",
           "title": "BIP notice 6041558835: GMCA 1769 contract notice, EOI end 11 Jan 2027"
+        },
+        {
+          "url": "https://procontract.due-north.com/Advert?advertId=8b2bc400-70bd-f111-813c-005056b64545",
+          "date": "2026-11-13",
+          "title": "ProContract advert DN812920, expression of interest window 1 Oct 2026 to 11 Jan 2027"
         }
       ],
       "confidence": "H",
@@ -614,7 +620,7 @@
       ],
       "contact_gap": "No named procurement officer or dedicated landlord-supply contact found. Owner-only supply is partner-led, especially Lot 1; ask for provider/commissioner signposting, not admission as a building-only bidder.",
       "contacts_checked": "2026-10-20",
-      "status_checked": "2026-12-09"
+      "status_checked": "2026-12-14"
     },
     {
       "name": "Housing Related Support - Accommodation Framework (P-0816)",
@@ -1271,7 +1277,7 @@
         "GM"
       ],
       "route": "Contract Finder tender",
-      "status": "Tender closed 30 Oct 2026 12:00. Award not yet seen as of 30 Nov 2026 (not rechecked on The Chest).",
+      "status": "Tender closed 30 Oct 2026 12:00. No award notice on Find a Tender or BiP as of 14 Dec 2026 (not rechecked on The Chest).",
       "start": "2026-12-07",
       "end": "2031-12-07",
       "extensions": "not stated",
@@ -1341,7 +1347,7 @@
       "contact_gap": "No named procurement lead or landlord supply desk. Owner needs a service-provider partner; PNW can signpost the local commissioning team but is not the lease tenant.",
       "contacts_checked": "2026-10-20",
       "previous_name": "Bury 16-17 Neighbourhood Support Housing (12 units, intensive support)",
-      "status_checked": "2026-10-20"
+      "status_checked": "2026-12-14"
     },
     {
       "name": "Guinness Partnership / ProcurePublic Temporary Accommodation Framework",
@@ -1719,10 +1725,15 @@
           "url": "https://procontract.due-north.com/ContractsRegister/ViewContractDetails?contractId=643baae0-4617-ee11-8123-005056b64545",
           "title": "Emergency Accommodation Framework DN677298",
           "date": "2023-12-01"
+        },
+        {
+          "url": "https://www.contractsfinder.service.gov.uk/Notice/d0a0df17-9153-4300-b5a9-f427115ceff0",
+          "date": "2024-10-25",
+          "title": "Contracts Finder award notice, 19 suppliers by round"
         }
       ],
       "confidence": "M",
-      "notes": "Nightly rates not retrieved (check ProContract docs, democracy.bristol.gov.uk s72068). Predecessor DN112860 £80m ended Aug 2024. Official DN677298 register lists 4 Dec 2023 to 3 Dec 2027; checked 20 Oct 2026. Elim historical awardee name is not current separate counterparty after Living+ transfer.",
+      "notes": "Nightly rates not retrieved (check ProContract docs, democracy.bristol.gov.uk s72068). Predecessor DN112860 £80m ended Aug 2024. Official DN677298 register lists 4 Dec 2023 to 3 Dec 2027; checked 20 Oct 2026. Elim historical awardee name is not current separate counterparty after Living+ transfer. Contracts Finder award notice of 25 Oct 2024 lists 19 suppliers by joining round. Mack Residential (GL51 6TQ) joined in Round 7. The earlier 19 Apr 2024 notice listed 8. Entity likely Mack Residential Limited 05543523, no company number on the notice. BiP award search for Mack Residential, Mack Opco, Mack Living and Mack Propco unchanged on 14 Dec 2026 (this framework and the MoJ CAS framework only). Checked 14 Dec 2026.",
       "status_n": "Open to join",
       "route_detail": "Partner-led (supply stock to existing suppliers) or Direct bid as provider while window open",
       "contacts": [
@@ -1784,7 +1795,8 @@
         }
       ],
       "contact_gap": "No current named commissioner independently verified. Institutional leasing must be negotiated with an operator or separately with council; framework admission/placements do not guarantee a portfolio lease. Official register end date differs from input: 3 December 2027.",
-      "contacts_checked": "2026-10-20"
+      "contacts_checked": "2026-10-20",
+      "status_checked": "2026-12-14"
     },
     {
       "name": "EA Framework block contract awards April 2026",
@@ -3162,11 +3174,11 @@
         "GLOS"
       ],
       "route": "Direct award/below-threshold light touch; Find a Tender award 24 Apr 2026",
-      "status": "Awarded; starts 1 Jul 2026",
+      "status": "Awarded to Caring for Communities and People. Contract details notice (UK7) 10 Dec 2026: signed 1 Jul 2026, ends 30 Jun 2027, GBP197,983.",
       "start": "2026-07-01",
       "end": "2027-06-30",
       "extensions": "1 x 12 months to 30 Jun 2028",
-      "next_window": "Mid 2027 or 2028 re-procurement",
+      "next_window": "Contract ends 30 Jun 2027. Re-procurement likely during 2027 (no notice yet)",
       "value_gbp": 197983,
       "value_text": "GBP197,982.72 (1 year)",
       "suppliers": [
@@ -3190,6 +3202,11 @@
           "url": "https://www.find-tender.service.gov.uk/Notice/037566-2026",
           "date": "2026-04-24",
           "title": "Contract award notice 2026/S 000-037566"
+        },
+        {
+          "url": "https://www.find-tender.service.gov.uk/Notice/116937-2026",
+          "date": "2026-12-10",
+          "title": "Contract details notice 2026/S 000-116937"
         }
       ],
       "confidence": "H",
@@ -3227,7 +3244,8 @@
         }
       ],
       "contact_gap": "CCP switchboard is the practical provider route. No named refugee-contract procurement officer or dedicated CCP property leasing contact publicly verified.",
-      "contacts_checked": "2026-10-20"
+      "contacts_checked": "2026-10-20",
+      "status_checked": "2026-12-14"
     },
     {
       "name": "Gloucestershire Health and Social Care Framework Agreement 2024 (LTR)",
@@ -3565,11 +3583,11 @@
         "BRS"
       ],
       "route": "Preliminary market engagement (UK2)",
-      "status": "Forthcoming. Preliminary market engagement notice published 26 Nov 2026: the council wants views on securing around 250 self-contained family homes in Bristol for temporary accommodation, with secured access for more than ten years.",
+      "status": "Forthcoming. Preliminary market engagement notice published 26 Nov 2026 and amended 9 Dec 2026 (2026/S 000-116498, updated description). The council wants views on securing around 250 self-contained family homes in Bristol for temporary accommodation, with secured access for more than ten years. Responses through the ProContract messaging system by 12 noon on 14 Jan 2027.",
       "start": "2027-04-30",
       "end": "2037-05-01",
       "extensions": "not stated",
-      "next_window": "Market engagement open now; tender to follow (date not published)",
+      "next_window": "Market engagement responses due 12 noon 14 Jan 2027 (ProContract DN837311). Engagement closes 30 Apr 2027, tender to follow (date not published)",
       "value_gbp": null,
       "value_text": null,
       "suppliers": [],
@@ -3591,6 +3609,11 @@
           "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c4d9",
           "title": "Find a Tender: Family Temporary Accommodation - Preliminary Market Engagement",
           "date": "2026-11-26"
+        },
+        {
+          "url": "https://www.find-tender.service.gov.uk/Notice/116498-2026",
+          "title": "Find a Tender: amended preliminary market engagement notice (updated description)",
+          "date": "2026-12-09"
         }
       ],
       "confidence": "H",
@@ -3608,7 +3631,8 @@
           "notice_url": "https://www.find-tender.service.gov.uk/Notice/116498-2026",
           "documents": "ProContract, ref DN837311, login required (PME document and Response Template there)"
         }
-      ]
+      ],
+      "status_checked": "2026-12-14"
     },
     {
       "name": "South Gloucestershire Supported Temporary Accommodation support model (RFI)",
@@ -3707,7 +3731,8 @@
       "route_detail": "Partner-led / Direct if provider",
       "contacts": [],
       "contact_gap": "Contacts not yet researched",
-      "contacts_checked": null
+      "contacts_checked": null,
+      "status_checked": "2026-12-14"
     },
     {
       "name": "Bury High Needs Supported Accommodation for Young People 16+ (Strategic Partner)",
@@ -3752,7 +3777,8 @@
       "route_detail": "Partner-led: care/support provider with capital partner for the build",
       "contacts": [],
       "contact_gap": "Contacts not yet researched",
-      "contacts_checked": null
+      "contacts_checked": null,
+      "status_checked": "2026-12-14"
     },
     {
       "name": "Bristol Respite Rooms",
@@ -3797,7 +3823,8 @@
       "route_detail": "Service contract; small property element",
       "contacts": [],
       "contact_gap": "Contacts not yet researched",
-      "contacts_checked": null
+      "contacts_checked": null,
+      "status_checked": "2026-12-14"
     },
     {
       "name": "Stockton-on-Tees Open Framework for Supported and Temporary Accommodation (OPEN20261076, 7 lots)",
@@ -4179,7 +4206,7 @@
       ],
       "contact_gap": "No named contact beyond the notice mailbox.",
       "contacts_checked": "2026-12-09",
-      "status_checked": "2026-12-09"
+      "status_checked": "2026-12-14"
     },
     {
       "name": "Manchester Targeted Supported Housing Support Services (P-1691)",
@@ -4190,7 +4217,7 @@
         "GM"
       ],
       "route": "Open procedure (accelerated, light touch), 2 lots",
-      "status": "Tender closed 26 Oct 2026. Estimated award decision 3 Dec 2026; no award found as of 9 Dec 2026.",
+      "status": "Tender closed 26 Oct 2026. Estimated award decision 3 Dec 2026; no award found on BiP as of 14 Dec 2026.",
       "start": "2027-01-04",
       "end": "2029-03-31 (to 2031-03-31 with 2-year extension)",
       "extensions": "One 2-year extension",
@@ -4221,7 +4248,7 @@
       "contacts": [],
       "contact_gap": "Procurement mailbox only: procurement@manchester.gov.uk.",
       "contacts_checked": "2026-12-09",
-      "status_checked": "2026-12-09"
+      "status_checked": "2026-12-14"
     },
     {
       "name": "Gloucestershire County Council Supported Accommodation at Trevone House",
@@ -4268,7 +4295,7 @@
       "contacts": [],
       "contact_gap": "Mailbox only: commercial.services@gloucestershire.gov.uk.",
       "contacts_checked": "2026-12-09",
-      "status_checked": "2026-12-09",
+      "status_checked": "2026-12-14",
       "rfis": [
         {
           "title": "Supported Accommodation at Trevone House",
@@ -4421,7 +4448,7 @@
       "contacts": [],
       "contact_gap": "No named contact captured.",
       "contacts_checked": "2026-12-09",
-      "status_checked": "2026-12-09"
+      "status_checked": "2026-12-14"
     },
     {
       "name": "Cheshire East Supported Accommodation for 16-25 year olds",
@@ -4639,7 +4666,7 @@
         "GLA"
       ],
       "route": "Open procedure (Public Contracts Scotland), up to 4 contracts of 250 homes each",
-      "status": "Tender closed 20 Nov 2026 12:00. Award not yet published as of 9 Dec 2026.",
+      "status": "Tender closed 20 Nov 2026 12:00. Award not yet published on BiP as of 14 Dec 2026.",
       "start": "2027 (estimated)",
       "end": "4 years from start, plus up to 3",
       "extensions": "Up to 3 years",
@@ -4685,7 +4712,7 @@
       ],
       "contact_gap": "",
       "contacts_checked": "2026-12-09",
-      "status_checked": "2026-12-09",
+      "status_checked": "2026-12-14",
       "rfis": [
         {
           "title": "Private Rented Sector Accommodation (market engagement event)",
@@ -4735,8 +4762,60 @@
       "contact_gap": "No named contact captured.",
       "contacts_checked": "2026-12-09",
       "status_checked": "2026-12-09"
+    },
+    {
+      "name": "Wolverhampton Temporary Accommodation Framework",
+      "buyer": "Wolverhampton City Council",
+      "accom_type": "Temporary accommodation for homeless households (about 140 properties at any one time)",
+      "geography": "Wolverhampton (West Midlands)",
+      "regions": [
+        "BIR"
+      ],
+      "route": "Open framework (Procurement Act 2023, light touch), may be re-opened to new suppliers",
+      "status": "Awarded. Corrected contract award notice (UK6) and contract details notice (UK7) published 10 Dec 2026, six suppliers. Original award notice 2026/S 000-071370, standstill from 28 Jul 2026.",
+      "start": "2026-12-10",
+      "end": "2029-11-30",
+      "extensions": "Optional extension of up to two years (total term not over five years)",
+      "next_window": "Council may re-open the framework at any time to further suppliers",
+      "value_gbp": 20833333,
+      "value_text": "GBP20.8m framework value on the award notice",
+      "suppliers": [
+        "Centennial Property Limited",
+        "Exclusive Housing Solutions Ltd",
+        "Marston & Heath Limited",
+        "Rent Connect Housing Ltd",
+        "Rneyz Housing Limited",
+        "Unity Housing Group Ltd"
+      ],
+      "investor_route": "Partner-led",
+      "lease_terms": "Not stated",
+      "sources": [
+        {
+          "url": "https://www.find-tender.service.gov.uk/Notice/117081-2026",
+          "date": "2026-12-10",
+          "title": "Contract award notice 2026/S 000-117081"
+        },
+        {
+          "url": "https://app.bipintelligence.com/ui/opportunities/award/6053182328",
+          "date": "2026-12-10",
+          "title": "BIP award 6053182328"
+        },
+        {
+          "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-04f82e",
+          "date": "2026-12-10",
+          "title": "Find a Tender procurement timeline"
+        }
+      ],
+      "confidence": "H",
+      "notes": "21 tenders received. Outside the priority regions. Checked 14 Dec 2026.",
+      "status_n": "Live (closed to new)",
+      "route_detail": "Partner-led via the appointed TA suppliers, or direct if the council re-opens the framework",
+      "contacts": [],
+      "contact_gap": "No named contact captured.",
+      "contacts_checked": null,
+      "status_checked": "2026-12-14"
     }
   ],
   "contact_research_checked": "2026-10-20",
-  "status_review_note": "Only explicit corrections from inspected official notices were applied on 20 Oct; other statuses retain earlier source dates. Current admission/intake needs confirmation. Refresh 30 Nov 2026: forthcoming/open items rechecked where possible and new Find a Tender notices from 6 to 30 Nov 2026 added. Find a Tender rate-limited the scan, so notices from 15 Oct to 6 Nov 2026 were not scanned in this pass. Sweep 9 Dec 2026 (BIP Tracker): scanned 15 Oct to 9 Dec 2026 for North West and South West, added Teesside (TEES) with six items, added Rochdale TA framework PME, Manchester P-1691 and Trevone House; GMCA 1769 flagged for a possible further round. No new FACT or CAS notice found in BIP for the period. Same sweep added Liverpool City Region, Cheshire, West Midlands, Glasgow and Edinburgh (ten items)."
+  "status_review_note": "Only explicit corrections from inspected official notices were applied on 20 Oct; other statuses retain earlier source dates. Current admission/intake needs confirmation. Refresh 30 Nov 2026: forthcoming/open items rechecked where possible and new Find a Tender notices from 6 to 30 Nov 2026 added. Find a Tender rate-limited the scan, so notices from 15 Oct to 6 Nov 2026 were not scanned in this pass. Sweep 9 Dec 2026 (BIP Tracker): scanned 15 Oct to 9 Dec 2026 for North West and South West, added Teesside (TEES) with six items, added Rochdale TA framework PME, Manchester P-1691 and Trevone House; GMCA 1769 flagged for a possible further round. No new FACT or CAS notice found in BIP for the period. Same sweep added Liverpool City Region, Cheshire, West Midlands, Glasgow and Edinburgh (ten items). Refresh 14 Dec 2026 (BiP saved searches back to 7 Dec): FACT tender still not published, GMCA 1769 and Manchester P-1691 awards not published, Bristol Family TA notice amended 9 Dec with responses due 14 Jan 2027, Mack Residential round 7 entry on the Bristol EA framework confirmed on Contracts Finder (7 Dec), Gloucestershire refugee support contract ends 30 Jun 2027, Wolverhampton TA framework appended."
 }
